@@ -38,3 +38,6 @@ Eğitim dosyalarında yeni değişiklik yapılmadı. Yeni kapanan ana başlık y
 - Açık engeller ve bir sonraki somut iş:
 - Yeni dosyalar ve hash, saklama konumu:
 - GitHub commit SHA (yazdıktan sonra doğrula):
+
+## 2026-12-04 — Alt madde matrisi ve 7 adım kuralı
+Kullanıcı talimatı: 18 başlığın açık alt maddeleri tek tek izlenecek; 1 hedef, 2 PDF/HTML karşılığı, 3 hata tespiti, 4 iki format düzeltme, 5 gerçek işlev testi, 6 regresyon, 7 kanıtlı kapanış sırası değişmeyecek. Her oturum ilerlemesi kullanıcıya ve GitHub'a raporlanacak. Şartname ve devir belgeleri GitHub'dan geri okundu. 325 takip satırlı ALT_MADDE_KABUL_MATRISI.md oluşturuldu (317 hedef + 8 çapraz şart; commit 2c242c72354888a375569b9b9f64cc67249fee35). 318 doğrulama açık, 7 düzeltme/inceleme açık, 0 tam zincir kapanış. Bu oturum eğitim dosyasını değiştirmedi ve yeni teknik test yapmadı. V65 HTML/V64 PDF sabit. Önceki kazanımlar korunacak ve geçerli kanıtlar tekrar kullanılacak. Sonraki oturum gerçek kaynak dosyaları üzerinden adım 2 ile başlayacak, sonuç her satırda tutulacak.
