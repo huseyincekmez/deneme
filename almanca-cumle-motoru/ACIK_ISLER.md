@@ -24,3 +24,6 @@ I06/I04/I13 için tam tarayıcı test engelini çöz. Bu engel olmadan yapılabi
 
 ## Alt madde düzeyi
 15 iş grubunu ALT_MADDE_KABUL_MATRISI.md içindeki 325 takip satırına bağla. Bu matris ana takip kaydıdır. İş grubu, ilgili tüm alt satırları yedi kabul adımını tamamlamadan kapatılamaz. 318 doğrulama açık, 7 bilinen düzeltme/inceleme açık; bu ilk kayıt yeni test değildir. KILITLI_KURALLAR.md 13. maddede sıra bağlayıcıdır.
+
+## Kabul 01 güncellemesi
+I01: TR14–19 PDF kalıntısı ve PH01 iki formatta giderildi. V62 22 literal kuralının tamamında eski ifade eşleşmesi 0. Tüm dil denetimi açık. I03: tek okunuş kalıntısı giderildi, bütün fonetik açık. I06/I04/I13: Chromium açıldı fakat gerçek file:// navigasyonu ERR_BLOCKED_BY_ADMINISTRATOR, kayıt/mikrofon/ses/navigasyon doğrulanmadı. 15 iş grubundan yeni tam kapanan yok. İlgili kabul satırları 17.EK.01, 14.2, 17.EK.03; kanitlar/KABUL_01.md. V65.1/V64.1 adaylarında kaldığımız yer korunur.
