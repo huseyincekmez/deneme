@@ -21,3 +21,6 @@ Her grup AÇIK; alt işlemler tamamlanmış olabilir. Kapanış için kaynak sü
 
 ## Sıradaki icra
 I06/I04/I13 için tam tarayıcı test engelini çöz. Bu engel olmadan yapılabilen dil ve içerik düzeltmeleri paralel değilse de sırayla yapılabilir. Kullanıcıyı tekrar tekrar aynı planla bekletme. Her oturum sonu gerçekten kapanan alt maddeyi yaz. Önceki V62–V66 planı iş dağılımıydı, kapanış garantisi değildi; V65'e kadar tam kapanış sağlanmadı.
+
+## Alt madde düzeyi
+15 iş grubunu ALT_MADDE_KABUL_MATRISI.md içindeki 325 takip satırına bağla. Bu matris ana takip kaydıdır. İş grubu, ilgili tüm alt satırları yedi kabul adımını tamamlamadan kapatılamaz. 318 doğrulama açık, 7 bilinen düzeltme/inceleme açık; bu ilk kayıt yeni test değildir. KILITLI_KURALLAR.md 13. maddede sıra bağlayıcıdır.
