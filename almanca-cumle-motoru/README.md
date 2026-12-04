@@ -28,3 +28,7 @@ Kabul 05 (2026-12-04): V65.5 HTML / V64.5 PDF. 12.05.B1 ve 12.10 sayısal/statik
 
 ## En son çalışma tabanı (Kabul 07)
 V65.7 HTML / V64.7 PDF; 90 dersin sarmal gramer çalışması. 86/325 statik kabul, 239 açık; 13. başlık 61/64. Kabul 06 ve 07 ayrıntıları kanitlar/KABUL_06.md ve kanitlar/KABUL_07.md; güncel dosya hashleri DOSYA_ENVANTERI.md. Gerçek platform, ses, mikrofon, öğrenci tekrarı ve dil denetimi açık. Yeni oturum önce güncel aday dosyaları doğrulasın; önceki sürüme dönmesin. Sıradaki hedef 09 ve 14.4/14.5.
+
+
+## Kabul 08 — güncel durum
+Kabul 08 (2026-12-04): V65.8 HTML / V64.8 PDF. 09.1–09.5 ve 14.4–14.5 statik öğretim/tasarım kabulü, 93/325 (%28,62), 232 açık (225 doğrulama,7 düzeltme). 09. başlık 5/5; 14. başlık 2/9; 12. başlık 25/28, 13. başlık 61/64. 1/18 ana başlık kapalı. 11 bağlam örneği, 24 açıklamalı görev, ayrı hâl/artikel renk paleti, die Kosten çoğul kartı nötr. 190 eski PDF renk sayfası, 792 metin parçası, 198 değişen sayfanın renderında hedef dışı fark 0; 18 yeni fiziksel sayfa, 354/354 PDF ve 177/177 HTML statik içerik alanı, 54 yeni PDF link hedefi. 6035 eski PDF sayfa akışı, 7766 ses eki, 6525 bağlantı, 8427 soru ID ve 16253 input/1317 textarea kimlik ve sıra korunmuş. ZIP 7791/7792 aynı, CRC PASS. Yeni girişler otomatik kaydedilmez. Gerçek canlı HTML ve PDF okuyucu etkileşimi, bağımsız dil/fonetik/pedagoji, kalıcılık ve pilot açık. Kanıt kanitlar/KABUL_08.md; matris ALT_MADDE_KABUL_MATRISI.md.
