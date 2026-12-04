@@ -33,3 +33,14 @@ ALT_MADDE_KABUL_MATRISI.md: 325 takip satırı, ilk oluşturma commit 2c242c7235
 | Almanca_Kabul01_Denetim.json | a9c4f81d1fe1e47e2cc339d922aec8e898deba1767247b12c1e9b69fef3d07d3 | Ayrıntılı test raporu |
 | Almanca_Kabul01_Duzeltme_Kaniti.png | Hash kayıtlı değil | Önce/sonra görsel kanıtı |
 A1/A2 V64 önceki hashler geçerli. Dosyalar sohbet tesliminde; GitHub'a büyük dosyalar yüklenmedi. GitHub kanıt özeti: kanitlar/KABUL_01.md. Önceki kaynaklar korunur.
+
+## Kabul 02 – güncel adaylar (önceki sürümler geri dönüş tabanı)
+| Dosya | SHA256 |
+|---|---|
+| Almanca_V65_2_Sesli_HTML.zip | 82f9302b536661e2a609c1a1291d9961434fcec9bb7831c048e15cd834d71293 |
+| Almanca_V64_2_A1.pdf | fed37bae65ce0925421587d59a60cd924f5b2b7d240c84286d01f420cbb9f7e7 |
+| Almanca_V64_2_A2.pdf | 3d78d0d7b450737ebb4d068a059aa0ff22070a046ddd4637ae32cf5ccac1cb4d |
+| Almanca_V64_2_B1.pdf | 0ed99a78484527d85031c40a98633f43a49c7c9da95ef01af34bad3e11449962 |
+| Almanca_Cumle_Motoru_V64_2_Ana_Kitap.pdf | 1e909f58e69080d3a3e51679837ba0bf78bc7430c105dc145a10a6a3d1b47018 |
+| Almanca_Kabul02_Denetim.json | b488ad23bb7cad68fef0115b059878fe0ee2cdeac91a3ea7a9cf279ea4d4d954 |
+Sohbet teslimi; büyük dosyalar GitHub'a yüklenmedi. JSON 281 konumun ayrıntılı eşlemesi, PDF render/regresyon ve MP3 hashlerini içerir. GitHub kanitlar/KABUL_02.md. HTML ZIP ana dosya adı V65 olarak korunur. Yeni oturum hashleri doğrulayarak bu adaylardan devam etsin.
