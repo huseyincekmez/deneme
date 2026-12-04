@@ -1,0 +1,32 @@
+# Güncel proje durumu (tek doğruluk merkezi)
+Son kayıt: 2026-12-04. V65 HTML, V64 PDF. FINAL değil. 18 ana başlığın bütün alt maddeleri doğrulanarak kapatılmış değildir; ana başlık kapanış sayısı 0/18 (önceki raporlardaki tam doğrulama şartına göre). Tahmini ilerleme yüzdeleri iptal; gerçek paydalar için kabul matrisi oluşturulmalıdır. İçerik sayısı ile kaliteyi karıştırma.
+
+## Mevcut kapsam
+Önceki sürüm raporları: 90 ders, 90 ana ve 90 yan hikâye, 2740 kelime/ifade (A1 785, A2 855, B1 1100), 8036 eski soru, 111 aktarılmış ek görev, 180 dinleme, 270 konuşma, 30 karma tekrar, 9 sınav, 5 oyun, 89 sarmal bağlantı, 90 konuşma paneli. Bunlar raporlanan kapasite, tüm içeriklerin doğru olduğu veya çalıştığı garantisi değil.
+V65 denetim dosyası bu oturumda doğrudan okundu: HTML 77,451,565 → 16,433,653 bayt; 1168 veri URI referansı, 106 tekil görsel dosyası, 1127 görsel öğesi; 7664 MP3; 7792 ZIP öğesi; CRC PASS; eksik yerel/fragment ve yinelenen id listeleri boş; 14 JS sözdizimi testi PASS. Tam navigasyon ve gerçek kalıcı kayıt testi yönetici engeline takılmıştır; izole testler tam kullanım testi değildir.
+V64 PDF (V65'te değiştirilmedi): A1 707, A2 658, B1 1073; birleşik 2444 sayfa (6 ortak sayfa farkı). Birleşik 721 ses dosya eki, 795 sayfa bağlantısı; 3 ciltte 194+193+334 ses eki ve 294'er geçerli sayfa bağlantısı. Ses eki bayt eşitliği oynatma garantisi değildir. Görsel geometri: 1273 yerleşim, sayfa dışı 0; 42 oran uyarısında orantılı üst yerleşim, sayfa 635 küçük portre açık; 11 metin kesişimi, tümü gözle incelenmemiş. Tam semantik eşitlik yok.
+
+## 18 başlık: önceki bulgular ve gerçek açıklar
+| No | Mevcut kanıt/uygulama | Kalan |
+|---|---|---|
+| 01 | Altı yöntem ve çalışma paneli | 90 derste gerçek uygulama |
+| 02 | Dört kanal özgün tanım, ses ve konuşma panelleri | Gerçek mikrofon, fonetik, kullanım dengesi, PDF oynatma |
+| 03 | 180 hikâye raporu, 30 seviye bağlantısı | Karakter/olay tutarlılığı |
+| 04 | 32 devam sahnesi, 90 birleşik okuma uzunluğu | Tek ana hikâye uzunluğu ve CEFR/dil zorluğu |
+| 05 | 90 senaryo eşleştirmesi | Doğal iletişim doğruluğu |
+| 06 | 990 aşama görünümü izole test | Her aşamanın gerçek işlevi ve PDF karşılığı |
+| 07 | 90 ders en az 12 etiket; 21/25 farklı etiket V63 | 25 gerçek tür, ders dengesi ve pedagojik fark |
+| 08 | 89 bağlam aktarımı, algoritma ve yedek | Gerçek kalıcı kayıt, gramer transferi |
+| 09 | 20 yeni gramer istasyonu, V62 düzeltmeleri | Eski tüm metin ve cevaplar dil denetimi |
+| 10 | 2740 başlık, ses bağlantısı | Artikel/çoğul/çekim/anlam/seviye/fonetik |
+| 11 | 5 oyun, 90 diyalog seçimi | Tam dallanma/alternatif son ve dağılım |
+| 12 | Raporlanan sayısal hedefler | Benzersizlik, ayrı hikâye uzunluğu, kalite; sayfa sınırı yok |
+| 13 | 20 istasyon | Özgün müfredat ve 90 ders sarmal dağılımı |
+| 14 | CSS yerleşim ve görüntü optimizasyonu | Tüm fotoğraflar/okunuşlar/sesler ve erişilebilirlik |
+| 15 | 9 sınav, 90 ölçüm, öz değerlendirme | Bağımsız üretim, gerçek gecikmeli ölçüm |
+| 16 | 459 tekrar değerlendirilmiş, 50 soru değiştirilmiş | 11 özgün yasak ve iki format uyumu |
+| 17 | Teknik bağlantı, kaynak ve sözdizimi taraması | Tam tarayıcı, 1260 ders-kriter, semantik eşitlik |
+| 18 | Bilimsel dayanak listesi | Uygulama kanıtı, bağımsız editör, öğrenci pilotu |
+
+## Öncelikli sonraki iş
+V65 sabit taban. V64 PDF sabit taban. Önce tam platform tarayıcı erişimini gerçek yetkili ortamda çöz ve gerçek kayıt, ses, mikrofon testini yap. Yönetici erişim politikasını atlatma. Ardından ACIK_ISLER.md üzerinden somut düzeltme ve kapanış. Yeni planlar ve yeni içerikler yerine mevcut işin bitirilmesi. Her başlığa PDF ve HTML ayrı kanıt. Doğrulanamayanı açık bırak. Önceki beş oturumluk kapanış planları gerçekleşmedi.
