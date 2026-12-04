@@ -30,3 +30,6 @@ I01: TR14–19 PDF kalıntısı ve PH01 iki formatta giderildi. V62 22 literal k
 
 ## Kabul 02
 I03/I07/I13: 281 soru konumunun PDF'de başka kişiye veya HTML'ye ihtiyaç duyan ses talimatı giderildi; 562 fiziksel ek, 192 tekil MP3 decode, 426 sayfa render ve HTML açıklama regresyonu başarılı. İlgili 07.19/07.18/02.5/14.3 satırlarında kısmi ilerleme. PDF okuyucu oynatma, HTML gerçek kullanım, ek bölümlerdeki ses kapsamı, fonetik/hız, 25 türün dağılımı açık. Yönetici URLBlocklist=* ve AudioCaptureAllowed=false; politika atlatılmayacak. I09: V58 rota verisinde 32 tek okuma kısa, birleşik 90/90 uzunluk kabulünün yerine geçmez; gerçek kaynak denetimi açık. 15 iş grubundan tam kapanan yok. kanitlar/KABUL_02.md.
+
+## Kabul 03
+I09: 32 kısa ana okuma iki formatta bütünleştirildi, 90/90 seçili ana okuma uzunluğu; 90+90 hikâye sayısı doğrulandı. 12.01–03 A1/A2/B1 dokuz statik sayısal satır KAPALI. Ana/yan hikâye pedagojik bağ ve kronoloji, CEFR/dil kalite açık. I13: A2 iki eksik okuma sayfası geri alındı, tüm eşitlik açık. 9/325, 316 açık (309+7), 0/15 iş grubu tamamen kapalı. Diğer 15 grup kapsamı korunur; sıradaki sayısal hedef 12.04–12.10 gerçek benzersiz kelime/görev/seviye kapsamı; 12.01–03 yeniden üretme, yalnız regresyon. Tam HTML ve PDF oynatma engeli açık. kanitlar/KABUL_03.md.
