@@ -8,3 +8,6 @@ Başlangıç: 2026-12-04, V65 HTML / V64 PDF. Bu depo herkese açık olduğundan
 
 ## Zorunlu başlangıç ve kapanış takibi
 ALT_MADDE_KABUL_MATRISI.md dosyasını da mutlaka oku. 325 takip satırının her biri KILITLI_KURALLAR.md madde 13'teki yedi adımla kapatılır. Her oturum sonunda matrise PDF/HTML kanıtları, son adım, sonuç, sürüm ve test konumu işlenir; diğer devir dosyaları eşzamanlı güncellenir. 325 sayısı şartnamedeki 317 hedef takip birimi ve 8 numarasız çapraz koşulun ayrıştırılmasıdır; yeni gereklilik değildir. Yüzde yalnızca kabul kanıtı oranıdır, içerik üretim oranı değildir.
+
+## En son çalışma tabanı (Kabul 01)
+V65.1 HTML / V64.1 ALL+B1, A1/A2 V64. Ayrıntı kanitlar/KABUL_01.md ve DOSYA_ENVANTERI.md. Yeni kaynakları önce hash ile doğrula; eski sürümlere dönme. 7 metin düzeltmesi uygulandı, tam kabul henüz yok. Tam tarayıcı yönetici engeli kaydedildi.
