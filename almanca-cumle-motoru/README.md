@@ -14,3 +14,6 @@ V65.1 HTML / V64.1 ALL+B1, A1/A2 V64. Ayrıntı kanitlar/KABUL_01.md ve DOSYA_EN
 
 ## En son çalışma tabanı (Kabul 02)
 V65.2 HTML / V64.2 ALL+A1+A2+B1. 281 sesli soru konumunda PDF ataç MP3 eki ve HTML açıklama düzeltmesi. kanitlar/KABUL_02.md, ALT_MADDE_KABUL_MATRISI.md ve DOSYA_ENVANTERI.md güncel. Önceki sürümden geri dönme. Gerçek PDF okuyucu oynatma ve tam HTML kullanımı hâlâ açık. 0/325 tam kabul; somut düzeltmeler korunur.
+
+## En son çalışma tabanı (Kabul 03)
+V65.3 HTML / V64.3 ALL+A1+A2+B1. 32 tam ana okuma, A2 iki eksik sayfa geri kazanımı. 9/325 sayısal/statik alt madde kapalı; 316 açık. Kanitlar/KABUL_03.md, ALT_MADDE_KABUL_MATRISI.md ve DOSYA_ENVANTERI.md güncel. Önceki sürüme dönme. 12.01–03 sayısal kapanışları regresyonda koru; gerçek HTML/PDF oynatma ve dil/pedagoji açık.
