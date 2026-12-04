@@ -109,3 +109,16 @@ Kabul 07 (2026-12-04): V65.7 HTML / V64.7 PDF. 13.SARMAL statik öğretim içeri
 | Almanca_Cumle_Motoru_V64_7_Ana_Kitap.pdf | 2f2165bfd4e5f7698b5d59aba7cfbcc385a0967e3e599460b834b4b107838b04 |
 | Almanca_Kabul07_Denetim.json | 7cf5066117703cec430f75a6d0ab73002993fb1cb997338b6e73ec6198a9b7a2 |
 Büyük dosyalar sohbet tesliminde; depoda metinsel kanıt.
+
+
+## Kabul 08 — güncel durum
+Kabul 08 (2026-12-04): V65.8 HTML / V64.8 PDF. 09.1–09.5 ve 14.4–14.5 statik öğretim/tasarım kabulü, 93/325 (%28,62), 232 açık (225 doğrulama,7 düzeltme). 09. başlık 5/5; 14. başlık 2/9; 12. başlık 25/28, 13. başlık 61/64. 1/18 ana başlık kapalı. 11 bağlam örneği, 24 açıklamalı görev, ayrı hâl/artikel renk paleti, die Kosten çoğul kartı nötr. 190 eski PDF renk sayfası, 792 metin parçası, 198 değişen sayfanın renderında hedef dışı fark 0; 18 yeni fiziksel sayfa, 354/354 PDF ve 177/177 HTML statik içerik alanı, 54 yeni PDF link hedefi. 6035 eski PDF sayfa akışı, 7766 ses eki, 6525 bağlantı, 8427 soru ID ve 16253 input/1317 textarea kimlik ve sıra korunmuş. ZIP 7791/7792 aynı, CRC PASS. Yeni girişler otomatik kaydedilmez. Gerçek canlı HTML ve PDF okuyucu etkileşimi, bağımsız dil/fonetik/pedagoji, kalıcılık ve pilot açık. Kanıt kanitlar/KABUL_08.md; matris ALT_MADDE_KABUL_MATRISI.md.
+| Dosya | SHA256 |
+|---|---|
+| Almanca_V65_8_Sesli_HTML.zip | f53a79309a9360ef957f37ec2c7f0fb19ee9c9de2a61c062102dd6d91b530c95 |
+| Almanca_V64_8_A1.pdf | 28028f706d715120cc3142569a5a556124c81f76a6f1080e72859e2f240e85c4 |
+| Almanca_V64_8_A2.pdf | 8a31cb213112de98d86942f1e80dcb0a1bf533d8cfaabf9f535e7cc42fc046db |
+| Almanca_V64_8_B1.pdf | 4dee37706676ef2740d7d224f367d014c95d68f8c5cdd68aaf031a96b11e36ee |
+| Almanca_Cumle_Motoru_V64_8_Ana_Kitap.pdf | 3f32d0211fa5a4836e3c385be1b3c34479cd1e3b85071c63bf91c5792c9110fb |
+| Almanca_Kabul08_Denetim.json | b8e0f10e4bf152f38100859d7dbb8f6c855803b203f9c1c1912d23e2930a629a |
+Sayfalar 894/881/1362/3114. Büyük paketler sohbet tesliminde, depoda metinsel kanıt.
