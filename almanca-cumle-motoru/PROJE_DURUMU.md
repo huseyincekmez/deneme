@@ -30,3 +30,6 @@ V64 PDF (V65'te değiştirilmedi): A1 707, A2 658, B1 1073; birleşik 2444 sayfa
 
 ## Öncelikli sonraki iş
 V65 sabit taban. V64 PDF sabit taban. Önce tam platform tarayıcı erişimini gerçek yetkili ortamda çöz ve gerçek kayıt, ses, mikrofon testini yap. Yönetici erişim politikasını atlatma. Ardından ACIK_ISLER.md üzerinden somut düzeltme ve kapanış. Yeni planlar ve yeni içerikler yerine mevcut işin bitirilmesi. Her başlığa PDF ve HTML ayrı kanıt. Doğrulanamayanı açık bırak. Önceki beş oturumluk kapanış planları gerçekleşmedi.
+
+## 2026-12-04 — Alt madde kabul matrisi ve zorunlu süreç
+ALT_MADDE_KABUL_MATRISI.md oluşturuldu: 317 hedef takip birimi + 8 çapraz koşul = 325. Başlangıçta 318 doğrulama açık, 7 düzeltme/inceleme açık, 0 tam zincir kanıtlı kapalı. Bu sayı yeni eğitim testi veya içerik tamamlanma yüzdesi değildir; mevcut kanıtları alt maddeyle eşleme yapılacak. Düzeltme/inceleme açık kimlikleri: 02.5, 14.6, 14.9, 17.12, 17.EK.01, 18.03, 18.04. Diğer satırlarda da inceleme sonucu hata çıkabilir. Ana başlıklar 0/18 tam kabul. V65 HTML/V64 PDF değişmedi. Zorunlu 7 adım KILITLI_KURALLAR.md 13. maddede. Her oturumda güncelle.
