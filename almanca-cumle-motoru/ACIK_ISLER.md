@@ -27,3 +27,6 @@ I06/I04/I13 için tam tarayıcı test engelini çöz. Bu engel olmadan yapılabi
 
 ## Kabul 01 güncellemesi
 I01: TR14–19 PDF kalıntısı ve PH01 iki formatta giderildi. V62 22 literal kuralının tamamında eski ifade eşleşmesi 0. Tüm dil denetimi açık. I03: tek okunuş kalıntısı giderildi, bütün fonetik açık. I06/I04/I13: Chromium açıldı fakat gerçek file:// navigasyonu ERR_BLOCKED_BY_ADMINISTRATOR, kayıt/mikrofon/ses/navigasyon doğrulanmadı. 15 iş grubundan yeni tam kapanan yok. İlgili kabul satırları 17.EK.01, 14.2, 17.EK.03; kanitlar/KABUL_01.md. V65.1/V64.1 adaylarında kaldığımız yer korunur.
+
+## Kabul 02
+I03/I07/I13: 281 soru konumunun PDF'de başka kişiye veya HTML'ye ihtiyaç duyan ses talimatı giderildi; 562 fiziksel ek, 192 tekil MP3 decode, 426 sayfa render ve HTML açıklama regresyonu başarılı. İlgili 07.19/07.18/02.5/14.3 satırlarında kısmi ilerleme. PDF okuyucu oynatma, HTML gerçek kullanım, ek bölümlerdeki ses kapsamı, fonetik/hız, 25 türün dağılımı açık. Yönetici URLBlocklist=* ve AudioCaptureAllowed=false; politika atlatılmayacak. I09: V58 rota verisinde 32 tek okuma kısa, birleşik 90/90 uzunluk kabulünün yerine geçmez; gerçek kaynak denetimi açık. 15 iş grubundan tam kapanan yok. kanitlar/KABUL_02.md.
