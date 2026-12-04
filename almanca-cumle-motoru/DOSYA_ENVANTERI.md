@@ -70,3 +70,16 @@ Kabul 04 (2026-12-04): V65.4 HTML / V64.4 PDF. 14 yeni sayısal kabul (12.04 ü�
 | Almanca_Kabul04_Denetim.json | be544461b6f2778030813339752cf525cfa8eefd05db2e49388c8ec91750c3fd |
 | static_capacity_test.pdf | 19dff100a80e2124b54784657c478ecabfebdf22c12db8c47f8b1f2fc821b418 |
 Büyük dosyalar sohbet tesliminde; depoda yalnız metinsel kanıt bulunur.
+
+
+## Kabul 05 — güncel durum
+Kabul 05 (2026-12-04): V65.5 HTML / V64.5 PDF. 12.05.B1 ve 12.10 sayısal/statik kabul kapalı. 25/325 (%7,69), 300 açık (293 doğrulama,7 düzeltme); 12. başlık 25/28. Eski soru eşleşmeleri A1 2475/2275 farklı, A2 2292/2147, B1 2398/2247; B1 2247/2247 statik render. 675 mevcut görev derslere bağlandı, 391 yeni yazılı soru/model cevap/gerekçe; 90 rota A1 1227, A2 1500, B1 1800. 90/90 ders hedefi. HTML 8427 soru ID, 7791/7792 kaynak eşit, CRC ve Node sözdizimi PASS, 481/481 statik render. PDF 342 yeni fiziksel sayfa, 782 soru/782 model cevap konum doğrulaması, 2008 yeni link hedefi yapısal doğrulama, 7732 eski ses eki payload ve 3075 eski link korundu, hedef dışı piksel farkı 0. Önceki 23 kabulün kaynakları korundu; tam etkileşim regresyonu yapılmadı. 12.09 A1/A2/B1 gerçek sınav çalışma zamanı açık. Yönetilen tarayıcı politikası atlatılmadı; PDF okuyucu etkileşimi, ses, mikrofon, bağımsız dil/fonetik/pedagoji açık. Kanıt: kanitlar/KABUL_05.md; matris: ALT_MADDE_KABUL_MATRISI.md.
+| Dosya | SHA256 |
+|---|---|
+| Almanca_V65_5_Sesli_HTML.zip | 5c09520ce576b3351eeeef4b113a12c2a932c49a902286aa9f87c946452c586b |
+| Almanca_V64_5_A1.pdf | 3e410443c1a6b7434ed7c8c85b950d69101700c854bef56f5362f890db6094af |
+| Almanca_V64_5_A2.pdf | 40d608ce7e2cf1348562caad317f0a62bc8d35724e0f9dad03e2d6c1969e1861 |
+| Almanca_V64_5_B1.pdf | d6de08cee16283b19e9f6df353c3c5ba5830a48f4e584873d17bf003d5b7f2c5 |
+| Almanca_Cumle_Motoru_V64_5_Ana_Kitap.pdf | 0742c6f857283425291c0464ea2008eb2a801279ded648da2cb352ef812d460b |
+| Almanca_Kabul05_Denetim.json | ba55fee2472e9d5f61df6a26f2d5d3f3d9fbcde823929162b2627a9963567b17 |
+Büyük dosyalar sohbet tesliminde; depoda metinsel kanıt.
