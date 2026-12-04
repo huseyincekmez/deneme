@@ -11,3 +11,6 @@ ALT_MADDE_KABUL_MATRISI.md dosyasını da mutlaka oku. 325 takip satırının he
 
 ## En son çalışma tabanı (Kabul 01)
 V65.1 HTML / V64.1 ALL+B1, A1/A2 V64. Ayrıntı kanitlar/KABUL_01.md ve DOSYA_ENVANTERI.md. Yeni kaynakları önce hash ile doğrula; eski sürümlere dönme. 7 metin düzeltmesi uygulandı, tam kabul henüz yok. Tam tarayıcı yönetici engeli kaydedildi.
+
+## En son çalışma tabanı (Kabul 02)
+V65.2 HTML / V64.2 ALL+A1+A2+B1. 281 sesli soru konumunda PDF ataç MP3 eki ve HTML açıklama düzeltmesi. kanitlar/KABUL_02.md, ALT_MADDE_KABUL_MATRISI.md ve DOSYA_ENVANTERI.md güncel. Önceki sürümden geri dönme. Gerçek PDF okuyucu oynatma ve tam HTML kullanımı hâlâ açık. 0/325 tam kabul; somut düzeltmeler korunur.
