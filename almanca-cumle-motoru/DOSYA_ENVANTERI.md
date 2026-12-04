@@ -56,3 +56,17 @@ Sohbet teslimi; büyük dosyalar GitHub'a yüklenmedi. JSON 281 konumun ayrınt�
 | Almanca_Kabul03_Denetim.json | af59e95c33771d71632246dec44bda6dae6cafed16e8eb4e2a027e1ffa7a4dd6 |
 | static_html_reading_test.pdf | 2e4d92e6c9f533e0ed8ed7bc782b7a50c96eadacec40fd2c59d65695c1890c13 |
 Güncel sayfalar A1 718, A2 680, B1 1104, ALL 2506. Sohbet teslimi, büyük dosyalar GitHub'a aktarılmadı. Statik test PDF'si yalnız denetim kanıtı, eğitim cildi değildir. Kanıt özeti kanitlar/KABUL_03.md. Önceki adaylar geri dönüş için korunur.
+
+
+## Kabul 04 — güncel durum
+Kabul 04 (2026-12-04): V65.4 HTML / V64.4 PDF. 14 yeni sayısal kabul (12.04 üç seviye, 12.05 A1/A2, 12.06–08 üç seviye); 23/325 kapalı (%7,08), 302 açık (294 doğrulama, 8 düzeltme). 12. başlık 23/28. 2740 ortak ID'li sözlük kartı üç cilt ve ALL, 5480 yeni MP3 eki; A1/A2'ye 60 mevcut rol kartı+ayrı anahtar ve 120 MP3 eki; 360 rol/tekrar bağlantısı düzeltildi. 5920/5920 statik kaynak render, 7789/7792 ZIP kaynakları eşit, CRC PASS, 8036 soru ID korundu. 90 beceri paneli, 180 dinleme, 270 konuşma, 30 tekrar. 9 sınavın veri/PDF eşleşmesi var, gerçek HTML runtime açık. B1 1726/1800 kesin eşleşme; 74 daha doğrulanmalı, gerçek eksik sayısı bilinmiyor. Ana ders ortalama 38,5/38,4/38,4 soru, A2/B1 yaklaşık 50/60 hedefi açık. Tarayıcı politikası, mikrofon, PDF okuyucu oynatma, dil ve fonetik ayrı açık. Kanıt: kanitlar/KABUL_04.md; matris: ALT_MADDE_KABUL_MATRISI.md.
+| Dosya | SHA256 |
+|---|---|
+| Almanca_V65_4_Sesli_HTML.zip | 3cee0d890da26d9706c7ac25ea4aa5269e3d2e48b3e09d1e8b3af70eba603a7a |
+| Almanca_V64_4_A1.pdf | bcc3a6ba74b371be0624d402a5b099def793737385b77094f920633082385811 |
+| Almanca_V64_4_A2.pdf | 43cf7447774cb0e07c8e4c054e41e996bb688c78d78360ed7972e512c378fd5f |
+| Almanca_V64_4_B1.pdf | 95ccea5851bae34f2fe8422f55d9958746b9a329ca05e3af93b7cb3d12cd8497 |
+| Almanca_Cumle_Motoru_V64_4_Ana_Kitap.pdf | 585e5a614b973f3e1e67d8390d1cb202706e061e4bbcb92e62f93797b0c85e8a |
+| Almanca_Kabul04_Denetim.json | be544461b6f2778030813339752cf525cfa8eefd05db2e49388c8ec91750c3fd |
+| static_capacity_test.pdf | 19dff100a80e2124b54784657c478ecabfebdf22c12db8c47f8b1f2fc821b418 |
+Büyük dosyalar sohbet tesliminde; depoda yalnız metinsel kanıt bulunur.
