@@ -83,3 +83,16 @@ Kabul 05 (2026-12-04): V65.5 HTML / V64.5 PDF. 12.05.B1 ve 12.10 sayısal/statik
 | Almanca_Cumle_Motoru_V64_5_Ana_Kitap.pdf | 0742c6f857283425291c0464ea2008eb2a801279ded648da2cb352ef812d460b |
 | Almanca_Kabul05_Denetim.json | ba55fee2472e9d5f61df6a26f2d5d3f3d9fbcde823929162b2627a9963567b17 |
 Büyük dosyalar sohbet tesliminde; depoda metinsel kanıt.
+
+
+## Kabul 06 — güncel durum
+Kabul 06 (2026-12-04): V65.6 HTML / V64.6 PDF. 63 seviyeye özel gramer kartı (A0 9, A1 16, A2 19, B1 19), 54 özgün V42 örneği ve ders bağlantısı aynen korunarak kural, Türkçe, hata uyarısı, görev ve açıklamalı cevaplar eklendi. 60 statik müfredat içeriği kabul; 13. başlık 60/64. Açık: 13.A0.01 (ses/fonetik), 13.02.B1 (gerçek akıcılık), 13.03.B1 (otomatik kullanım), 13.SARMAL (90 ders ana+eski gramer hedefleri). Toplam 85/325 (%26,15), 240 açık (233 doğrulama,7 düzeltme), 12. başlık 25/28. 567/567 HTML alanı 66 sayfalık statik render; 1134/1134 PDF alanı, 64 yeni fiziksel sayfa, 448 yeni link hedefi, 34 yeni MP3 eki payload eşit, 17/17 MP3 PCM decode, 0 yeni sayfa geometrik çakışma. 7791/7792 ZIP kaynak aynı, 8427 soru ID, görseller/eski inline scriptler aynı; 6077 eski kapak dışı sayfa akışı, 7732 eski ses eki, 5083 eski link korundu; dört kapakta hedef dışı piksel farkı 0. Önceki 25 statik kabulün kaynakları korundu. Gerçek HTML/PDF okuyucu etkileşimi, 12.09 A1/A2/B1 sınav runtime, ses, mikrofon, bağımsız dil/fonetik/pedagoji açık. Yönetici politika URLBlocklist=* ve AudioCaptureAllowed=false atlatılmadı. Kanıt: kanitlar/KABUL_06.md; matris: ALT_MADDE_KABUL_MATRISI.md.
+| Dosya | SHA256 |
+|---|---|
+| Almanca_V65_6_Sesli_HTML.zip | 1c95312b9b4444b12ec7335d7941750649a3d0b3762933b901c8b312b08ddf55 |
+| Almanca_V64_6_A1.pdf | 388913a45a13daeefd4ecfe313359965f98bd495d7a43235bac12256b38781a6 |
+| Almanca_V64_6_A2.pdf | 5d98ff21a4ac5b5c2309447acf75601e94d0624faa7f1b8050ed1f871b0c57c9 |
+| Almanca_V64_6_B1.pdf | 6c515ec0d088e2be52451970a9d7aeec355667f957cdb32839a9af29002675f1 |
+| Almanca_Cumle_Motoru_V64_6_Ana_Kitap.pdf | 150db7a92884309c73b77853b14307a75522a5f367acb524df06a0809d584730 |
+| Almanca_Kabul06_Denetim.json | 31d9477f4ce39b485d327b438a7d6b76c60dd216d9e63ee2f16393c4330332ea |
+Büyük dosyalar sohbet tesliminde; depoda metinsel kanıt.
