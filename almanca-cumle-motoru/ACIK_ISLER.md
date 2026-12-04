@@ -1,0 +1,23 @@
+# Kalan 15 iş grubu (kabul takip listesi)
+Her grup AÇIK; alt işlemler tamamlanmış olabilir. Kapanış için kaynak sürüm, alt madde ID, PDF sayfa, HTML öğe/işlev, test komutu/sonucu, tarih, kanıt dosyası/hash ve varsa bağımsız kontrol zorunlu. Bir başlığın yüzde hesabı = iki formatta geçerli doğrulanmış alt maddeler / tüm uygulanabilir kilitli alt maddeler. Kapsamı onaysız küçültme.
+
+| ID | İş | Önceki kazanım | Somut kapanış işi | İlgili başlık |
+|---|---|---|---|---|
+| I01 | Dil doğruluğu | V62 22 düzeltme kuralı, HTML 112/PDF 33 değişiklik | Tüm Almanca/Türkçe ve soru/cevaplar, HTML'ye özel kalan 6 kural PDF uyumu | 4,5,9,13,14 |
+| I02 | Kelime kartı | 2740 yapısal kayıt | Artikel, çoğul, çekim, anlam, seviye, benzersizlik ve örnek denetimi | 10,12 |
+| I03 | Telaffuz/ses | 7664 teknik MP3, ses dizini | Metin eşleşmesi, fonetik, Türkçe yaklaşık okunuş, ses oynatma | 2,10,14 |
+| I04 | Mikrofon/konuşma | 90 panel, 180 ses bağlantısı | Gerçek mikrofon kayıt/oynatma, ses tanıma, gerçek fonetik değerlendirme; transkript benzerliği fonetik değildir | 2,15 |
+| I05 | Görseller | V65 106 tekil dosya, 1168 referans kayıpsız | Bütün görüntüleri gerçek sayfa ve mobil/masaüstünde incele; sayfa 635 ve 11 kesişim; düzelt | 14,17 |
+| I06 | Kalıcı kayıt | İzole algoritma, birleşik yedek | Gerçek tarayıcı kapat/aç, hata defteri, tekrar, yedek geri yükleme, önceki kayıtlar | 6,8,15,17 |
+| I07 | Alıştırma çeşitliliği | 111 eski görev; V63 21/25 etiket, 90 ders >=12 etiket | 25 ayrı gerçek işlev, ders başına 12–16, her seviyeye uygun dağılım, cevap testleri | 7,16 |
+| I08 | Öğrenme yöntemleri | 990 görünüm | 90×11 aşama, 90×6 yöntem içerik/işlev kanıtı; Four Strands gerçek denge | 1,2,6,18 |
+| I09 | Hikâye bütünlüğü | 30 seviye grubu, 32 devam | 180 hikâye kronoloji, karakter, doğal iletişim; bağımsız ana uzunluk/CEFR | 3,4,5,12 |
+| I10 | Sarmal öğrenme | 89 bağlam görevi | Her dersin 1 ana + 2–3 eski gramer hedefi, bağlam aktarımı ve tekrar | 8,13 |
+| I11 | Oyunlaştırma | 5 oyun, 90 seçim | Alternatif sonlar, gerçek dallanma, puan/dağılım ve PDF karşılığı | 11 |
+| I12 | Yanlış öğretim | 459 tekrar incelendi, 50 değişiklik | Özgün 11 yasak, kişi dengesi, gereksiz tekrar ve cevap sızıntısı | 12,16 |
+| I13 | PDF/HTML eşitliği | Kaynak, ses eki, bağlantı doğrulama | İçerik ve işlev eşdeğerliği, 90×14 kontrol, tüm bağlantı/cevap/çevrimdışı, okuyucu testi | 17 |
+| I14 | Bağımsız üretim | Öz değerlendirme, model cevap | Geçerli alternatif cevabı yanlış saymayan anlam/doğruluk/uygunluk/akıcılık ölçümü | 15 |
+| I15 | Gerçek öğrenci | Ölçüm altyapısı | Bağımsız editör, pilot, 7/30/60 gün gerçek sonuç; süre dolmadan kapanmaz | 1,15,18 |
+
+## Sıradaki icra
+I06/I04/I13 için tam tarayıcı test engelini çöz. Bu engel olmadan yapılabilen dil ve içerik düzeltmeleri paralel değilse de sırayla yapılabilir. Kullanıcıyı tekrar tekrar aynı planla bekletme. Her oturum sonu gerçekten kapanan alt maddeyi yaz. Önceki V62–V66 planı iş dağılımıydı, kapanış garantisi değildi; V65'e kadar tam kapanış sağlanmadı.
