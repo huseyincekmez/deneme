@@ -20,3 +20,6 @@ Almanca_V48_Denetim.json, Almanca_V48_Sayfa_Dizini.csv, Almanca_V48_Tekrar_Denet
 ZIP'i tamamen çıkar. Almanca_Cumle_Motoru_V65.html, gorseller/, ses/ ve yardımcı JS/CSS/JSON dosyaları aynı konumda kalsın. V57 ders-verisi-v57.js/json, ses-dizini.js/json, v57.js/css; V58 v58-veri.json; V59 v59-new.json; V60 v60-atolye.html, v60-data.js/json, v60.js/css; V61 v61-backup.js; V63 v63.js; V64 v64-data.js, v64.js/css. V65 önceki kaynakları korudu; tam tarayıcı testi açık.
 ## Saklama sınırı
 Depo herkese açık ve mevcut GitHub araçları UTF-8 dosya oluşturma destekliyor; büyük ZIP/PDF dosyaları bu işlemde depoya aktarılmadı. GitHub'daki belgeler kalıcı devir kaydıdır; eğitim dosyalarının bağımsız yedekleri ayrı, uygun özel depoda tutulmalıdır. Her yeni sürümde gerçek dosya konumu ve hash bu envantere eklenir. Kayıtlar silinmez.
+
+## Kabul belgeleri güncellemesi (2026-12-04)
+ALT_MADDE_KABUL_MATRISI.md: 325 takip satırı, ilk oluşturma commit 2c242c72354888a375569b9b9f64cc67249fee35. KILITLI_KURALLAR.md madde 13 zorunlu yedi adım. Eğitim dosyaları değişmedi; önceki hashler aynen geçerli.
