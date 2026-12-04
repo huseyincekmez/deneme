@@ -44,3 +44,15 @@ A1/A2 V64 önceki hashler geçerli. Dosyalar sohbet tesliminde; GitHub'a büyük
 | Almanca_Cumle_Motoru_V64_2_Ana_Kitap.pdf | 1e909f58e69080d3a3e51679837ba0bf78bc7430c105dc145a10a6a3d1b47018 |
 | Almanca_Kabul02_Denetim.json | b488ad23bb7cad68fef0115b059878fe0ee2cdeac91a3ea7a9cf279ea4d4d954 |
 Sohbet teslimi; büyük dosyalar GitHub'a yüklenmedi. JSON 281 konumun ayrıntılı eşlemesi, PDF render/regresyon ve MP3 hashlerini içerir. GitHub kanitlar/KABUL_02.md. HTML ZIP ana dosya adı V65 olarak korunur. Yeni oturum hashleri doğrulayarak bu adaylardan devam etsin.
+
+## Kabul 03 — güncel adaylar
+| Dosya | SHA256 |
+|---|---|
+| Almanca_V65_3_Sesli_HTML.zip | 5fcfa2551e5b84324b1a49a46d772d08025a3fcebba5ccb838710d3ecdca5cf9 |
+| Almanca_V64_3_A1.pdf | 1ecd1ffbe8d4020914bb5cb4cecb08ddf6a2aad6286f7650fc4e05b009a3be30 |
+| Almanca_V64_3_A2.pdf | 9775d10bb20663f487fd6f5dc6a5f6d23f254654c751f67f7663d64e1f1ed574 |
+| Almanca_V64_3_B1.pdf | 517df4ceec0764f76890b619ecd1d2a6cd587dae0a74a21c78a7b16d1b4bf8d0 |
+| Almanca_Cumle_Motoru_V64_3_Ana_Kitap.pdf | bab8e4300617b60074bdfea490ed476b04a1da8648253dfed9b6b4fee8489d9c |
+| Almanca_Kabul03_Denetim.json | af59e95c33771d71632246dec44bda6dae6cafed16e8eb4e2a027e1ffa7a4dd6 |
+| static_html_reading_test.pdf | 2e4d92e6c9f533e0ed8ed7bc782b7a50c96eadacec40fd2c59d65695c1890c13 |
+Güncel sayfalar A1 718, A2 680, B1 1104, ALL 2506. Sohbet teslimi, büyük dosyalar GitHub'a aktarılmadı. Statik test PDF'si yalnız denetim kanıtı, eğitim cildi değildir. Kanıt özeti kanitlar/KABUL_03.md. Önceki adaylar geri dönüş için korunur.
