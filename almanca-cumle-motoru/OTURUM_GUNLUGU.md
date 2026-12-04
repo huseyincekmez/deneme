@@ -1,0 +1,40 @@
+# Oturum günlüğü (eklemeli kayıt)
+Eski kayıtlar silinmez. Bu başlangıç özeti önceki oturum raporlarına dayanır; tarih/kanıt olmadığı yerde yeni doğrulama iddia edilmez.
+
+| Sürüm | Önceki raporlanan çalışma | Açık sınır |
+|---|---|---|
+| V47–49 | 90 ders, 18 başlık, V48 tekrar denetimi, 3 cilt | V49 HTML tam kaynak bulunamadı |
+| V50–52 | 111 birikimli ek görev | Ana entegrasyon daha sonra V60 |
+| V53 | 459 tekrar kaydı kararları, 50 sorunun PDF değişimi | HTML daha sonra aktarıldı |
+| V54 | 788 fotoğraf yerleşimi, 279 sayfa, 90 ders taraması | Tüm görsel doğrulama açık |
+| V55 | 90 çalışma rotası | Four Strands yanlış yorumlanmıştı, %100 geri çekildi |
+| V56 | 7486 MP3; V43 HTML tabanı, 50 soru düzeltmesi | V49 eşdeğerliği, PDF ses ve fonetik açık |
+| V57 | Özgün Four Strands, 990 görünüm, 180 PDF ses eki, tekrar/yedek | Gerçek tarayıcı, mikrofon, PDF oynatma |
+| V58 | 32 devam sahnesi, 180 dinleme, 270 konuşma, 30 karma tekrar, 90 senaryo | Tek ana hikâye uzunluğu ve seviye |
+| V59 | 140 B1 kalıbı, 2740 başlık, 20 gramer istasyonu, 7658 MP3 | Tam dil/fonetik |
+| V60 | 111 ek görev, 9 sınav, 5 oyun, 7664 MP3 | 25 tür, gerçek kayıt, alternatif son |
+| V61 | Birleşik yedek, fotoğraf CSS, 10410 bağlantı | Tam tarayıcı, görsel ve dil |
+| V62 | 22 metin kuralı, 112 HTML/33 PDF değişiklik | 6 kural PDF açık, fonetik |
+| V63 | 89 bağlam görevi ve yedek entegrasyonu | 21/25 etiket, gerçek işlevler |
+| V64 | 90 konuşma paneli, 180 ses, 30 seviye grubu | Fiziksel mikrofon ve fonetik |
+| V65 | HTML 77.5→16.4 MB; 106 tekil görsel; V64 PDF denetimi | Tam tarayıcı/kayıt, görseller, PDF/HTML eşitliği |
+
+## 2026-12-04 — GitHub devir teslim kurulumu
+Amaç: sohbet kotası dolduğunda yeni sohbetin mevcut durumdan devam etmesi.
+Yapılan: V47 PDF 721–735 tasarım metni okundu, V65 denetim JSON'u okundu. Kurallar, şartname matrisi, mevcut durum, 15 iş, envanter ve oturum şablonu oluşturuldu.
+Eğitim dosyalarında yeni değişiklik yapılmadı. Yeni kapanan ana başlık yok. Geçerli taban V65 HTML + V64 PDF. GitHub depo herkese açık; büyük eğitim dosyaları ve kişisel veriler yüklenmedi.
+
+## Her yeni oturum şablonu
+- Tarih / oturum kimliği / başlangıç sürümü ve hash:
+- Okunan kaynaklar / önceki commit:
+- Hedef iş ID'leri ve özgün alt madde ID'leri:
+- Gerçekte değiştirilen dosya, satır/sayfa/öğe:
+- PDF test: yöntem, sonuç, kanıt:
+- HTML test: yöntem, sonuç, kanıt:
+- Regresyon testleri, başarı/başarısız/doğrulanamadı:
+- Bu oturum kapatılan alt maddeler:
+- 18 başlığın pay/payda oranı (bilinmiyorsa bilinmiyor):
+- 15 işin kapalı/açık durumu:
+- Açık engeller ve bir sonraki somut iş:
+- Yeni dosyalar ve hash, saklama konumu:
+- GitHub commit SHA (yazdıktan sonra doğrula):
