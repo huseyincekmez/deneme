@@ -12,3 +12,14 @@ Kullanıcının onayladığı proje kuralları. Bu dosya sohbet değiştiğinde 
 10. Her oturum başında GitHub dosyalarını oku, kaynakları doğrula, gerekli değişikliği uygula. Sonunda PROJE_DURUMU.md, ACIK_ISLER.md, DOSYA_ENVANTERI.md ve OTURUM_GUNLUGU.md güncelle; hangi alt maddeler kapandı/açık, PDF/HTML kanıtı, test, sürüm, hash, engel yaz. GitHub yazımını kontrol et. Sohbet dolsa da iş yeniden başlamaz.
 11. Kullanıcıya aynı soruları sorma, küçük kararlar için onay bekleme. Hedefi değiştirecek kararlar hariç. Kullanıcıya kanıtsız kesin bitiş süresi vaat etme.
 12. Kişisel veriler veya özel kayıtları herkese açık depoya koyma. Büyük paketleri güvenli depolama ve doğrulanabilir hash ile takip et.
+
+## 13. Zorunlu yedi adımlı kapanış sırası — kullanıcı talimatı, 2026-12-04
+Her ALT_MADDE_KABUL_MATRISI.md satırı için sırasıyla:
+1. Özgün alt maddeyi belirle (kimlik, hedef ve kabul şartı).
+2. PDF ve HTML'deki karşılığını bul (dosya/sürüm, sayfa, öğe/işlev).
+3. Eksik veya hatalı özelliği tespit et. Mevcut çalışır özellikleri koru. Hata yoksa gerekçeli "değişiklik gerekmiyor" kaydı.
+4. İki formatta da düzelt; gerek yoksa iki format için ayrı kanıtla gerekçelendir.
+5. Gerçek işlev testi yap (ilgili formatlarda; yalnızca kaynak taraması veya izole test tam kullanım kanıtı değildir).
+6. Önceki özelliklerin bozulmadığını doğrula (regresyon; içerik, ses, görsel, soru kimliği, kayıt, bağlantı).
+7. Kanıtla ve maddeyi kapat (iki formatın test sonuçları, sürüm/hash, tarih, kanıt konumu).
+Adımlar atlanamaz veya sıraları değiştirilemez. Bir adım başarısızsa aynı adımda kal, düzelt ve yeniden test et. Geri dönmek gerekirse ilgili adımı ve sonraki geçersiz testleri açık kaydet. Eski başarılı testler geçerli sürüme ve alt maddeye eşlenebiliyorsa kanıt olarak yeniden kullanılabilir. Fiziksel erişim/bağımsız pilot engeli varsa açık yaz; başka testle ikame ederek kapatma. Aynı anda birden çok alt madde çalışılabilir ancak her biri bu sırayı izler. Kullanıcıya her oturumda adım bazında sonuç, önceki/güncel kabul oranı, yeni kapanışlar ve açık engeller bildirilir. Her ilerleme, başarısız test dahil, GitHub'a yazılır ve geri okunarak doğrulanır. Öncelik yeni sürüm değil gerçek kapanıştır. Bu kayıt sonradan açık kullanıcı talimatı olmadan değiştirilemez.
