@@ -23,3 +23,13 @@ Depo herkese açık ve mevcut GitHub araçları UTF-8 dosya oluşturma destekliy
 
 ## Kabul belgeleri güncellemesi (2026-12-04)
 ALT_MADDE_KABUL_MATRISI.md: 325 takip satırı, ilk oluşturma commit 2c242c72354888a375569b9b9f64cc67249fee35. KILITLI_KURALLAR.md madde 13 zorunlu yedi adım. Eğitim dosyaları değişmedi; önceki hashler aynen geçerli.
+
+## Kabul 01 — güncel düzeltilmiş aday dosyaları
+| Dosya | SHA256 | Durum |
+|---|---|---|
+| Almanca_V65_1_Sesli_HTML.zip | eaa910a73b3210c0456ace651535fc1c2d352dd945996251d6f4e66043a2de27 | Güncel aday HTML; ana dosya adı V65 olarak korunuyor |
+| Almanca_Cumle_Motoru_V64_1_Ana_Kitap.pdf | 5fa1b78001ca9c023de8f5fe915fb613616fc50acf0e7451f471c9d598db681e | Güncel aday birleşik PDF |
+| Almanca_V64_1_B1.pdf | 4efeb4d02994a547a45f739fe0fc0884bf2e9ca632b09efb2a63ffed0da7ba04 | Güncel aday B1 |
+| Almanca_Kabul01_Denetim.json | a9c4f81d1fe1e47e2cc339d922aec8e898deba1767247b12c1e9b69fef3d07d3 | Ayrıntılı test raporu |
+| Almanca_Kabul01_Duzeltme_Kaniti.png | Hash kayıtlı değil | Önce/sonra görsel kanıtı |
+A1/A2 V64 önceki hashler geçerli. Dosyalar sohbet tesliminde; GitHub'a büyük dosyalar yüklenmedi. GitHub kanıt özeti: kanitlar/KABUL_01.md. Önceki kaynaklar korunur.
