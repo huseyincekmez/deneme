@@ -96,3 +96,16 @@ Kabul 06 (2026-12-04): V65.6 HTML / V64.6 PDF. 63 seviyeye özel gramer kartı (
 | Almanca_Cumle_Motoru_V64_6_Ana_Kitap.pdf | 150db7a92884309c73b77853b14307a75522a5f367acb524df06a0809d584730 |
 | Almanca_Kabul06_Denetim.json | 31d9477f4ce39b485d327b438a7d6b76c60dd216d9e63ee2f16393c4330332ea |
 Büyük dosyalar sohbet tesliminde; depoda metinsel kanıt.
+
+
+## Kabul 07 — güncel durum
+Kabul 07 (2026-12-04): V65.7 HTML / V64.7 PDF. 13.SARMAL statik öğretim içeriği kapalı; 90 dersin bir ana gramer + iki eski hedefi ve bağlama özel yeni görev/modeli iki formatta eşlendi. 86/325 (%26,46), 239 açık (232 doğrulama,7 düzeltme), 13. başlık 61/64, 12. başlık 25/28. 08.4 ve 17.05 kısmi. 900 HTML/1800 PDF alanı; 88 yeni fiziksel PDF sayfası, 994 link hedefi, 6141 önceki kapak dışı içerik akışı, 7766 eski ses eki, 5531 eski bağlantı, 8427 eski soru ID korundu; hedef dışı piksel farkı 0. 7791/7792 ZIP kaynağı aynı, CRC başarılı. Canlı etkileşim, öğrenci tekrarı, kalıcılık, fonetik ve bağımsız dil/pedagoji denetimi açık. 90 yeni görev soru motorunun 8427 kaydına dahil edilmedi; taslak otomatik kaydedilmez. Kanıt kanitlar/KABUL_07.md; güncel matris ALT_MADDE_KABUL_MATRISI.md.
+| Dosya | SHA256 |
+|---|---|
+| Almanca_V65_7_Sesli_HTML.zip | 90a0b79acba46e0476cbb7d60eb48436e66f861db81d309a2999b2cb7e61f117 |
+| Almanca_V64_7_A1.pdf | 588ca47de676d6d9158973ad6c92c0959acf71cf580a969f17a401fe1b0f0e2c |
+| Almanca_V64_7_A2.pdf | b8a4ca8b96ac7e57a592f1fc5ebf2465f78281f1509298d0d79a10765cfdddaf |
+| Almanca_V64_7_B1.pdf | a6052bef297ec606d6a934aaf34ba89b440461beb68e264a901207cb29c553d0 |
+| Almanca_Cumle_Motoru_V64_7_Ana_Kitap.pdf | 2f2165bfd4e5f7698b5d59aba7cfbcc385a0967e3e599460b834b4b107838b04 |
+| Almanca_Kabul07_Denetim.json | 7cf5066117703cec430f75a6d0ab73002993fb1cb997338b6e73ec6198a9b7a2 |
+Büyük dosyalar sohbet tesliminde; depoda metinsel kanıt.
