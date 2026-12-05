@@ -185,3 +185,8 @@ Kabul 14 (2026-12-05): 03.1,03.3,03.5 statik anlatı içeriği kabulü, 95/325 (
 | Almanca_Cumle_Motoru_V64_14_Ana_Kitap.pdf | 5a1b7c947330fa63a6bd1e988fbae1d38e445c7e08a0151f0155bc3bcb762dfb |
 | Almanca_Kabul14_Denetim.json | b442af1ead02192f69db6029ab6ce478421942bfe9ca4a0bb01fe9512aa72a78 |
 Sayfalar 913/900/1400/3180. Büyük paketler sohbet tesliminde.
+
+
+## Kabul 15 — 2026-12-05, kısmi içerik denetimi
+V65.14/V64.14 değişmedi. 03.4 ve 04.1–04.4 hedefleri: birleşik PDF indeksli gerçek market A1→A2→B1 ve anahtar A2→B1 sahneleri, beş temanın üçlü model kartları ve resmi CEFR ölçütü incelendi. Dört somut düzeltme adayı K15-P01–P04 kaydedildi; iki formatta uygulanmadı. Kütüphane'deki beş güncel ham dosya aktarımı yetki nedeniyle reddedildi, SHA256/HTML/render/regresyon doğrulanamadı; eski sürüme dönülmedi. Adım 2 PDF kısmi, son tamamlanan 1. Yeni kapanış 0; 98/325 (%30,15), 227 açık (220 doğrulama,7 düzeltme). Kanıt ve adaylar kanitlar/KABUL_15.md. Sonraki önkoşul yetkili güncel beş dosyanın ham baytları; 03.4 ve 04.1–04.4 kaldığı yerden, tüm 30 grup ve düzeltme adaylarıyla devam.
+Kabul 14'teki 5 SHA256 bu oturumda yeniden hesaplanmadı. Kütüphane dosya adları/boyutları KABUL_15.md'de, ham aktarım reddedildi; yeni eğitim dosyası yok.

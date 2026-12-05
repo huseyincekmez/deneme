@@ -86,3 +86,7 @@ Kabul 13 (2026-12-05): V65.13 HTML / V64.13 PDF. 03.2 özgün karakter öğretim
 
 ## Kabul 14 — güncel durum
 Kabul 14 (2026-12-05): 03.1,03.3,03.5 statik anlatı içeriği kabulü, 95/325 (%29,23) → 98/325 (%30,15), 227 açık (220 doğrulama,7 düzeltme). 03 başlık 4/5. 90 ana/yan çift 907 metin birimi, 90 yeni bağlama özel görev, 90 uzun okuma ve 90 farklı hazırlık dersi (85 birincil+5 tamamlayıcı). 65/65 paragraf/sayfa sınırı, 90 iletişim sorusu konumu, 78 yeni sayfa renderı, 916 yeni bağlantı. 6311 önceki sayfa akışı,7083 link,7772 ek,7792/7793 ZIP kaynak baytı eşit; 0 hedef dışı piksel. V65.14/V64.14. 03.4 kronoloji,04.1–04.4 CEFR, canlı tarayıcı/okuyucu, fonetik, bağımsız dil ve öğrenci pilotu açık. Kanıt: kanitlar/KABUL_14.md.
+
+
+## Kabul 15 — 2026-12-05, kısmi içerik denetimi
+V65.14/V64.14 değişmedi. 03.4 ve 04.1–04.4 hedefleri: birleşik PDF indeksli gerçek market A1→A2→B1 ve anahtar A2→B1 sahneleri, beş temanın üçlü model kartları ve resmi CEFR ölçütü incelendi. Dört somut düzeltme adayı K15-P01–P04 kaydedildi; iki formatta uygulanmadı. Kütüphane'deki beş güncel ham dosya aktarımı yetki nedeniyle reddedildi, SHA256/HTML/render/regresyon doğrulanamadı; eski sürüme dönülmedi. Adım 2 PDF kısmi, son tamamlanan 1. Yeni kapanış 0; 98/325 (%30,15), 227 açık (220 doğrulama,7 düzeltme). Kanıt ve adaylar kanitlar/KABUL_15.md. Sonraki önkoşul yetkili güncel beş dosyanın ham baytları; 03.4 ve 04.1–04.4 kaldığı yerden, tüm 30 grup ve düzeltme adaylarıyla devam.
