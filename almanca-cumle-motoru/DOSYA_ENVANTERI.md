@@ -159,3 +159,16 @@ Kabul 11 (2026-12-05): V65.11 HTML / V64.11 PDF. 90 özgün 05 iletişim hedefi 
 | Almanca_Cumle_Motoru_V64_11_Ana_Kitap.pdf | 7952dbc744effc2bce905787aac0fef7e3469c9663e5cf5b26d0e9b59b5f2b22 |
 | Almanca_Kabul11_Denetim.json | d18563553f24fe8acb8090a5878d28818dd9bc0779e586195d6a794d84c7c357 |
 Sayfalar 897/884/1384/3136. Büyük paketler sohbet tesliminde, depoda metinsel kanıt.
+
+
+## Kabul 12 — güncel durum
+Kabul 12 (2026-12-05): V65.12 HTML / V64.12 PDF. 18.01 kaynak-yöntem uyumu kabulü; 7 özgün kaynak gerçek yayın kayıtları/yazar açıklamalarına karşı doğrulandı. A1/A2 kaynakça eksikliği giderildi, dört PDF'ye 2 sayfa ve HTML #k12-research alanına kaynak, yöntem ve uygulama sınırı eklendi. 7 gerçek kitap örneği, 28 PDF kaynak kaydı, 7 HTML kaynak kaydı; 8 yeni fiziksel sayfa render, 9 URL hedefi her ciltte, 6297 eski kapak dışı içerik akışı, 7023 önceki bağlantı, 7766 eski dosya eki, 7792/7793 HTML ZIP kaynağı ve eski giriş/soru/ses/görsel öğeleri korundu. 93/325 (%28,62) -> 94/325 (%28,92), 231 açık (224 doğrulama,7 düzeltme); 18. başlık 1/4. Nation ve Dunlosky doğrudan yayınevi açılışı başarısız, indeksli özgün özet ve yazar açıklaması kullanıldı. Canlı tarayıcı/PDF okuyucu, 90 dersin uygulama kanıtı, bağımsız editör ve pilot açık. Yedi adım kuralı değişmedi. Her oturum sonunda 18 başlık tamamlanan/kalan tablosu ve önceki/güncel kabul oranı verilir. Kanıt kanitlar/KABUL_12.md.
+| Dosya | SHA256 |
+|---|---|
+| Almanca_V65_12_Sesli_HTML.zip | 1a88526f87428b9c1ad3a1cd28f117563ae1b5449170268a85b833c0f5e10701 |
+| Almanca_V64_12_A1.pdf | a148f7618374bd6d9239e99a13766eba88f24a0b0e5c23fda05ec9a126eb1eb6 |
+| Almanca_V64_12_A2.pdf | 7968304bf86d43c68e2fdf5f67447f6c042fff525430544fd8725bd02b03122c |
+| Almanca_V64_12_B1.pdf | 3702abc6c2cf137f5312b2b3aa6f787c890d3a96e074172edbd752929c0010e7 |
+| Almanca_Cumle_Motoru_V64_12_Ana_Kitap.pdf | ed8e0a5491a075d285a821d3a7cb852832efeff10876b895da0f41fbfcdf72da |
+| Almanca_Kabul12_Denetim.json | 3d71f104760401b1b146391f03f1f3c6b1c1ab7f03ee6deb34898f9153fe6b2c |
+Sayfalar 899/886/1386/3138. Büyük paketler sohbet tesliminde; depoda metinsel kanıt.
