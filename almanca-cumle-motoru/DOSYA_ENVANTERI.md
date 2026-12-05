@@ -172,3 +172,16 @@ Kabul 12 (2026-12-05): V65.12 HTML / V64.12 PDF. 18.01 kaynak-yöntem uyumu kabu
 | Almanca_Cumle_Motoru_V64_12_Ana_Kitap.pdf | ed8e0a5491a075d285a821d3a7cb852832efeff10876b895da0f41fbfcdf72da |
 | Almanca_Kabul12_Denetim.json | 3d71f104760401b1b146391f03f1f3c6b1c1ab7f03ee6deb34898f9153fe6b2c |
 Sayfalar 899/886/1386/3138. Büyük paketler sohbet tesliminde; depoda metinsel kanıt.
+
+
+## Kabul 14 — güncel durum
+Kabul 14 (2026-12-05): 03.1,03.3,03.5 statik anlatı içeriği kabulü, 95/325 (%29,23) → 98/325 (%30,15), 227 açık (220 doğrulama,7 düzeltme). 03 başlık 4/5. 90 ana/yan çift 907 metin birimi, 90 yeni bağlama özel görev, 90 uzun okuma ve 90 farklı hazırlık dersi (85 birincil+5 tamamlayıcı). 65/65 paragraf/sayfa sınırı, 90 iletişim sorusu konumu, 78 yeni sayfa renderı, 916 yeni bağlantı. 6311 önceki sayfa akışı,7083 link,7772 ek,7792/7793 ZIP kaynak baytı eşit; 0 hedef dışı piksel. V65.14/V64.14. 03.4 kronoloji,04.1–04.4 CEFR, canlı tarayıcı/okuyucu, fonetik, bağımsız dil ve öğrenci pilotu açık. Kanıt: kanitlar/KABUL_14.md.
+| Dosya | SHA256 |
+|---|---|
+| Almanca_V65_14_Sesli_HTML.zip | af8a65683904d6e3de806b56c852c9756e718a077a2a53063862b9e1a65ce1ac |
+| Almanca_V64_14_A1.pdf | 5c3716aa930ea69d2c10acd0b8ba6ce8d3bf3a8f480b90f59d6ce11f8784a810 |
+| Almanca_V64_14_A2.pdf | 5936fda71c1d505bed9039a81d4799d5c08c4d9ae48be2497aeae4cb53e14a8a |
+| Almanca_V64_14_B1.pdf | 413149556abfc0e22cbf5ca8c2e769ed7257148812f03918b64360a3ad7ea246 |
+| Almanca_Cumle_Motoru_V64_14_Ana_Kitap.pdf | 5a1b7c947330fa63a6bd1e988fbae1d38e445c7e08a0151f0155bc3bcb762dfb |
+| Almanca_Kabul14_Denetim.json | b442af1ead02192f69db6029ab6ce478421942bfe9ca4a0bb01fe9512aa72a78 |
+Sayfalar 913/900/1400/3180. Büyük paketler sohbet tesliminde.
