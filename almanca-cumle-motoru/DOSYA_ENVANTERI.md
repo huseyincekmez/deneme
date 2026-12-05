@@ -146,3 +146,16 @@ Kabul 10 (2026-12-05): V65.10 HTML / V64.10 PDF. 1075 Almanca-Türkçe çifti (9
 | Almanca_Cumle_Motoru_V64_10_Ana_Kitap.pdf | df063ba6049473c24113520e62859cd00cdd233212a5db9fcf1fa7d8bb421cd9 |
 | Almanca_Kabul10_Denetim.json | 6e269b94861ff22e659e2f7f8cb650a572be71428a67b47da59ac8f5b11eed07 |
 Sayfalar 895/882/1363/3115. Büyük paketler sohbet tesliminde, depoda metinsel kanıt.
+
+
+## Kabul 11 — güncel durum
+Kabul 11 (2026-12-05): V65.11 HTML / V64.11 PDF. 90 özgün 05 iletişim hedefi kart bazlı 720/720 alan ve kesin PDF/HTML konum eşleşmesi. 90 model iki PDF edisyonunda 180 erken cevap konumundan ayrı anahtara taşındı. 7 hedefe somut ikinci durum/model/Türkçe/gerekçe eklendi: 05.05.A2,05.08.B1,05.09.B1,05.16.A1,05.16.B1,05.19.B1,05.23.B1. 46 yeni fiziksel sayfa, 424 yeni link, 6217 değişmeyen eski PDF sayfa akışı, 38 hedefli eski sayfada dış piksel farkı 0, 6599 önceki link, 7766 ek payload korundu. HTML 7792/7793 eski ZIP girdisi eşit, CRC başarılı, soru/ses/görsel/script/giriş sırası aynı. 90 05 satırı ve 14.7/16.4/17.01/17.13 kısmi kanıt. Yeni kapanış 0, 93/325 (%28,62), 232 açık (225 doğrulama,7 düzeltme). Yönetilen tarayıcı politikası sürüyor; gerçek HTML/PDF okuyucu tıklama, ses, mikrofon, kayıt ve bağımsız dil/öğrenci testi açık. İki yeni yanıt aynı mevcut textarea'ya yazılır; iki ayrı denemenin zorunlu olduğu doğrulanmadı. Kanıt kanitlar/KABUL_11.md. Kullanıcının yedi adım kuralı değişmedi.
+| Dosya | SHA256 |
+|---|---|
+| Almanca_V65_11_Sesli_HTML.zip | a254cc197e19984fd636674633267006ec61c708685abb232b752b798f8f7380 |
+| Almanca_V64_11_A1.pdf | 27d35c20d425f7b8a7a7b962ff3219d82b5e4d75d21d1779dcd29303ac37ef59 |
+| Almanca_V64_11_A2.pdf | 19cbb6430446f77cd81e981d420ce58943bd4a7a4521991e0a256934ae7c112c |
+| Almanca_V64_11_B1.pdf | f16a8c06886ff2d07320cf76c536d4a8ef83cd321079065a9e5aecea86190e92 |
+| Almanca_Cumle_Motoru_V64_11_Ana_Kitap.pdf | 7952dbc744effc2bce905787aac0fef7e3469c9663e5cf5b26d0e9b59b5f2b22 |
+| Almanca_Kabul11_Denetim.json | d18563553f24fe8acb8090a5878d28818dd9bc0779e586195d6a794d84c7c357 |
+Sayfalar 897/884/1384/3136. Büyük paketler sohbet tesliminde, depoda metinsel kanıt.
