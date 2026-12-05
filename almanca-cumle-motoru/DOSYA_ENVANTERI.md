@@ -227,3 +227,20 @@ V64.16 PDF-only dört kaynak SHA256 ve K16 JSON envanterle eşleşti. V65.14 HTM
 | Almanca_V64_17_ALL_PDF_Aday.pdf | 3184 | e64ede00a884481df5698b83c8b17118590daa9eaf1e4f61c1f6878f803aea8f |
 | Kabul17_Denetim.json | — | dd68b7e3a1e424aec97c7da8d16ff27a4b2f7dca1d666669d56a28de483008f8 |
 | Kabul17_Gorsel_Kanit.png | — | 717d975ab4a8149c3404cccf91438a8bcc5ba7764fac4a7836792717e9b70c83 |
+
+
+## Kabul 18 — 2026-12-05 | Okuma navigasyonu, metin ve ses denetimi
+V64.17 dört PDF SHA256 4/4 eşleşti. 63 özgün uzun okuma sonu/126 fiziksel konumda boş açık renk arka plan geometrik ve piksel kontrolüyle bulundu, 252 yeni geri dönüş/iletişim bağlantısı eklendi. K17'nin 108 bağlantısıyla 90/90 okuma, iki edisyonda 180/180 son konum ve 360/360 hedef kontrolü başarılı. 90 gerçek Almanca okuma 27.450 kelime (A1 4985, A2 8047, B1 14418), önceki sayısal kayıtla 90/90 tam eşleşme; seçili Almanca ve Türkçe metinler cilt/ALL 90/90 normalize eşit. A1 151–201, A2 251–298, B1 451–558 kelime; yan cümle bağlayıcı işaret ortalaması 0,37/5,43/14,63. Bunlar seviye taraması ve seçili bağlam incelemesi, tüm satırların bağımsız dil editörü/CEFR kabulü değildir. Altı özgün görünür bağlam notu 12 fiziksel konumda: START tanışma varyantı, A1 banka einzahlen/abheben, A2 rezervasyon, B1 fiş/ürün iadesi, A2/B1 uzun anahtar kafe ile kısa ceket anlatısı ayrımı. Banka notu mevcut rota sayfasında (okuma sonuna sığmadı); diğer beşi okuma sayfasında. 134 farklı sayfa düzenlendi, yeni sayfa yok, hedef dışı piksel farkı 0, 6401 eski sayfa akışı, 8148 eski bağlantı, 7772 dosya eki korundu. İlk beyaz arka plan seçicisi 62/126 yer buldu; açık renk homojen zemin kontrolü 126/126. İlk A2 read24 seçicisi soruları da aldı, düzeltilince 90/90. İlk not textbox yüksekliği yetersizdi; kayıt edilmeden durduruldu, ölçülü satır yerleşimiyle tekrar PASS. 7772 fiziksel MP3 ekindeki 3246 benzersiz SHA256 payload'ın tamamı libsndfile ile tam PCM çözümleme, sonlu ve sıfır olmayan sinyal kontrolünden geçti (0 hata). Ses oynatma testi ffplay gerçek cihaz açamadı (ALSA default yok, /dev/snd yok); insan kulağıyla ses/doğru fonetik ve PDF okuyucuda MP3 oynatma açık. Chromium 144.0.7559.96 gerçek dosya açma denemesi ERR_BLOCKED_BY_ADMINISTRATOR, URLBlocklist=* ve AudioCaptureAllowed=false; politika atlatılmadı. V65.14 ZIP Kütüphane metadata bulundu, yetkili ham aktarım yine reddedildi; HTML değiştirilmedi. K15–K18 HTML aktarım manifesti 90 okuma ve hedef ID, K16 ve K18 notları ve K15 gerekliliklerini içerir; uygulanmış yama değildir. Yeni kapanış 0, 98/325 (%30,15), 227 açık (220 doğrulama,7 düzeltme). 03.4/04.1–04.4/17.EK.03–04 PDF kısmi kanıt genişletildi; ortak adım atlanmadı. Ortak taban V65.14/V64.14; PDF-only aday V64.18. Gerçek HTML, kayıt, mikrofon, PDF etkileşimi, tüm kronoloji/bağımsız dil, fonetik ve pilot açık. Kilitli kurallar değişmedi. Kanıt kanitlar/KABUL_18.md.
+
+| Aday / kanıt dosyası | Sayfa | SHA256 |
+|---|---:|---|
+| Almanca_V64_18_A1_PDF_Aday.pdf | 913 | aea53b96658d0c99906d10a6f7d37fcc6572b2c3bf0b97b754b4376c14d86043 |
+| Almanca_V64_18_A2_PDF_Aday.pdf | 902 | 9f9371f482d19533c664f719ad7a9c40d0bed1745621a2e7d1422da5fba0791e |
+| Almanca_V64_18_B1_PDF_Aday.pdf | 1402 | 522a693438c001943949702b978ca03a3a72e18935fe30af1c7fc993510bd86d |
+| Almanca_V64_18_ALL_PDF_Aday.pdf | 3184 | 0ef97e510ac702c0d9d749b512abe2c82c5f3116ae009251de6644f86b18d518 |
+| Kabul18_Denetim.json | — | 11b7aea813b0f8b33e5e432d04e2d60b0155325bf9f780e769c6b7216c2a8563 |
+| Kabul18_90_Okuma_Kaynak_Denetimi.json | — | 0a2fc8eca1de791aef0e36c1b3881e7de0280fe167323d515269e8ab0cc59546 |
+| Kabul18_HTML_Aktarim_Listesi.json | — | 703017b5b1d5c8327e57f0949b08203ea65985b13138babcdc6dd275f95dea00 |
+| Kabul18_Platform_Denetim.json | — | bd1cc61355ceb139d5244a96938f54ae54b5e2877bbe7832c3656e63fbd98d3b |
+| Kabul18_Ses_Denetim.json | — | 2cd8f3c1f3d399cc774199ce880f4d00a57586270c6129562004a3fb2288a273 |
+| Kabul18_Gorsel_Kanit.png | — | f407918bed4c47346169783ca3b1a543ca4ff1d7a534fc02085a57b4c453ae7e |
