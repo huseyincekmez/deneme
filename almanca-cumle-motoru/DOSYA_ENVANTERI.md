@@ -122,3 +122,14 @@ Kabul 08 (2026-12-04): V65.8 HTML / V64.8 PDF. 09.1–09.5 ve 14.4–14.5 statik
 | Almanca_Cumle_Motoru_V64_8_Ana_Kitap.pdf | 3f32d0211fa5a4836e3c385be1b3c34479cd1e3b85071c63bf91c5792c9110fb |
 | Almanca_Kabul08_Denetim.json | b8e0f10e4bf152f38100859d7dbb8f6c855803b203f9c1c1912d23e2930a629a |
 Sayfalar 894/881/1362/3114. Büyük paketler sohbet tesliminde, depoda metinsel kanıt.
+
+
+## Kabul 09 — güncel durum
+Kabul 09 (2026-12-05): V65.8 HTML ve V64.8 A1/A2 korunuyor; V64.9 B1/ALL. 2543 PDF yerleşimi tarandı, sayfa dışı 0; ALL 70 uyarı sayfası temas görselleri incelendi. 1127 HTML img, 104/104 kullanılan kaynak decode, üç portre DOM türünde statik contain/radius 0. Max portresi ALL 635/B1 170 oval kırpma ve oran hatası düzeltildi, dış piksel 0. 22398 eski akış, 4489 link, 5373 dosya eki eşit. 14.6,17.12,17.EK.02 kısmi; 93/325 (%28,62), 232 açık (225 doğrulama,7 düzeltme). Tam görsel/gerçek tarayıcı ve orijinal kaynak bütünlüğü açık. 14.1/14.7 bu oturum değiştirilmedi. Kanıt kanitlar/KABUL_09.md.
+| Dosya | SHA256 |
+|---|---|
+| Almanca_V64_9_B1.pdf | 86307930e543cacd1e845492e24fcc6256836521fce5e831ae0e92894103896a |
+| Almanca_Cumle_Motoru_V64_9_Ana_Kitap.pdf | 1f8fba0ae5a6a8e1a1b101db5ebd41aa87d95b5ae1dd75db0d8b20c9d1453dc5 |
+| Almanca_Kabul09_Denetim.json | e159823fb6c03bed16917bf8ec172cff975657a7b5edd6ce02b5c0e69ccbc5d5 |
+| Almanca_Kabul09_Portre_Kaniti.png | 11deb1c019dc86eb696d86ecff1089cc206ae02290eb09f7d1152653f6b4d91e |
+HTML V65.8 ve A1/A2 V64.8 hashleri Kabul 08 ile aynıdır. Büyük dosyalar sohbet tesliminde.
