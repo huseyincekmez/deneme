@@ -1,0 +1,16 @@
+# Kabul 20 | 2026-12-05
+
+## Kabul 20 — 2026-12-05 | Eğitim içeriği önceliği: 90 somut iletişim görevi
+Kullanıcı kalan 227 hedefin tamamlanmasını, bağlantı denetimlerinin ana iş olmamasını istedi. 18 başlık, 325 alt madde ve kilitli 13 kural değişmedi. 5/5 V65.19/V64.19 aday SHA256 envanterle eşleşti. 90 gerçek v42 iletişim kartı soru/model ve Türkçe karşılığı incelendi. Önceki kartlarda somut rol, miktar, süre, gözlem ve görev koşullarının eksikliği görüldü. 90 özgün durum ve göreve özel başarı hedefi hazırlandı ve iki formatta gerçek karta uygulandı. HTML'de mevcut cevap alanının önünde 90 görünür durum/görev kutusu; PDF'de ilgili 46 sayfada 240 fiziksel yerleşim (A1 30, A2 30, B1 ortak üç seviyeli kartlarda 90, ALL 90). 240 yeni özgün kart iddiası yok; 90 özgün içerik. Örnekler: market 500 g/3 € ve 1 kg/5 €; A2 sağlık belirtileri ve süreleri; B1 yanlış sipariş; çift banka çekimi; gözlenen düşme ile görülmeyen olayın ayrımı; eczacı talimatını uydurmadan aktar. Mevcut model cevaplar, sesler, kayıt anahtarları, eski ders ve soru kimlikleri değiştirilmedi. 7792/7793 ZIP girdisi byte-identical, ana HTML ekler çıkarılınca birebir; CRC PASS. Dört PDF eski byte prefix'leri aynen korundu, 46 sayfada hedef alan dışı piksel farkı 0, sayfa sayısı değişmedi; A1/ALL örnekleri gözle incelendi, en küçük yeni yazı 8,4 pt. PDF notları sayfa altındaki ayrı alanlarda (metin sıkıştırma veya mevcut cevap alanının üzerine bindirme yok), HTML ilgili kartta. İlk iki HTML uygulama çalıştırması zaman aşımı; doğrudan ID konumuyla yeniden çalıştırma PASS. K20 bağımsız dil editörü, gerçek konuşma, tüm 90 uzun okuma/180 hikâye dil ve kronoloji, tüm 227 kapanış değildir. 03.4/04/12/13 öncelikli 11 madde tam kapanmadı; 05.01–30 A1/A2/B1 hedeflerine 90 somut iletişim görev koşulu eklendi. Gerçek platform testi K19 yönetici kısıtlaması nedeniyle açık; bu oturumda yeniden denenmedi. Tam bağımsız editör/pilot ve 60 gün sonucu yok. Yeni kapanış 0, 98/325 (%30,15), 227 açık (220 doğrulama,7 düzeltme). Ortak yayın kabulü V65.14/V64.14, güncel çalışma adayları V65.20/V64.20. Gerçek eğitim içeriği önceliği devam eder. Kanıt kanitlar/KABUL_20.md.
+
+| Güncel çalışma adayı / kanıt | Sayfa | SHA256 |
+|---|---:|---|
+| Almanca_V65_20_Sesli_HTML_Aday.zip | — | dae2972def1067ba5e9975e3ae85c150eabbf62974a2183ee03179e97bc2044e |
+| Almanca_V64_20_A1_PDF_Aday.pdf | 913 | 9e7c022f1b202897311b20de8a5ef598d63257db000dc1009a9106dba8257d2d |
+| Almanca_V64_20_A2_PDF_Aday.pdf | 902 | b71a088c40f666e1320215175bf916386050f31d7136764ec374f5f5d8fc14bf |
+| Almanca_V64_20_B1_PDF_Aday.pdf | 1402 | 3dd54ccc88f27f8aaca0f2dea934101aa514e55b1e0f58260f3077c5a0166775 |
+| Almanca_V64_20_ALL_PDF_Aday.pdf | 3184 | 0fe5911460a6f9c7928ee2e3816dcf0f26cdc2bd4ab8bcf988e7b16078c5e20c |
+| Kabul20_Iletisim_Icerik_Denetimi.json | — | f4ec847ea9ef8ba7fc55c5ab088b895db2a64073aff91b1af2356af30958e93e |
+
+## Yerleşim
+A1 819–826; A2 791–798; B1 866–880; ALL 1850–1864. Ayrıntılı 90 soru/model, durum/görev metni ve 46 PDF sayfası konumları Kabul20_Iletisim_Icerik_Denetimi.json içinde. Bu işlem okuma metinlerini, sesleri ve öğrenci kaydını değiştirmez; 90 ana hikâyenin tamamının dilsel veya işlevsel kabulü yerine geçmez. Kural 13 adım 5 ve bağımsız inceleme açık.
