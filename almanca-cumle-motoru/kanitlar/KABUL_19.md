@@ -1,0 +1,22 @@
+# Kabul 19 | 2026-12-05
+
+## Kabul 19 — 2026-12-05 | HTML ham kaynak geri kazanımı ve K15–K18 aktarımı
+Kullanıcı V65.14 ZIP yükledi; SHA256 af8a65683904d6e3de806b56c852c9756e718a077a2a53063862b9e1a65ce1ac eşleşti; 7793/7793 CRC PASS. K18 aktarım manifesti hash eşleşti. 90 okuma/iletişim hedefi gerçek HTML DOM'da bulundu; mevcut k14-route ve v42-m ID'lerine 180 dönüş/iletişim bağlantısı, 15 K16/K18 bağlam notu, K15 iki ayrı yazılı market görevi ve üç gecikmeli model, altı ek görev bağlantısı ve iki ana hikâyeye dönüş (188 toplam yeni link) uygulandı. K15-P04 başlık 14 konum/8 dosyada düzeltildi. Yeni yazılı yoğurt/süt modeli eski ses ile değiştirilmedi; yeni ses üretilmedi. Üç model ALL 3182/3184 ile tam metin eşleşti. 90 seçili uzun okuma Almanca ve Türkçe normalleştirilmiş metin eşleşmesi 90/90 her dilde; ilk TR 89/90 sonucu K18 read30-A1 seçici iki cümleyi atladığı için, ALL 1530 ve A1 432 gerçek sayfalarından doğrulandı. Bu tam dil/CEFR veya bağımsız editör değildir. 7785/7793 ZIP payload birebir, 7664 MP3 ve 106 görsel birebir, 7658 ses dizini kaydı/0 eksik hedef, 5613 eski DOM ID, 12792 eski bağlantı, 1509 src, soru/yanıt/ses nitelikleri ve 1317 eski textarea anahtarı korundu. Sekiz JS sözdizimi kontrolü PASS, eski inline kod değişmedi. Eski HTML, ekleri çıkarıp başlık düzeltmesiyle karşılaştırılınca tam eşleşti. İlk parser offset adı ve ZipInfo mutasyonundan kaynaklı kontrol hataları giderildi; yeni textarea eski sıra anahtarlarını kaydırmaması için üç alan eski alanlardan sonra ek bölümde, derslerden bağlantılı olarak konumlandırıldı. Taslaklar için yeni kalıcı kayıt sözü yok. 
+Dört erişilebilir PDF'nin hashleri K18 nihai hash değil, K18 nav_sha256 ile 4/4 eşleşti: bağlam notu öncesi ara kayıt. 6 benzersiz not/12 fiziksel konum K18 kesin geometri ve metninden V64.19 ayrı dosyalara yeniden uygulandı; 6401 eski sayfa akışı, 8400 link, 7772 ek anotasyon nesnesi korunmuş, 12 render hedef dışı 0 piksel; yeni sayfa yok. Eski kaynak üzerine yazılmadı. ALL 1000 görsel kontrol edildi. Bu yeniden üretim önceki nihai hash ile aynı olması beklenmeyen yeni adaydır. 
+Gerçek Chromium 144.0.7559.96 HTML ve PDF açma denemeleri ERR_BLOCKED_BY_ADMINISTRATOR; URLBlocklist=* ve AudioCaptureAllowed=false, /dev/snd yok. Politika atlatılmadı. Görsel HTML render/gerçek tıklama, geri bildirim, yeniden açılış/kayıt, gerçek ses ve mikrofon/fonetik testi açık; K18 PCM sonucu ayrı. 03.4 ve 04.1–04.4 iki formatta hedefli içerik/rota eşleme ve düzeltme yapıldı, tüm kronoloji/CEFR/180 hikâye satır denetimi açık; 17.EK.03–04 gerçek işlev açık. 98/325 (%30,15), 227 açık (220 doğrulama,7 düzeltme); yeni kapanış 0. Ortak yayın kabulü önceki V65.14/V64.14; güncel senkronize çalışma adayları V65.19/V64.19. Kilitli kurallar ve şartname değişmedi. Kanıt kanitlar/KABUL_19.md.
+
+| Güncel aday / kanıt | Sayfa | SHA256 |
+|---|---:|---|
+| Almanca_V65_19_Sesli_HTML_Aday.zip | — | e055d5fb785d9f1df9d843e56395e87489b946ce5442ca4be83f2161f274ecab |
+| Almanca_V64_19_A1_PDF_Aday.pdf | 913 | bc9c353490fa189a25e1dc93bc343014932f0cb48ab322d309a083419b8a5da0 |
+| Almanca_V64_19_A2_PDF_Aday.pdf | 902 | 9fcdc36f8dee9a5f0fac3379ff82a67c5657f60032ccbd3079a341e660fb0fa6 |
+| Almanca_V64_19_B1_PDF_Aday.pdf | 1402 | 5a9ef22acca5d0e04a68ec7e50ba404975d1347c43314dae1b7ce4320e6519bb |
+| Almanca_V64_19_ALL_PDF_Aday.pdf | 3184 | f5fe3a2b5168d635d6b0006c939ba1d2183b0260aa162c9d38ef5e28c995f9fe |
+| Kabul19_HTML_Denetim.json | — | c7483dffb67d322cece58873166bb878ae04ff6e2866def845f1b5083d45cfcd |
+| Kabul19_Okuma_Eslesmesi.json | — | 61d40b806b7a6654d204298c38b33476114dfcbba735f7fbe4e8ab0e5bf3e4ec |
+| Kabul19_PDF_Kaynak_Onarimi.json | — | 82f65522d8b2e092f704c51b27d6535b41cdb90a918e9cc6cf805a8c124d59b1 |
+| Kabul19_Platform_Denetim.json | — | ba8978c1cc17f984b20e23e8724fef318d78cc92efef9c80253994ded5e41d41 |
+| Kabul19_Uygulanan_Aktarim.json | — | 2d0e215d7a3622567a044ac2354ea0aa53c29c2332de42cc4f053e0efe0c6f80 |
+
+## Sonraki öncelik
+Gerçek yetkili platform testi; iki formatın tüm içerik kapsamı ve bağımsız dil editörü/pilot. Kullanıcıdan aynı ZIP tekrar istenmeyecek; erişilebilir adayları doğrula. HTML paketini bütünüyle çıkar; Almanca_Cumle_Motoru_V65.html ismi korunmuştur. Sürüm geçişinde mevcut birleşik ve atölye yedekleri saklanır. Yeni K19 görevleri mevcut cevap kapısı ile bağlandı; runtime testi yapılmadan işlev başarı iddiası yok. Büyük eğitim dosyaları sohbet tesliminde, kişisel kayıtlar public depoda yok.
