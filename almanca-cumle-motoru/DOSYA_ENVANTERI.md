@@ -133,3 +133,16 @@ Kabul 09 (2026-12-05): V65.8 HTML ve V64.8 A1/A2 korunuyor; V64.9 B1/ALL. 2543 P
 | Almanca_Kabul09_Denetim.json | e159823fb6c03bed16917bf8ec172cff975657a7b5edd6ce02b5c0e69ccbc5d5 |
 | Almanca_Kabul09_Portre_Kaniti.png | 11deb1c019dc86eb696d86ecff1089cc206ae02290eb09f7d1152653f6b4d91e |
 HTML V65.8 ve A1/A2 V64.8 hashleri Kabul 08 ile aynıdır. Büyük dosyalar sohbet tesliminde.
+
+
+## Kabul 10 — güncel durum
+Kabul 10 (2026-12-05): V65.10 HTML / V64.10 PDF. 1075 Almanca-Türkçe çifti (90 dersin 907 özgün konuşma birimi ve 168 uzun/ek okuma paragrafı) iki PDF edisyonunda aynı veya komşu sayfada eşleşti. A1 362, A2 351, B1 362. 205 çeviri öğesi genel hide-tr sistemine bağlandı; izole screen render 205 görünür/0 gizli. 8036 legacy reveal düğmesi ve 1054 model/dikte details alanı mevcut yanıt şartına bağlandı, 15/15 mock olay testi; gerçek tarayıcı açık. 5 benzersiz PDF model cevabı 10 konumdan ayrı açıklamalı anahtarlara taşındı, 20 yeni link. 6237/6251 eski sayfa akışı birebir, 14 hedefli sayfada dış piksel 0, 6579 eski link, 7766 ek payload, 8427 soru ID, 16277 input ve 1317 textarea korundu; ZIP 7791/7792 eski girdi eşit, CRC PASS, 1 yeni JS. 14.1,14.7,16.4,17.02,17.11 kısmi; 93/325 (%28,62), 232 açık (225 doğrulama,7 düzeltme). Gerçek tarayıcı/PDF okuyucu, dil ve tüm cevap kapsamı açık. Kanıt kanitlar/KABUL_10.md.
+| Dosya | SHA256 |
+|---|---|
+| Almanca_V65_10_Sesli_HTML.zip | 4ffd1af5d14b67637f43dbf7b97d38a913b5e1d18f3c9be43a900921d977d069 |
+| Almanca_V64_10_A1.pdf | ce32bf065fec10b409b6a2f3ace2a4896fa0e6817e8e52d5925dc107a44d2ce6 |
+| Almanca_V64_10_A2.pdf | acf45bf2363376ac5a5aad6f2d3e7206f1e6800fdd628ddf6bbc67465181bad7 |
+| Almanca_V64_10_B1.pdf | 1e9a8cd4115c4a3fcf64dc1048f3dbd34850d6ac832fe80295cf9f348da72ee8 |
+| Almanca_Cumle_Motoru_V64_10_Ana_Kitap.pdf | df063ba6049473c24113520e62859cd00cdd233212a5db9fcf1fa7d8bb421cd9 |
+| Almanca_Kabul10_Denetim.json | 6e269b94861ff22e659e2f7f8cb650a572be71428a67b47da59ac8f5b11eed07 |
+Sayfalar 895/882/1363/3115. Büyük paketler sohbet tesliminde, depoda metinsel kanıt.
