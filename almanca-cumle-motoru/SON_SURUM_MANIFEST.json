@@ -1,12 +1,12 @@
 {
   "date": "2026-12-06",
-  "session": "K49",
+  "session": "K50",
   "canonical_baseline": "V65.34 HTML / V64.34 PDF",
   "acceptance": {
-    "closed": 162,
-    "open": 163,
+    "closed": 171,
+    "open": 154,
     "total": 325,
-    "new_closed": 5,
+    "new_closed": 9,
     "legacy_dual_format_closed": 125,
     "pdf_only_new_ids": [
       "07.02",
@@ -45,7 +45,16 @@
       "08.8",
       "15.2",
       "15.7",
-      "15.11"
+      "15.11",
+      "06.06",
+      "06.09",
+      "06.10",
+      "08.7",
+      "12.09.A1",
+      "12.09.A2",
+      "12.09.B1",
+      "15.1",
+      "15.5"
     ]
   },
   "files": [
@@ -299,6 +308,28 @@
       "audit": {
         "name": "K49_denetim.json",
         "sha256": "7caa8bc293e51f699aa3a5f209f070cec41679e0815783325b6ae69276eeb96e"
+      }
+    },
+    {
+      "name": "Almanca_K50_Sinav_PDF_Aday.pdf",
+      "pages": 3542,
+      "bytes": 197575698,
+      "sha256": "f3be11338aab2da4fcc0052665fc0eb34869e72f5d6814c14f77f28739874e28",
+      "source_sha256": "df8f21e5d6402592a80f62003164733b09fa6ed1009aaf9f474020a99cf4abf1",
+      "github_binary": false,
+      "storage_status": "private Drive K39 23 parts + K42–K50 deltas",
+      "delta": {
+        "name": "K50_PDF_delta.bin",
+        "bytes": 1455226,
+        "sha256": "d9d3d49040846edf8859c3f3c3b334b55e851c5e99dd0a9ca17ae0e1c57bc0f0"
+      },
+      "evidence": {
+        "name": "K50_Kanit_ve_Uretim.zip",
+        "sha256": "6c141c349aabba921ccfe0c73a33d2c655c7e4ddd5b98340565c153fe038826d"
+      },
+      "audit": {
+        "name": "K50_denetim.json",
+        "sha256": "8c755b9c7b42ee3d7a49450f2716f75a6df3c908176c08c178140936638b2093"
       }
     }
   ],
