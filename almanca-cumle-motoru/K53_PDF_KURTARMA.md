@@ -1,0 +1,2 @@
+# K53 PDF kurtarma
+K52_PDF_KURTARMA.md adımlarını uygula; K52 203329399 bayt SHA256 167d5ad655ccc0ef54def94a5dc60b01bbdd255e9ce373b86da152b0cc6009ce. Özel Drive'dan K53_PDF_delta.bin (1568463 bayt, SHA256 dd27313a842c3857f4d2a137ab4d338b25aa062b7d58fb9576c6706cb7424336) al; K52 baytlarının sonuna ekle. Çıktı 204897862 bayt SHA256 1dd237575798a70170b6b7c645b5ff93908a55b59b31a993cfabb43f931ae192. Orijinali değiştirme; hash tutmazsa kullanma. Kanıt ZIP ve denetim JSON aynı klasörde, manifestte hashleri var.
