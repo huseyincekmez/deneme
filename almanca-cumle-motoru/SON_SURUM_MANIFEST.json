@@ -1,12 +1,12 @@
 {
   "date": "2026-12-06",
-  "session": "K60",
+  "session": "K61",
   "canonical_baseline": "V65.34 HTML / V64.34 PDF",
   "acceptance": {
-    "closed": 201,
-    "open": 124,
+    "closed": 203,
+    "open": 122,
     "total": 325,
-    "new_closed": 1,
+    "new_closed": 2,
     "legacy_dual_format_closed": 125,
     "pdf_only_new_ids": [
       "07.02",
@@ -84,7 +84,9 @@
       "10.5",
       "08.10",
       "17.EK.05",
-      "15.3"
+      "15.3",
+      "06.EK",
+      "07.EK"
     ]
   },
   "files": [
@@ -580,6 +582,28 @@
       "audit": {
         "name": "K60_denetim.json",
         "sha256": "93634f858444ec8f29656381cbb730557ee8177a3c0572500867743fdfe1cc9d"
+      }
+    },
+    {
+      "name": "Almanca_K61_Ders_Rotasi_PDF_Aday.pdf",
+      "pages": 3542,
+      "bytes": 225737919,
+      "sha256": "267e758be776882da4092c4b814e75ff9f202332d2db36d17f21eb1d7d015ffb",
+      "source_sha256": "1bcb5b258cbf417c4cb86f78170d374390ce5252fea23f6f6d81a35d7126d542",
+      "github_binary": false,
+      "storage_status": "private Drive K39 base + K42–K61 deltas, 3/3 K61 SHA256 verified",
+      "delta": {
+        "name": "K61_PDF_delta.bin",
+        "bytes": 932523,
+        "sha256": "0ffa9468931c02d321276ff100a035920dfb3c834cd0369a5b4897adaa6f2161"
+      },
+      "evidence": {
+        "name": "K61_Kanit_ve_Uretim.zip",
+        "sha256": "f657a087848d4a39002610418fa66ea917d621eb2b3bca492298842614724d13"
+      },
+      "audit": {
+        "name": "K61_denetim.json",
+        "sha256": "aa89fe4dd96233be328e0848b26fb09c067e0739777bd25760c345a6d237733b"
       }
     }
   ],
