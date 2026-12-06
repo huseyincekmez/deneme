@@ -1,0 +1,2 @@
+# K44 PDF kurtarma
+K43_PDF_KURTARMA.md adımlarını uygula, 188545443 bayt K43 SHA256 93a3e21b56461c0adfe59a629f92bcdf78ee856fc3dc478077f49883848a3607. Özel Drive proje klasöründen K44_PDF_delta.bin (732478 bayt, SHA256 24c555d2617bac83551f98d0a9f2427d3e13099d53de1f344c58c98bd7a3a0ec) al; K43 baytlarının sonuna ekle. Çıktı 189277921 bayt SHA256 217073220687b09e5522582c66507e3330a1565feb1061f8c15162ce285cb434. Orijinali değiştirme. Kanıt ZIP ve denetim JSON manifestte.

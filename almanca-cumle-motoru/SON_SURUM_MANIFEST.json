@@ -1,12 +1,12 @@
 {
   "date": "2026-12-06",
-  "session": "K43",
+  "session": "K44",
   "canonical_baseline": "V65.34 HTML / V64.34 PDF",
   "acceptance": {
-    "closed": 131,
-    "open": 194,
+    "closed": 136,
+    "open": 189,
     "total": 325,
-    "new_closed": 1,
+    "new_closed": 5,
     "legacy_dual_format_closed": 125,
     "pdf_only_new_ids": [
       "07.02",
@@ -14,7 +14,12 @@
       "07.04",
       "07.05",
       "07.06",
-      "07.10"
+      "07.10",
+      "07.08",
+      "07.09",
+      "07.12",
+      "07.13",
+      "07.21"
     ]
   },
   "files": [
@@ -136,6 +141,28 @@
       "audit": {
         "name": "K43_denetim.json",
         "sha256": "5d85e0ba171b4add2bb9363546cf3c21724e23841fe07e9df506449992cf77a4"
+      }
+    },
+    {
+      "name": "Almanca_K44_Yazmali_PDF_Aday.pdf",
+      "pages": 3542,
+      "bytes": 189277921,
+      "sha256": "217073220687b09e5522582c66507e3330a1565feb1061f8c15162ce285cb434",
+      "source_sha256": "93a3e21b56461c0adfe59a629f92bcdf78ee856fc3dc478077f49883848a3607",
+      "github_binary": false,
+      "storage_status": "private Drive K39 23 parts + K42/K43/K44 deltas",
+      "delta": {
+        "name": "K44_PDF_delta.bin",
+        "bytes": 732478,
+        "sha256": "24c555d2617bac83551f98d0a9f2427d3e13099d53de1f344c58c98bd7a3a0ec"
+      },
+      "evidence": {
+        "name": "K44_Kanit_ve_Uretim.zip",
+        "sha256": "082d4ae0549b30fd832b415af2411847a6841ec73f38963001cfc84ac88c121f"
+      },
+      "audit": {
+        "name": "K44_denetim.json",
+        "sha256": "f7c7b0df0a5f645353e40d7181cb963fe740e18ff3ebccdda544ae96dcc81321"
       }
     }
   ],
