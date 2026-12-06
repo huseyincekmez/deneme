@@ -1,12 +1,12 @@
 {
   "date": "2026-12-06",
-  "session": "K61",
+  "session": "K62",
   "canonical_baseline": "V65.34 HTML / V64.34 PDF",
   "acceptance": {
     "closed": 203,
     "open": 122,
     "total": 325,
-    "new_closed": 2,
+    "new_closed": 0,
     "legacy_dual_format_closed": 125,
     "pdf_only_new_ids": [
       "07.02",
@@ -604,6 +604,54 @@
       "audit": {
         "name": "K61_denetim.json",
         "sha256": "aa89fe4dd96233be328e0848b26fb09c067e0739777bd25760c345a6d237733b"
+      }
+    },
+    {
+      "name": "Almanca_K62_Ses_Okunus_PDF_Aday.pdf",
+      "pages": 3542,
+      "bytes": 258436889,
+      "sha256": "da63506d59fa0a8ef21431e3c775a6b24339b9bf4f0d051056d7bff607044c47",
+      "source_sha256": "267e758be776882da4092c4b814e75ff9f202332d2db36d17f21eb1d7d015ffb",
+      "github_binary": false,
+      "storage_status": "private Drive K39 base + K42–K61 deltas + K62 four parts; 7/7 SHA256 metadata verified",
+      "delta": {
+        "name": "K62_PDF_delta.bin",
+        "bytes": 32698970,
+        "sha256": "2f71db10b4931aad2c7bb39dde8309e3ed3b9cc305f219f5a4f66a1333a47a55",
+        "parts": [
+          {
+            "name": "K62_PDF_delta.bin.part001",
+            "bytes": 8388608,
+            "sha256": "8e1dd6886dd6872b1ad76f214bdb6ccf40a4ee0d75dcd42db851f02c7982e71e"
+          },
+          {
+            "name": "K62_PDF_delta.bin.part002",
+            "bytes": 8388608,
+            "sha256": "1d94bec5c3cf0d5c784fdb8ed7607e757740ea831e058f4922d27de44fd99b73"
+          },
+          {
+            "name": "K62_PDF_delta.bin.part003",
+            "bytes": 8388608,
+            "sha256": "87b8c793121458563bf2d31c4b6265b14bd5eb082375ab0092887918406c9ffc"
+          },
+          {
+            "name": "K62_PDF_delta.bin.part004",
+            "bytes": 7533146,
+            "sha256": "357afb0c304571b6c6b6ba5d51fd018c046b1cba58b691a816c40f3800a365fa"
+          }
+        ],
+        "manifest": {
+          "name": "K62_delta_manifest.json",
+          "sha256": "b5dd5c46f0fc23afc5624502143e597fa691225e018edefbe48caee048ff340c"
+        }
+      },
+      "evidence": {
+        "name": "K62_Kanit_ve_Uretim.zip",
+        "sha256": "5e62285fd4d84dc51b571d9e789c79445f80f79773b5bd8010ad8916237a2aa8"
+      },
+      "audit": {
+        "name": "K62_denetim.json",
+        "sha256": "2a350e58e818b95f59b97df9a1e99efdae35ca720523192dbb191b6a1a62bcf0"
       }
     }
   ],
