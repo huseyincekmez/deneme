@@ -1,10 +1,10 @@
 {
   "date": "2026-12-06",
-  "session": "K51",
+  "session": "K52",
   "canonical_baseline": "V65.34 HTML / V64.34 PDF",
   "acceptance": {
-    "closed": 177,
-    "open": 148,
+    "closed": 183,
+    "open": 142,
     "total": 325,
     "new_closed": 6,
     "legacy_dual_format_closed": 125,
@@ -60,7 +60,13 @@
       "07.19",
       "07.20",
       "08.1",
-      "17.09"
+      "17.09",
+      "06.05",
+      "06.08",
+      "06.11",
+      "08.6",
+      "15.4",
+      "17.13"
     ]
   },
   "files": [
@@ -358,6 +364,28 @@
       "audit": {
         "name": "K51_denetim.json",
         "sha256": "f1068a56990a364244525514c09b4488bfa84ab1e60afcb837172b93340e8285"
+      }
+    },
+    {
+      "name": "Almanca_K52_Diyalog_PDF_Aday.pdf",
+      "pages": 3542,
+      "bytes": 203329399,
+      "sha256": "167d5ad655ccc0ef54def94a5dc60b01bbdd255e9ce373b86da152b0cc6009ce",
+      "source_sha256": "dd53ff0d113a14bce8681809c7f1aca9e07c42c3034f605e14a6d171dc48fda6",
+      "github_binary": false,
+      "storage_status": "private Drive K39 23 parts + K42–K52 deltas",
+      "delta": {
+        "name": "K52_PDF_delta.bin",
+        "bytes": 1682534,
+        "sha256": "17abcb9abfc0f8d029e093cc2c0056a53fad9ebea5320e3a4263f4f957853300"
+      },
+      "evidence": {
+        "name": "K52_Kanit_ve_Uretim.zip",
+        "sha256": "bb083223004032118e848e079d55eb962c0511c80fe6315e6e19c320042ec0c2"
+      },
+      "audit": {
+        "name": "K52_denetim.json",
+        "sha256": "0c04df6f997f25f8f50df8c984600f222460946ca333eecbe2e0b716b13f1760"
       }
     }
   ],
