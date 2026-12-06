@@ -1,0 +1,144 @@
+{
+  "session": 36,
+  "date": "2026-12-06",
+  "source": "Kabul34_Alistirma_Denetim.json indeksli metin",
+  "source_recorded_sha256": "4752916ee0fef59420f6f38d22d27ced4d656b513e722c2db908dbd12ad21551",
+  "version": "V65.34/V64.34",
+  "targets": [
+    "07.24",
+    "17.11",
+    "17.EK.01"
+  ],
+  "patches": [
+    {
+      "id": "A1-MARKT-37",
+      "line": 886,
+      "prompt": "Am Montag brauche ich keinen Käse. Ich brauche ein Brot.",
+      "old": "Ich habe Brot. Brauchst du auch Wasser?",
+      "answer": "Ich habe Brot. Brauchst du auch Wasser?",
+      "accepted_examples": [
+        "Ich habe ein Brot für dich.",
+        "Hier ist ein Brot."
+      ],
+      "tr": "Ekmeğim var. Suya da ihtiyacın var mı?",
+      "why": "kein Käse ifadesi peynir istenmediğini, ein Brot ekmek istendiğini gösterir. Cevap önce ekmek ihtiyacını karşılıyor. Su sorusu zorunlu değil; uygun bir ek teklif olabilir.",
+      "locations": {
+        "A1": {
+          "prompt": 20,
+          "answer": 226
+        },
+        "ALL": {
+          "prompt": 40,
+          "answer": 777
+        }
+      },
+      "oldwhy": "Yan hikâyeden bir örnek. Anlamlı farklı cevaplar da kabul edilebilir.",
+      "applied": false
+    },
+    {
+      "id": "A1-HEALTH-37",
+      "line": 2287,
+      "prompt": "Wie geht es dir heute?",
+      "old": "Mir geht es besser. Ich habe heute keinen Termin.",
+      "answer": "Mir geht es besser. Ich habe heute keinen Termin.",
+      "accepted_examples": [
+        "Mir geht es heute besser.",
+        "Mir geht es gut, danke."
+      ],
+      "tr": "Daha iyiyim. Bugün randevum yok.",
+      "why": "Wie geht es dir? kişinin nasıl olduğunu sorar. Mir geht es besser doğrudan cevap verir; mir Dativ kişi zamiridir. Randevu bilgisi ek ayrıntıdır, doğru cevap için zorunlu değildir.",
+      "locations": {
+        "A1": {
+          "prompt": 47,
+          "answer": 234
+        },
+        "ALL": {
+          "prompt": 67,
+          "answer": 802
+        }
+      },
+      "oldwhy": "Yan hikâyeden bir örnek. Anlamlı farklı cevaplar da kabul edilebilir.",
+      "applied": false
+    },
+    {
+      "id": "A1-POST-37",
+      "line": 3334,
+      "prompt": "Schickst du das Paket nach Berlin?",
+      "old": "Nein, ich schicke es in die Türkei.",
+      "answer": "Nein, ich schicke es in die Türkei.",
+      "accepted_examples": [
+        "Nein, ich schicke das Paket in die Türkei.",
+        "Nein, das Paket geht in die Türkei."
+      ],
+      "tr": "Hayır, onu Türkiye'ye gönderiyorum.",
+      "why": "Nein ile Berlin hedefi reddedilir. Şehirler için nach Berlin, artikelli ülke die Türkei için yön bildiren in die Türkei kullanılır. es, das Paket yerine geçer.",
+      "locations": {
+        "A1": {
+          "prompt": 65,
+          "answer": 240
+        },
+        "ALL": {
+          "prompt": 85,
+          "answer": 808
+        }
+      },
+      "oldwhy": "Yan hikâyeden bir örnek. Anlamlı farklı cevaplar da kabul edilebilir.",
+      "applied": false
+    },
+    {
+      "id": "A1-BANK-37",
+      "line": 3696,
+      "prompt": "Hast du jetzt ein Konto?",
+      "old": "Ja. Meine Karte kommt per Post.",
+      "answer": "Ja. Meine Karte kommt per Post.",
+      "accepted_examples": [
+        "Ja, ich habe jetzt ein Konto.",
+        "Ja, ich habe jetzt ein Konto. Meine Karte kommt per Post."
+      ],
+      "tr": "Evet. Kartım postayla geliyor.",
+      "why": "Hast du ...? evet/hayır sorusudur. Ja veya Ja, ich habe jetzt ein Konto. doğrudan yanıt verir. per Post gönderim şeklini belirtir ve zorunlu değildir.",
+      "locations": {
+        "A1": {
+          "prompt": 73,
+          "answer": 242
+        },
+        "ALL": {
+          "prompt": 93,
+          "answer": 827
+        }
+      },
+      "oldwhy": "Yan hikâyeden bir örnek. Anlamlı farklı cevaplar da kabul edilebilir.",
+      "applied": false
+    },
+    {
+      "id": "A1-FREUND-37",
+      "line": 5442,
+      "prompt": "Wo bist du? Ich bin schon am Eingang.",
+      "old": "Ich bin gleich da. Warte bitte zwei Minuten.",
+      "answer": "Ich bin fast am Eingang. Warte bitte zwei Minuten.",
+      "accepted_examples": [
+        "Ich bin gleich da. Warte bitte zwei Minuten.",
+        "Ich bin noch nicht am Eingang. Ich bin gleich da."
+      ],
+      "tr": "Neredeyse girişteyim. Lütfen iki dakika bekle.",
+      "why": "Wo bist du? konum sorar. fast am Eingang yakın konumu açıklar; bitte ile bekleme ricası kurulur. Eski cevap iletişimsel olarak makuldür ve doğal alternatif olarak korunur.",
+      "locations": {
+        "A1": {
+          "prompt": 106,
+          "answer": 252
+        },
+        "ALL": {
+          "prompt": 126,
+          "answer": 855
+        }
+      },
+      "oldwhy": "Yan hikâyeden bir örnek. Anlamlı farklı cevaplar da kabul edilebilir.",
+      "applied": false
+    }
+  ],
+  "raw_sources_verified": false,
+  "applied": false,
+  "closed": 0,
+  "open": 200,
+  "notes": "Beş özgün soru için genel açıklama yerine göreve özel gerekçe ve doğal örnek cevap hazırlandı. Bunlar beş matris maddesi değildir; eski kanonik cevapların dördü aynen korunur, beşincisi daha doğrudan alternatifle önerilir. Konuşma üretiminde örnekler kapsamlı kabul listesi değildir; tanınmayan anlamlı yanıt kesin yanlış sayılmamalı. İki formatta yerleştirme, sayfa kontrolü, ses/cevap motoru ve regresyon yapılmadı. Github tam ağaçta 44 kayıt, eğitim adayları yok; release ve Actions artifact listeleri boş. Bağlı Drive'da üç dosya ad parçası için sonuç yok; yeni sohbet dosya listesi boş."
+}
