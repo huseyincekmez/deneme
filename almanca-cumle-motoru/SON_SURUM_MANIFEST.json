@@ -1,10 +1,10 @@
 {
   "date": "2026-12-06",
-  "session": "K55",
+  "session": "K56",
   "canonical_baseline": "V65.34 HTML / V64.34 PDF",
   "acceptance": {
-    "closed": 194,
-    "open": 131,
+    "closed": 196,
+    "open": 129,
     "total": 325,
     "new_closed": 2,
     "legacy_dual_format_closed": 125,
@@ -77,7 +77,9 @@
       "15.8",
       "15.9",
       "15.6",
-      "15.10"
+      "15.10",
+      "13.02.B1",
+      "13.03.B1"
     ]
   },
   "files": [
@@ -463,6 +465,28 @@
       "audit": {
         "name": "K55_denetim.json",
         "sha256": "6adfc17246f72349a788cc13dfe6eacb434b7031f6c79d7c13e8229baf6c2a79"
+      }
+    },
+    {
+      "name": "Almanca_K56_Degerlendirme_PDF_Aday.pdf",
+      "pages": 3542,
+      "bytes": 211780985,
+      "sha256": "7a7bf666cf8d83b382f4effc1b89622e1574321087ecb16f86e16ff80a5766a2",
+      "source_sha256": "8de41fc594a8311949cbf184fe05b36fd5602640884701bdd82c85b1d80e8285",
+      "github_binary": false,
+      "storage_status": "private Drive K39 base + K42–K56 deltas, 3/3 K56 SHA256 verified",
+      "delta": {
+        "name": "K56_PDF_delta.bin",
+        "bytes": 2029364,
+        "sha256": "f837c8f2fdf9cb550499a60dbf2f8169d3c17320c55b6f91bd0d1e3cd33b9b26"
+      },
+      "evidence": {
+        "name": "K56_Kanit_ve_Uretim.zip",
+        "sha256": "5c7a864f0cdd98d8b8a988bb18d7517426b349c209672385102da7ee5c1df3ea"
+      },
+      "audit": {
+        "name": "K56_denetim.json",
+        "sha256": "58ec5cc3d339a4315c5b0eb90609b8deabf717b355ee3eaf0ecaf3bc04af2334"
       }
     }
   ],
