@@ -1,12 +1,12 @@
 {
   "date": "2026-12-06",
-  "session": "K58",
+  "session": "K59",
   "canonical_baseline": "V65.34 HTML / V64.34 PDF",
   "acceptance": {
-    "closed": 198,
-    "open": 127,
+    "closed": 200,
+    "open": 125,
     "total": 325,
-    "new_closed": 0,
+    "new_closed": 2,
     "legacy_dual_format_closed": 125,
     "pdf_only_new_ids": [
       "07.02",
@@ -81,7 +81,9 @@
       "13.02.B1",
       "13.03.B1",
       "06.02",
-      "10.5"
+      "10.5",
+      "08.10",
+      "17.EK.05"
     ]
   },
   "files": [
@@ -533,6 +535,28 @@
       "audit": {
         "name": "K58_denetim.json",
         "sha256": "fad396de1c9ff47fe1b77f33071765742f9163d8e6cba82470a62c88a46cd3ca"
+      }
+    },
+    {
+      "name": "Almanca_K59_Hedef_Takip_PDF_Aday.pdf",
+      "pages": 3542,
+      "bytes": 224226783,
+      "sha256": "93656cb0a0ec80d532fb11ea6653ade9b7561aefaa2324e47a58214faa675bd5",
+      "source_sha256": "4a439e642c18dcc83e50074589caa86115bafff7d709dd5e434f4623305ba0f4",
+      "github_binary": false,
+      "storage_status": "private Drive K39 base + K42–K59 deltas, 3/3 K59 SHA256 verified, full byte-identical recovery tested",
+      "delta": {
+        "name": "K59_PDF_delta.bin",
+        "bytes": 2971817,
+        "sha256": "f2f11bcb27337a7890eb33e74ccfdc550ddfd5295fc1b4a8485e11bbb3fd96f4"
+      },
+      "evidence": {
+        "name": "K59_Kanit_ve_Uretim.zip",
+        "sha256": "8cdd0da953a62243a78c33c56a2b2a2cd506e84bb628a1cd331f1b035a5267a1"
+      },
+      "audit": {
+        "name": "K59_denetim.json",
+        "sha256": "9cc386999a79a6f9207e28162713fad18eedcb408d813dcb68818e3332c467aa"
       }
     }
   ],
