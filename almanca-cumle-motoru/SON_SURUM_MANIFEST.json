@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "session": "K39",
+  "session": "K40",
   "canonical_baseline": "V65.34 HTML / V64.34 PDF",
   "acceptance": {
     "closed": 125,
@@ -54,7 +54,7 @@
       "sha256": "b0b0af31b20e7a87dda3b480193c7d602ffe18c1e26825b4db9708bf69283e60",
       "source_sha256": "a8bc26cfdfd8161c8dfb9544152eaced1c50fea4f3874a6c0067ff65be3b24d5",
       "github_binary": false,
-      "storage_status": "current container partial candidate, large-file persistent backup unresolved"
+      "storage_status": "private Google Drive K39_PDF_Yedek, 23/23 parts SHA256 verified, recovery manifest available"
     },
     {
       "name": "K39_Arsiv_13_Sayfa.pdf",
@@ -70,6 +70,20 @@
       "sha256": "90a0adf11d36bc06fdd839d81a1302cd371bd3c033adb5a44c374538e4a0fbcf",
       "github_binary": false,
       "storage_status": "private Google Drive Almanca_Cumle_Motoru folder; SHA256 verified"
+    },
+    {
+      "name": "Almanca_V65_14_Sesli_HTML.zip",
+      "folder": "V65_14_Yedek",
+      "parts": 20,
+      "bytes": 162795398,
+      "sha256": "af8a65683904d6e3de806b56c852c9756e718a077a2a53063862b9e1a65ce1ac",
+      "manifest_sha256": "3b197c69d2af84aacc0f0c82903c0df13923ddbe12a3204b3c4b93ec654ec6cc",
+      "drive_metadata_verified": 20,
+      "crc_entries": 7793,
+      "version": "V65.14",
+      "latest": false,
+      "github_binary": false,
+      "storage_status": "private Google Drive V65_14_Yedek, 20/20 parts SHA256 verified; older HTML backup"
     }
   ],
   "storage_blockers": [
@@ -78,5 +92,50 @@
     "GitHub connector no local binary upload/release asset path"
   ],
   "rule": "14. locked compactness and durable files",
-  "page_change": -13
+  "page_change": 0,
+  "backup": {
+    "date": "2026-12-06",
+    "session": "K40",
+    "storage": "private Google Drive / Almanca_Cumle_Motoru",
+    "note": "Repository is public; no private Drive IDs, access URLs or binary education files posted. GitHub connector has no direct release/LFS upload. All raw bytes durably stored in private Drive; GitHub holds recovery information. V65.14 is older than V65.34, not canonical.",
+    "files": [
+      {
+        "name": "Almanca_V65_14_Sesli_HTML.zip",
+        "folder": "V65_14_Yedek",
+        "parts": 20,
+        "bytes": 162795398,
+        "sha256": "af8a65683904d6e3de806b56c852c9756e718a077a2a53063862b9e1a65ce1ac",
+        "manifest_sha256": "3b197c69d2af84aacc0f0c82903c0df13923ddbe12a3204b3c4b93ec654ec6cc",
+        "drive_metadata_verified": 20,
+        "crc_entries": 7793,
+        "version": "V65.14",
+        "latest": false
+      },
+      {
+        "name": "Almanca_K39_Sade_ALL_PDF_Aday.pdf",
+        "folder": "K39_PDF_Yedek",
+        "parts": 23,
+        "bytes": 185579139,
+        "sha256": "b0b0af31b20e7a87dda3b480193c7d602ffe18c1e26825b4db9708bf69283e60",
+        "manifest_sha256": "03dcd51052b5717f39817536d03ce74827626c724f6f887d58cc75b7ebce5bc9",
+        "drive_metadata_verified": 23,
+        "pages": 3542,
+        "version": "K39",
+        "latest_pdf_candidate": true
+      }
+    ],
+    "part_size": 8388608,
+    "readback_sample": {
+      "name": "Almanca_V65_14_Sesli_HTML.zip.part001",
+      "sha256": "bcab85150212c112c73a32110446f5225a0c5a3ed2cc636e7d5d93bf812a9f26",
+      "drive_to_container_verified": true
+    },
+    "latest_html_missing": "Almanca_V65_34_Sesli_HTML_Aday.zip",
+    "latest_html_sha256": "396a9033692aa2866591be54f27d62e14208cf099077b727306dbd2fd08c416b",
+    "acceptance": {
+      "closed": 125,
+      "open": 200,
+      "new_closed": 0
+    }
+  }
 }
