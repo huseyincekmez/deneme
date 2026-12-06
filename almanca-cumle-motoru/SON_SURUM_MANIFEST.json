@@ -1,10 +1,10 @@
 {
   "date": "2026-12-06",
-  "session": "K44",
+  "session": "K45",
   "canonical_baseline": "V65.34 HTML / V64.34 PDF",
   "acceptance": {
-    "closed": 136,
-    "open": 189,
+    "closed": 141,
+    "open": 184,
     "total": 325,
     "new_closed": 5,
     "legacy_dual_format_closed": 125,
@@ -19,7 +19,12 @@
       "07.09",
       "07.12",
       "07.13",
-      "07.21"
+      "07.21",
+      "07.07",
+      "07.11",
+      "07.15",
+      "07.16",
+      "07.17"
     ]
   },
   "files": [
@@ -163,6 +168,28 @@
       "audit": {
         "name": "K44_denetim.json",
         "sha256": "f7c7b0df0a5f645353e40d7181cb963fe740e18ff3ebccdda544ae96dcc81321"
+      }
+    },
+    {
+      "name": "Almanca_K45_Alistirma_PDF_Aday.pdf",
+      "pages": 3542,
+      "bytes": 190884185,
+      "sha256": "59ba09e77bbfd08dde78e090f840976f18955ac12b21fdd6810f34124c7d3136",
+      "source_sha256": "217073220687b09e5522582c66507e3330a1565feb1061f8c15162ce285cb434",
+      "github_binary": false,
+      "storage_status": "private Drive K39 23 parts + K42–K45 deltas",
+      "delta": {
+        "name": "K45_PDF_delta.bin",
+        "bytes": 1606264,
+        "sha256": "69ec89e6eb5b9a9a01dd4f2686cd8a250ddef74d338590ae1f5886124f515c69"
+      },
+      "evidence": {
+        "name": "K45_Kanit_ve_Uretim.zip",
+        "sha256": "41c6c2febd44687595875ad1f5ae2f8a578c6ab9e2923709c337aade3e7465b7"
+      },
+      "audit": {
+        "name": "K45_denetim.json",
+        "sha256": "780885cd5a6f71da98987d08352b22d7db6710069a2d765762da5c670d8aac57"
       }
     }
   ],
