@@ -1,12 +1,12 @@
 {
   "date": "2026-12-06",
-  "session": "K53",
+  "session": "K54",
   "canonical_baseline": "V65.34 HTML / V64.34 PDF",
   "acceptance": {
-    "closed": 190,
-    "open": 135,
+    "closed": 192,
+    "open": 133,
     "total": 325,
-    "new_closed": 7,
+    "new_closed": 2,
     "legacy_dual_format_closed": 125,
     "pdf_only_new_ids": [
       "07.02",
@@ -73,7 +73,9 @@
       "02.4",
       "06.01",
       "11.6",
-      "11.7"
+      "11.7",
+      "15.8",
+      "15.9"
     ]
   },
   "files": [
@@ -416,6 +418,28 @@
         "name": "K53_denetim.json",
         "sha256": "0c9cc2339c65f2929927810aabdf616fdae82147608d1b8f9b9acf5c451a7288"
       }
+    },
+    {
+      "name": "Almanca_K54_Sinav_PDF_Aday.pdf",
+      "pages": 3542,
+      "bytes": 205978412,
+      "sha256": "b325fe74dbaf811b6edfcf720c0073d44607d62824ac2162e873a5e4cb544623",
+      "source_sha256": "1dd237575798a70170b6b7c645b5ff93908a55b59b31a993cfabb43f931ae192",
+      "github_binary": false,
+      "storage_status": "private Drive K39 base + K42–K54 deltas, 3/3 K54 SHA256 verified",
+      "delta": {
+        "name": "K54_PDF_delta.bin",
+        "bytes": 1080550,
+        "sha256": "e2d87d79c5e445593171188c2ab407cd142182560263e2d66a5b321b3c35b346"
+      },
+      "evidence": {
+        "name": "K54_Kanit_ve_Uretim.zip",
+        "sha256": "c5286fe12a01d3a84653813e5f40f9af6aa36f49f811d025d8f95774f8b5bae0"
+      },
+      "audit": {
+        "name": "K54_denetim.json",
+        "sha256": "d5d04b5c5955dfbbce0708491d05678047820079874fc37c75117f70062bb428"
+      }
     }
   ],
   "storage_blockers": [
@@ -424,7 +448,11 @@
     "GitHub connector no local binary upload/release asset path"
   ],
   "rule": "14. locked compactness and durable files",
-  "page_change": 0,
+  "page_change": {
+    "before": 3542,
+    "after": 3542,
+    "added": 0
+  },
   "backup": {
     "date": "2026-12-06",
     "session": "K40",
