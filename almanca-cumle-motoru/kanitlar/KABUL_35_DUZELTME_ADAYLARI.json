@@ -1,0 +1,306 @@
+{
+  "session": 35,
+  "date": "2026-12-06",
+  "source": "Kabul34_Alistirma_Denetim.json (indexed text; not raw bytes)",
+  "source_recorded_sha256": "4752916ee0fef59420f6f38d22d27ced4d656b513e722c2db908dbd12ad21551",
+  "target": [
+    "07.EK",
+    "07.24",
+    "17.11"
+  ],
+  "source_version": "V65.34/V64.34",
+  "raw_source_verified": false,
+  "applied": false,
+  "closed": 0,
+  "open": 200,
+  "over_16": [
+    {
+      "id": "A1-CAFE",
+      "line": 924
+    },
+    {
+      "id": "A1-BAHN",
+      "line": 1285
+    },
+    {
+      "id": "A1-PHARMA",
+      "line": 2325
+    },
+    {
+      "id": "A1-WORK",
+      "line": 2687
+    },
+    {
+      "id": "A1-AMT",
+      "line": 3734
+    },
+    {
+      "id": "A1-TELEFON",
+      "line": 4439
+    },
+    {
+      "id": "A1-FREUND",
+      "line": 5139
+    },
+    {
+      "id": "A1-NOT",
+      "line": 5841
+    },
+    {
+      "id": "A1-FAMILIE",
+      "line": 7219
+    },
+    {
+      "id": "A1-FLUG",
+      "line": 8599
+    },
+    {
+      "id": "A1-RUT",
+      "line": 9300
+    },
+    {
+      "id": "A1-SPORT",
+      "line": 9662
+    },
+    {
+      "id": "A2-CAFE",
+      "line": 10965
+    },
+    {
+      "id": "A2-BAHN",
+      "line": 11327
+    },
+    {
+      "id": "A2-HEALTH",
+      "line": 12008
+    },
+    {
+      "id": "A2-PHARMA",
+      "line": 12373
+    },
+    {
+      "id": "A2-WORK",
+      "line": 12735
+    },
+    {
+      "id": "A2-POST",
+      "line": 13098
+    },
+    {
+      "id": "A2-AMT",
+      "line": 13804
+    },
+    {
+      "id": "A2-NACHBAR",
+      "line": 14167
+    },
+    {
+      "id": "A2-TELEFON",
+      "line": 14530
+    },
+    {
+      "id": "A2-KLEID",
+      "line": 14892
+    },
+    {
+      "id": "A2-HOTEL",
+      "line": 15595
+    },
+    {
+      "id": "A2-NOT",
+      "line": 15957
+    },
+    {
+      "id": "A2-AUTO",
+      "line": 16659
+    },
+    {
+      "id": "A2-SICH",
+      "line": 17024
+    },
+    {
+      "id": "A2-DIGI",
+      "line": 17730
+    },
+    {
+      "id": "A2-BIB",
+      "line": 18094
+    },
+    {
+      "id": "A2-UMW",
+      "line": 18459
+    },
+    {
+      "id": "A2-FLUG",
+      "line": 18823
+    },
+    {
+      "id": "A2-RUT",
+      "line": 19508
+    },
+    {
+      "id": "A2-WEG",
+      "line": 20210
+    },
+    {
+      "id": "A2-JOB",
+      "line": 20573
+    },
+    {
+      "id": "B1-CAFE",
+      "line": 21559
+    },
+    {
+      "id": "B1-BAHN",
+      "line": 21923
+    },
+    {
+      "id": "B1-WOHN",
+      "line": 22285
+    },
+    {
+      "id": "B1-PHARMA",
+      "line": 22991
+    },
+    {
+      "id": "B1-WORK",
+      "line": 23357
+    },
+    {
+      "id": "B1-POST",
+      "line": 23720
+    },
+    {
+      "id": "B1-BANK",
+      "line": 24081
+    },
+    {
+      "id": "B1-TELEFON",
+      "line": 25120
+    },
+    {
+      "id": "B1-HOTEL",
+      "line": 26163
+    },
+    {
+      "id": "B1-AUTO",
+      "line": 27214
+    },
+    {
+      "id": "B1-SICH",
+      "line": 27580
+    },
+    {
+      "id": "B1-DIGI",
+      "line": 28292
+    },
+    {
+      "id": "B1-UMW",
+      "line": 29002
+    },
+    {
+      "id": "B1-FLUG",
+      "line": 29365
+    },
+    {
+      "id": "B1-RUT",
+      "line": 30076
+    },
+    {
+      "id": "B1-WEG",
+      "line": 30784
+    },
+    {
+      "id": "B1-JOB",
+      "line": 31145
+    }
+  ],
+  "patch_candidates": [
+    {
+      "id": "A1-CAFE-37",
+      "old": "Möchtest du Tee oder Kaffee?",
+      "answer": "Natürlich. Hier ist ein Glas Wasser.",
+      "accepted": [
+        "Hier ist dein Wasser.",
+        "Gern. Hier ist dein Wasser."
+      ],
+      "tr": "Tabii. İşte bir bardak su.",
+      "why": "nur Wasser = yalnızca su; istenmeyen çay/kahve önermek yerine isteği karşıla.",
+      "locations": {
+        "A1": {
+          "prompt": 26,
+          "answer": 228
+        },
+        "ALL": {
+          "prompt": 46,
+          "answer": 779
+        }
+      },
+      "kind": "iletişim uyumu hatası"
+    },
+    {
+      "id": "A2-SICH-37",
+      "old": "Wir fragen die verantwortliche Person.",
+      "answer": "Das weiß ich nicht genau. Fragen wir die verantwortliche Person.",
+      "accepted": [
+        "Ich weiß es nicht genau. Lass uns nachfragen."
+      ],
+      "tr": "Tam olarak bilmiyorum. Sorumlu kişiye soralım.",
+      "why": "Önce bilmediğini söyle, sonra açıklama istemek için eylem öner. Kaynak bağlamda sözcüğün anlamı verilmediği için anlam uydurma.",
+      "locations": {
+        "A2": {
+          "prompt": 134,
+          "answer": 268
+        },
+        "ALL": {
+          "prompt": 373,
+          "answer": 890
+        }
+      },
+      "kind": "iletişimsel açıklık iyileştirmesi"
+    },
+    {
+      "id": "A2-CAFE-37",
+      "old": "Ja, die Kellnerin hat gesagt, dass sie Hafermilch haben.",
+      "answer": "Ja, die Kellnerin hat gesagt, dass es hier Hafermilch gibt.",
+      "accepted": [
+        "Ja, hier gibt es Hafermilch."
+      ],
+      "tr": "Evet, garson burada yulaf sütü olduğunu söyledi.",
+      "why": "es gibt yapısıyla yer ve varlık açıkça ifade edilir; sie öznesindeki olası tekil/çoğul belirsizliği kaldırılır. Eski ifade uygun çoğul bağlamda dilbilgisel olarak mümkündür.",
+      "locations": {
+        "A2": {
+          "prompt": 20,
+          "answer": 234
+        },
+        "ALL": {
+          "prompt": 259,
+          "answer": 787
+        }
+      },
+      "kind": "doğallık ve referans açıklığı"
+    },
+    {
+      "id": "A1-NACHBAR-37",
+      "old": "Ja, bitte. Bring es morgen zurück.",
+      "answer": "Ja, klar. Bring es bitte morgen zurück.",
+      "accepted": [
+        "Ja, natürlich. Bring es bitte morgen zurück."
+      ],
+      "tr": "Evet, tabii. Lütfen yarın geri getir.",
+      "why": "Ödünç verme kabulü ve geri getirme ricası ayrılır; bitte geri getirme talebini yumuşatır. Eski cevap kesin dilbilgisi hatası değildir.",
+      "locations": {
+        "A1": {
+          "prompt": 86,
+          "answer": 246
+        },
+        "ALL": {
+          "prompt": 106,
+          "answer": 831
+        }
+      },
+      "kind": "doğal konuşma iyileştirmesi"
+    }
+  ],
+  "notes": "PDF locations from K34 evidence, not newly verified page render. 50 is lower bound for lessons exceeding 16; K34 excludes audio and visual types from this count. No type deletion or reclassification based on mere label. No source files edited."
+}
