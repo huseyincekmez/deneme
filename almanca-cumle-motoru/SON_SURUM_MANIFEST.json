@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "session": "K38",
+  "session": "K39",
   "canonical_baseline": "V65.34 HTML / V64.34 PDF",
   "acceptance": {
     "closed": 125,
@@ -46,6 +46,30 @@
       "github_binary": false,
       "storage_status": "current conversation/container partial PDF candidate only",
       "source_sha256": "0ee6027a3bd55c7864e246f22ffee25eb4a645d535e1eb8232cc2a18920453f3"
+    },
+    {
+      "name": "Almanca_K39_Sade_ALL_PDF_Aday.pdf",
+      "pages": 3542,
+      "bytes": 185579139,
+      "sha256": "b0b0af31b20e7a87dda3b480193c7d602ffe18c1e26825b4db9708bf69283e60",
+      "source_sha256": "a8bc26cfdfd8161c8dfb9544152eaced1c50fea4f3874a6c0067ff65be3b24d5",
+      "github_binary": false,
+      "storage_status": "current container partial candidate, large-file persistent backup unresolved"
+    },
+    {
+      "name": "K39_Arsiv_13_Sayfa.pdf",
+      "pages": 13,
+      "bytes": 1755131,
+      "sha256": "66218c33d3ee7dd48bce61eaedd2c67a194319d226f7f234f6aba59ce10c3c2e",
+      "github_binary": false,
+      "storage_status": "private Google Drive Almanca_Cumle_Motoru folder; SHA256 verified"
+    },
+    {
+      "name": "K39_Sadelestirme_Denetim.json",
+      "bytes": 2133,
+      "sha256": "90a0adf11d36bc06fdd839d81a1302cd371bd3c033adb5a44c374538e4a0fbcf",
+      "github_binary": false,
+      "storage_status": "private Google Drive Almanca_Cumle_Motoru folder; SHA256 verified"
     }
   ],
   "storage_blockers": [
@@ -54,5 +78,5 @@
     "GitHub connector no local binary upload/release asset path"
   ],
   "rule": "14. locked compactness and durable files",
-  "page_change": 0
+  "page_change": -13
 }

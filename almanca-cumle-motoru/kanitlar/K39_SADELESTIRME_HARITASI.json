@@ -1,0 +1,65 @@
+{
+  "source_sha256": "a8bc26cfdfd8161c8dfb9544152eaced1c50fea4f3874a6c0067ff65be3b24d5",
+  "candidate_sha256": "b0b0af31b20e7a87dda3b480193c7d602ffe18c1e26825b4db9708bf69283e60",
+  "removed_original_pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    1171,
+    1234,
+    1301,
+    1334,
+    1335,
+    1869,
+    1870,
+    1871
+  ],
+  "page_labels": [
+    {
+      "startpage": 0,
+      "firstpagenum": 1
+    },
+    {
+      "startpage": 1,
+      "firstpagenum": 7
+    },
+    {
+      "startpage": 1165,
+      "firstpagenum": 1172
+    },
+    {
+      "startpage": 1227,
+      "firstpagenum": 1235
+    },
+    {
+      "startpage": 1293,
+      "firstpagenum": 1302
+    },
+    {
+      "startpage": 1325,
+      "firstpagenum": 1336
+    },
+    {
+      "startpage": 1858,
+      "firstpagenum": 1872
+    }
+  ],
+  "cover_replacements": {
+    "V64.14 · Çalışma adayı": "K39 · Çalışma adayı",
+    "Tam ses kütüphanesi ve etkileşim için V65.14 HTML paketini kullan.": "Tam ses ve etkileşim için eşlik eden HTML paketini kullan.",
+    "3.180 sayfa · 90 ana ders": "3.542 sayfa · 90 ana ders",
+    "Eski sürüm notları tarihsel kayıtlardır.": "Sayfa etiketleri eski kaynak numarasını korur; bağlantıları kullan.",
+    "K23 · Güncel: 3277 sayfa. 12 kelime/oturum ve kişi-bağlam çalışması: s. 3185": "12 kelime/oturum ve kişi-bağlam çalışması: s. 3185"
+  },
+  "preserved": {
+    "noncover_pages": 3541,
+    "links": 4284,
+    "bookmarks": 663,
+    "audio_attachment_payloads": 3916
+  },
+  "closed": 125,
+  "open": 200,
+  "new_closed": 0
+}
