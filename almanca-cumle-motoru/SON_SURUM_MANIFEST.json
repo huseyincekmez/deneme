@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-06",
+  "session": "K37",
+  "canonical_baseline": "V65.34 HTML / V64.34 PDF",
+  "acceptance": {
+    "closed": 125,
+    "open": 200,
+    "total": 325,
+    "new_closed": 0
+  },
+  "files": [
+    {
+      "name": "Almanca_V64_34_ALL_PDF_Aday.pdf",
+      "sha256": "da87e25d31a5876baaba6b20319811362470430a6f19071a6d24c89fc112e309",
+      "bytes": 182296961,
+      "pages": 3555,
+      "github_binary": false,
+      "storage_status": "current conversation attachment verified; persistent backup failed"
+    },
+    {
+      "name": "Kabul34_Alistirma_Denetim.json",
+      "sha256": "4752916ee0fef59420f6f38d22d27ced4d656b513e722c2db908dbd12ad21551",
+      "storage_status": "personal Library copy created; exact original SHA verified in container; stored copy not independently hash-verified",
+      "github_binary": false
+    },
+    {
+      "name": "Almanca_V64_34_PDF_5_Yerinde_Duzeltme.pdf",
+      "sha256": "0ee6027a3bd55c7864e246f22ffee25eb4a645d535e1eb8232cc2a18920453f3",
+      "bytes": 183549202,
+      "pages": 3555,
+      "storage_status": "current container; partial PDF candidate only",
+      "github_binary": false,
+      "reproducible_patch": "kanitlar/K37_yerinde_duzelt.py"
+    },
+    {
+      "name": "Almanca_V65_34_Sesli_HTML_Aday.zip",
+      "sha256": "396a9033692aa2866591be54f27d62e14208cf099077b727306dbd2fd08c416b",
+      "storage_status": "not available this turn",
+      "github_binary": false
+    }
+  ],
+  "storage_blockers": [
+    "Library quota",
+    "Drive file_too_large nonretryable",
+    "GitHub connector no local binary upload/release asset path"
+  ],
+  "rule": "14. locked compactness and durable files",
+  "page_change": 0
+}
