@@ -1,12 +1,20 @@
 {
   "date": "2026-12-06",
-  "session": "K41",
+  "session": "K42",
   "canonical_baseline": "V65.34 HTML / V64.34 PDF",
   "acceptance": {
-    "closed": 125,
-    "open": 200,
+    "closed": 130,
+    "open": 195,
     "total": 325,
-    "new_closed": 0
+    "new_closed": 5,
+    "legacy_dual_format_closed": 125,
+    "pdf_only_new_ids": [
+      "07.02",
+      "07.03",
+      "07.04",
+      "07.05",
+      "07.06"
+    ]
   },
   "files": [
     {
@@ -84,6 +92,28 @@
       "latest": false,
       "github_binary": false,
       "storage_status": "private Google Drive V65_14_Yedek, 20/20 parts SHA256 verified; older HTML backup"
+    },
+    {
+      "name": "Almanca_K42_Interaktif_PDF_Aday.pdf",
+      "pages": 3542,
+      "bytes": 188449662,
+      "sha256": "523dd57d810625cd1db348dfedfc648dd7e9273ea6b5bf0efff97ba15ef86541",
+      "source_sha256": "b0b0af31b20e7a87dda3b480193c7d602ffe18c1e26825b4db9708bf69283e60",
+      "github_binary": false,
+      "storage_status": "private Google Drive verified K39 base chunks + K42_PDF_delta.bin",
+      "delta": {
+        "name": "K42_PDF_delta.bin",
+        "bytes": 2870523,
+        "sha256": "2fe9eac380ca8eade0a89a4c6fe7db5ea7213ea8d87639346e3bbb7a4e00aaba"
+      },
+      "evidence": {
+        "name": "K42_Kanit_ve_Uretim.zip",
+        "sha256": "70440a40423992a23a70ad4a4d5276c18a29167982ae8b79c56483fb2f706e9d"
+      },
+      "audit": {
+        "name": "K42_denetim.json",
+        "sha256": "67f36410655a0ce3716611c42020c4aaa5322b1fe02c5a218956b0e74d3d5731"
+      }
     }
   ],
   "storage_blockers": [
@@ -157,5 +187,6 @@
     "neutral_tested": 9,
     "browser_status": "ERR_BLOCKED_BY_ADMINISTRATOR",
     "new_closed": 0
-  }
+  },
+  "active_format": "PDF"
 }
