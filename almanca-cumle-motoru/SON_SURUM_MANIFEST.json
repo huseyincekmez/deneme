@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "session": "K37",
+  "session": "K38",
   "canonical_baseline": "V65.34 HTML / V64.34 PDF",
   "acceptance": {
     "closed": 125,
@@ -37,6 +37,15 @@
       "sha256": "396a9033692aa2866591be54f27d62e14208cf099077b727306dbd2fd08c416b",
       "storage_status": "not available this turn",
       "github_binary": false
+    },
+    {
+      "name": "Almanca_K38_ALL_PDF_Aday.pdf",
+      "bytes": 184745336,
+      "pages": 3555,
+      "sha256": "a8bc26cfdfd8161c8dfb9544152eaced1c50fea4f3874a6c0067ff65be3b24d5",
+      "github_binary": false,
+      "storage_status": "current conversation/container partial PDF candidate only",
+      "source_sha256": "0ee6027a3bd55c7864e246f22ffee25eb4a645d535e1eb8232cc2a18920453f3"
     }
   ],
   "storage_blockers": [

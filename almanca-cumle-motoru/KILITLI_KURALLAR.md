@@ -36,3 +36,7 @@ Bu talimat önceki uygulama biçimini düzeltir; 18 özgün ana başlığı, 325
 
 ## 15. Oturum hedefi — kullanıcı talimatı, 2026-12-06
 Her çalışma oturumunun hedefi, mevcut 200 açık alt maddeden en az 5 özgün kabul satırını iki formatta gerçekten tamamlayıp yedi adımlı kanıt zinciriyle kapatmaktır. Mümkünse daha fazla kapat. Beş soru düzeltmesini, beş dosya değişikliğini veya beş kısmi ilerlemeyi beş kabul kapanışı sayma. Hedefe erişilemediyse gerçek kapanış sayısını ve engeli açık yaz; kanıtsız kapanış yapma. 14. madde (şişirmeden tam kapsam ve kalıcı kaynak) ile 18 özgün başlık aynen geçerlidir. Yeni oturum sonunda önceki/güncel açık sayısı, kapatılan kimlikler ve kanıtlar, net sayfa değişimi ve GitHub doğrulaması bildirilir.
+
+
+## 16. Önceki kanıtı yeniden kullan — kullanıcı talimatı, 2026-12-06
+Daha önce kapatılmış 125 maddeyi ve önceki kısmi çalışma kanıtlarını yeniden üretme. Açık satırın tamamlanmış adımları geçerli sürüme izlenebiliyorsa tekrar etme; yalnız eksik adımını tamamla, değişen alana yönelik regresyon yap. Özellikle K11/K16/K20'deki 90 iletişim kartı için baştan senaryo yazma. Eski sohbet ve GitHub kanıtları birlikte kullanılır; rapor tekrarı yeni iş değildir. 15. kuralın beş gerçek kapanış hedefi, 14. kuralın şişirmeme şartı ve özgün 18 başlık aynen geçerli.
