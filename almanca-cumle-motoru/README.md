@@ -222,3 +222,8 @@ K52 gerçek PDF SHA256 167d5ad655ccc0ef54def94a5dc60b01bbdd255e9ce373b86da152b0c
 
 ## 2026-12-06 K54 — 192/325 (%59,08), 133 açık, +2
 K53 doğrulanmış tabanından yerinde 18 beş derslik ara sınav (90 dersle eşlenen soru) ve 9 on derslik gerçek hayat simülasyonu uygulandı. 153 yeni yazma/manuel puan alanı, 81 bağlantı; PDFium kayıt ve yeniden açma 153/153, bağlantı 81/81; 51 sayfada izinli alan dışı piksel regresyonu PASS. 3 eski yazma alanı ve 1 checkbox regresyonu PASS. 10528 widget, 7589 benzersiz kök alan; 3542 sayfa değişmedi. 15.8 ve 15.9 PDF üretim/işlev kabulü; gerçek öğrenci, otomatik fonetik, bağımsız dil denetimi ve HTML açık. Hedef 10, gerçekleşen 2; 8 eksik. Eski 125 iki-format kabulü korunur. K54 PDF 205978412 bayt SHA256 b325fe74dbaf811b6edfcf720c0073d44607d62824ac2162e873a5e4cb544623; özel Drive delta, kanıt ZIP, denetim JSON 3/3 metadata SHA256 eşleşti. Kurtarma: K54_PDF_KURTARMA.md; kanıt: kanitlar/KABUL_54.md. Yeni oturum K54'ten devam eder.
+
+
+
+## Oturum başına 10 gerçek alt madde hedefi — kullanıcı talimatı, 2026-12-06
+Kullanıcının son talimatı: tek oturumda hedef 10 madde kapamaktır. Bu sayı 15, 16 ve 17. kurallardaki eski 5 kapanış hedefinin yerine geçer. Her çalışma oturumunda 10 özgün açık kabul satırının gerçek PDF üretim/işlev ve yedi adım zinciriyle kapatılması hedeflenir. Kısmi işler, test adedi, soru adedi veya dosya değişikliği kapanış sayılmaz; doğrulanamayan maddeler açık kalır. HTML askıda (kural 17). K54 doğrulanmış başlangıç: 192/325 kapalı, 133 açık; sonraki 10 gerçek kapanış hedefi 202/325 kapalı, 123 açık. Bu hedef güncellemesi kendi başına eğitim maddesi kapanışı değildir. Şartnamenin 18 özgün eğitim başlığı ve diğer koşullar değişmedi.
