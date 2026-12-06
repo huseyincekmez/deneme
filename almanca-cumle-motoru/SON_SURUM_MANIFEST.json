@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "session": "K62",
+  "session": "K63",
   "canonical_baseline": "V65.34 HTML / V64.34 PDF",
   "acceptance": {
     "closed": 203,
@@ -652,6 +652,28 @@
       "audit": {
         "name": "K62_denetim.json",
         "sha256": "2a350e58e818b95f59b97df9a1e99efdae35ca720523192dbb191b6a1a62bcf0"
+      }
+    },
+    {
+      "name": "Almanca_K63_Baglanti_PDF_Aday.pdf",
+      "pages": 3542,
+      "bytes": 258548978,
+      "sha256": "ddbdb5ff6431bb6b490b7c23e10fed6dc9b7659f9da018eef3cfa68fcba01a45",
+      "source_sha256": "da63506d59fa0a8ef21431e3c775a6b24339b9bf4f0d051056d7bff607044c47",
+      "github_binary": false,
+      "storage_status": "private Drive K39 base + K42–K62 deltas + K63 delta; 3/3 SHA256 metadata verified",
+      "delta": {
+        "name": "K63_PDF_delta.bin",
+        "bytes": 112089,
+        "sha256": "70be74e707eed3d27ce94f6c5c1d683023987c310c2ca9c19f1f37d4e4f58639"
+      },
+      "evidence": {
+        "name": "K63_Kanit_ve_Uretim.zip",
+        "sha256": "8e1035edc442d7d09ce96278d6106294691c1fcb1344b3460ef8d3fb837510e1"
+      },
+      "audit": {
+        "name": "K63_denetim.json",
+        "sha256": "a6a7db40901dd0bb8581da0d93536c68bed77e8a331d0b784c918f546c1b501f"
       }
     }
   ],
