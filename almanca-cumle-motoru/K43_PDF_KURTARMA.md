@@ -1,0 +1,2 @@
+# K43 PDF kurtarma
+K42_PDF_KURTARMA.md adımlarını uygulayıp SHA256 523dd57d810625cd1db348dfedfc648dd7e9273ea6b5bf0efff97ba15ef86541 olan 188449662 bayt K42'yi elde et. Özel Drive Almanca_Cumle_Motoru klasöründen K43_PDF_delta.bin (95781 bayt, SHA256 c069d5dc4ec355fc0a12de46e34f1533b6bf4f942d50b1c8bbb680040a1cd8c2) al. K42 baytlarının sonuna ekle; 188545443 bayt, SHA256 93a3e21b56461c0adfe59a629f92bcdf78ee856fc3dc478077f49883848a3607. Kaynağı değiştirme. K43_Kanit_ve_Uretim.zip ve K43_denetim.json aynı klasörde doğrulanmış.

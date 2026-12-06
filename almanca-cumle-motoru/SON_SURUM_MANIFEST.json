@@ -1,19 +1,20 @@
 {
   "date": "2026-12-06",
-  "session": "K42",
+  "session": "K43",
   "canonical_baseline": "V65.34 HTML / V64.34 PDF",
   "acceptance": {
-    "closed": 130,
-    "open": 195,
+    "closed": 131,
+    "open": 194,
     "total": 325,
-    "new_closed": 5,
+    "new_closed": 1,
     "legacy_dual_format_closed": 125,
     "pdf_only_new_ids": [
       "07.02",
       "07.03",
       "07.04",
       "07.05",
-      "07.06"
+      "07.06",
+      "07.10"
     ]
   },
   "files": [
@@ -113,6 +114,28 @@
       "audit": {
         "name": "K42_denetim.json",
         "sha256": "67f36410655a0ce3716611c42020c4aaa5322b1fe02c5a218956b0e74d3d5731"
+      }
+    },
+    {
+      "name": "Almanca_K43_Senaryolu_PDF_Aday.pdf",
+      "pages": 3542,
+      "bytes": 188545443,
+      "sha256": "93a3e21b56461c0adfe59a629f92bcdf78ee856fc3dc478077f49883848a3607",
+      "source_sha256": "523dd57d810625cd1db348dfedfc648dd7e9273ea6b5bf0efff97ba15ef86541",
+      "github_binary": false,
+      "storage_status": "private Drive K39 23 parts + K42 delta + K43 delta",
+      "delta": {
+        "name": "K43_PDF_delta.bin",
+        "bytes": 95781,
+        "sha256": "c069d5dc4ec355fc0a12de46e34f1533b6bf4f942d50b1c8bbb680040a1cd8c2"
+      },
+      "evidence": {
+        "name": "K43_Kanit_ve_Uretim.zip",
+        "sha256": "e8037959fa3e4c6ce2c4509f9c005e0a66fb5ed7124d51db03666ee3b7db41fc"
+      },
+      "audit": {
+        "name": "K43_denetim.json",
+        "sha256": "5d85e0ba171b4add2bb9363546cf3c21724e23841fe07e9df506449992cf77a4"
       }
     }
   ],
