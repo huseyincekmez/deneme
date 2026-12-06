@@ -1,12 +1,12 @@
 {
   "date": "2026-12-06",
-  "session": "K57",
+  "session": "K58",
   "canonical_baseline": "V65.34 HTML / V64.34 PDF",
   "acceptance": {
     "closed": 198,
     "open": 127,
     "total": 325,
-    "new_closed": 2,
+    "new_closed": 0,
     "legacy_dual_format_closed": 125,
     "pdf_only_new_ids": [
       "07.02",
@@ -511,6 +511,28 @@
       "audit": {
         "name": "K57_denetim.json",
         "sha256": "b733caf381ff11f5681343837a0235eb9c72df40da3df696630a9090c4155232"
+      }
+    },
+    {
+      "name": "Almanca_K58_Senaryo_PDF_Aday.pdf",
+      "pages": 3542,
+      "bytes": 221254966,
+      "sha256": "4a439e642c18dcc83e50074589caa86115bafff7d709dd5e434f4623305ba0f4",
+      "source_sha256": "f48ebe82ff799edfb40fecb94724aa964a6182771810943945a38c6ba720fcf5",
+      "github_binary": false,
+      "storage_status": "private Drive K39 base + K42–K58 deltas, 3/3 K58 SHA256 verified",
+      "delta": {
+        "name": "K58_PDF_delta.bin",
+        "bytes": 1148239,
+        "sha256": "bb08c14d3e14832a982abb595db01b59371493f4ce54397ad4110651b66fd028"
+      },
+      "evidence": {
+        "name": "K58_Kanit_ve_Uretim.zip",
+        "sha256": "4e72f5ffc79307892bf568184ae07d83a0b458f1a7ccc726b60365193e482bdd"
+      },
+      "audit": {
+        "name": "K58_denetim.json",
+        "sha256": "fad396de1c9ff47fe1b77f33071765742f9163d8e6cba82470a62c88a46cd3ca"
       }
     }
   ],
