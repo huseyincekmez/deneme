@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "session": "K40",
+  "session": "K41",
   "canonical_baseline": "V65.34 HTML / V64.34 PDF",
   "acceptance": {
     "closed": 125,
@@ -137,5 +137,25 @@
       "open": 200,
       "new_closed": 0
     }
+  },
+  "partial_html_delta": {
+    "base": "V65.14",
+    "canonical": false,
+    "drive_folder": "Almanca_Cumle_Motoru",
+    "patch": {
+      "name": "K41_HTML_Duzeltme.py",
+      "sha256": "108feeff2ac5065ee6b81d3b73b49fe666c5b23370ec269e109c2ab6431cbdd2"
+    },
+    "audit": {
+      "name": "K41_Denetim.json",
+      "sha256": "40a5b8f544012adc9e25d0ed13c3418d44eb3a0dbdf0d01c8e9b57d564964caf"
+    },
+    "patched_html_sha256": "1e5435b5185563bfdeecce1eb9392b37f211aaf115b3175540372b5cd43def9c",
+    "pdf_models_verified": 9,
+    "unchanged_questions": 8418,
+    "known_tested": 28,
+    "neutral_tested": 9,
+    "browser_status": "ERR_BLOCKED_BY_ADMINISTRATOR",
+    "new_closed": 0
   }
 }
