@@ -1,0 +1,2 @@
+# K48 PDF kurtarma
+K47_PDF_KURTARMA.md adımlarını uygula; K47 191800793 bayt SHA256 4ef307eae978bd2ca0e0b03928c72498dea5d0bbf46796ffd0b5d3b0894f9908. Özel Drive'dan K48_PDF_delta.bin 2201103 bayt SHA256 e4f42aa23fed3920abd0204a738eea1ab77bbe665a05859d06664ffe929eff79 al; K47 baytlarının sonuna ekle. Çıktı 194001896 bayt SHA256 bc4628c0bb2a7d15662eeb659f3d0e5311aab92c8f27de486192bda080557ba1. Orijinali değiştirme; hash tutmazsa kullanma. Kanıt ZIP ve denetim JSON aynı klasörde, manifestte hashleri var.
