@@ -1,12 +1,12 @@
 {
   "date": "2026-12-06",
-  "session": "K59",
+  "session": "K60",
   "canonical_baseline": "V65.34 HTML / V64.34 PDF",
   "acceptance": {
-    "closed": 200,
-    "open": 125,
+    "closed": 201,
+    "open": 124,
     "total": 325,
-    "new_closed": 2,
+    "new_closed": 1,
     "legacy_dual_format_closed": 125,
     "pdf_only_new_ids": [
       "07.02",
@@ -83,7 +83,8 @@
       "06.02",
       "10.5",
       "08.10",
-      "17.EK.05"
+      "17.EK.05",
+      "15.3"
     ]
   },
   "files": [
@@ -557,6 +558,28 @@
       "audit": {
         "name": "K59_denetim.json",
         "sha256": "9cc386999a79a6f9207e28162713fad18eedcb408d813dcb68818e3332c467aa"
+      }
+    },
+    {
+      "name": "Almanca_K60_Telaffuz_Tekrar_PDF_Aday.pdf",
+      "pages": 3542,
+      "bytes": 224805396,
+      "sha256": "1bcb5b258cbf417c4cb86f78170d374390ce5252fea23f6f6d81a35d7126d542",
+      "source_sha256": "93656cb0a0ec80d532fb11ea6653ade9b7561aefaa2324e47a58214faa675bd5",
+      "github_binary": false,
+      "storage_status": "private Drive K39 base + K42–K60 deltas, 3/3 K60 SHA256 verified",
+      "delta": {
+        "name": "K60_PDF_delta.bin",
+        "bytes": 578613,
+        "sha256": "f88f1415eb3984655dec67439a42501f2706b52beba3d7198a74c9a92275f526"
+      },
+      "evidence": {
+        "name": "K60_Kanit_ve_Uretim.zip",
+        "sha256": "6ae271b3b28d3288d6cac533380e52212249be9ff0b6a6b97439b6807ae8410c"
+      },
+      "audit": {
+        "name": "K60_denetim.json",
+        "sha256": "93634f858444ec8f29656381cbb730557ee8177a3c0572500867743fdfe1cc9d"
       }
     }
   ],
