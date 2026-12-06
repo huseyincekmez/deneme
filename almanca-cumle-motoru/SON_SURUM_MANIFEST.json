@@ -1,10 +1,10 @@
 {
   "date": "2026-12-06",
-  "session": "K54",
+  "session": "K55",
   "canonical_baseline": "V65.34 HTML / V64.34 PDF",
   "acceptance": {
-    "closed": 192,
-    "open": 133,
+    "closed": 194,
+    "open": 131,
     "total": 325,
     "new_closed": 2,
     "legacy_dual_format_closed": 125,
@@ -75,7 +75,9 @@
       "11.6",
       "11.7",
       "15.8",
-      "15.9"
+      "15.9",
+      "15.6",
+      "15.10"
     ]
   },
   "files": [
@@ -439,6 +441,28 @@
       "audit": {
         "name": "K54_denetim.json",
         "sha256": "d5d04b5c5955dfbbce0708491d05678047820079874fc37c75117f70062bb428"
+      }
+    },
+    {
+      "name": "Almanca_K55_Hafiza_Sinav_PDF_Aday.pdf",
+      "pages": 3542,
+      "bytes": 209751621,
+      "sha256": "8de41fc594a8311949cbf184fe05b36fd5602640884701bdd82c85b1d80e8285",
+      "source_sha256": "b325fe74dbaf811b6edfcf720c0073d44607d62824ac2162e873a5e4cb544623",
+      "github_binary": false,
+      "storage_status": "private Drive K39 base + K42–K55 deltas, 3/3 K55 SHA256 verified",
+      "delta": {
+        "name": "K55_PDF_delta.bin",
+        "bytes": 3773209,
+        "sha256": "6f1a0bd00e97d3b55d9ae05a3b9bff5fb29861c1327a17e0ed1f4597f3fd80f5"
+      },
+      "evidence": {
+        "name": "K55_Kanit_ve_Uretim.zip",
+        "sha256": "b5991f1c8150ec19e37e2d99ff4fa96981e60a3d2fab6cf4db544660781746dc"
+      },
+      "audit": {
+        "name": "K55_denetim.json",
+        "sha256": "6adfc17246f72349a788cc13dfe6eacb434b7031f6c79d7c13e8229baf6c2a79"
       }
     }
   ],
