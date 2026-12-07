@@ -427,3 +427,7 @@ K94 PDF içinden çıkarılan 121 raster akışın baytları önceki envanterle 
 ## K97
 
 K97 PDF’de 22 sayfada doğru oranlı fotoğrafın arkasındaki gereksiz uzatılmış ikinci çizim kaldırıldı. Hedef kutu dışı piksel regresyonu (en çok 1 piksel kenar toleransı), fotoğraf koordinatı, metin ve bağlantı eşitliği doğrulandı. Sayfa sayısı 3.802. 12 benzer yerleşim henüz yayımlanan düzeltmeye dahil değil, 14.6 ve 17.EK.02 açık. Toplam 313/325, 12 açık. HTML son aşamada. Kanıt kanitlar/KABUL_97.md.
+
+## K98
+
+K98 PDF’de K97 sonrasında kalan 12 ikinci fotoğraf çizimi kaldırıldı. 34/34 hedef fotoğraf artık bir kez çiziliyor. Yeni 12 sayfa için hedef dışı piksel farkı yok, asıl fotoğraf koordinatı, metin ve bağlantılar korundu. 1094 ve 1319 kaynak katmanları açılıp tekrar kapatıldı. 3.802 sayfa. 14.6 tam kaynak/kırpılma kabulü açık; 1319 planlı alıştırma kırpımları var. HTML son aşamada. 313/325, 12 açık. Kanıt kanitlar/KABUL_98.md.
