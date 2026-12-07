@@ -308,3 +308,7 @@ K65 tam dosya SHA-256 doğrulandı. 05.11.A1–05.30.B1 arasındaki 60 yeni sena
 
 ## K68 — 265/325 (%81,54), 60 açık, +30
 05.11.A1–05.20.B1 arasındaki 30 özgün senaryo PDF ders içeriği ve işlevi açısından kapandı. 05.16.A1 resmî formunda ad ve ikamet ayrı PDF alanlarına dönüştü. K68 üzerinde 31/31 form kaydı ve yeniden açma, 60 benzersiz iki yönlü bağlantı hedefi geçti. Sayfa 1847’de düzenleme alanı dışında piksel farkı sıfır. 125 eski iki-format + 140 PDF-özel kabul. 05. başlık 60/90. Bağımsız editör ve öğrenci pilotu ayrı proje maddelerinde açık, HTML askıda. 3542→3542 sayfa. Kanıt: kanitlar/KABUL_68.md.
+
+
+## K69 — 295/325 (%90,77), 30 açık, +30
+05.21.A1–05.30.B1 kapanışıyla 05. başlığın PDF ders içeriği ve kullanım kabulü 90/90. Son 30 görev, Almanca model ve Türkçe karşılık incelendi. PDFium 30/30 kayıt/yeniden açma ve 60/60 iki yönlü bağlantı PASS. 125 eski iki-format + 170 PDF-özel kabul. 3542→3542 sayfa, geçerli K68 PDF. HTML askıda. Açık 30 kabul satırının gerekçeleri kanitlar/KABUL_69.md içinde.
