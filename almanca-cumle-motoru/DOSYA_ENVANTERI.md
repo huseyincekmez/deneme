@@ -679,3 +679,7 @@ K90 önceki her sürüm SHA-256 eşleştirilerek Drive’dan geri kuruldu. 14.7 
 
 ## K93 — 313/325 (%96,31), 12 açık, +0
 Kalan 12 özgün kabul iki oturuma 6+6 ayrıldı. Oturum 1 başladı. K91 fiziksel 3613–3636 sayfalarından 90 dersin doğal ve yavaş 180 MP3 eki çevrimdışı pakete bayt eşitliğiyle çıkarıldı. 180/180 FFmpeg PCM ve ZIP CRC geçti; yavaş/doğal süre oranı 1,315–1,331. 2/2 ffplay SDL yazılım oynatma; fiziksel çıkış yok. 14.3 ve 02.5 kısmi. K91 PDF 3802→3802, değişmedi. Bağımsız dil editörü, fiziksel cihaz, gerçek öğrenci ve 60 günlük veri açık. Plan ve kanıt: kanitlar/KABUL_93.md.
+
+
+## K94 — 313/325 (%96,31), 12 açık, +0
+K82 akustik taramasında işaretlenen iki B1 sözlük kartı OLD-2059 (weder … noch) ve OLD-2060 (je … desto) için yeni de-DE sentetik kayıt üretildi. K91 fiziksel 2798. sayfada yalnız iki MP3 eki değişti. Sağlayıcı zamanlaması iki hedef sözcüğü gösteriyor; yeni iki akış gerçek PCM çözümlemesi geçti. 2740/2740 kart/MP3 kimliği ve benzersiz payload; hedef dışı 2738 dosyanın SHA-256 değeri K82 ile aynı. İki ataç konumu PDFium'da aynı; sayfa pikseli, bağlantılar, TOC, katalog ve önceki bayt öneki sabit. 3802→3802. 10.6 iki ses istisnası ele alındı; bağımsız fonetik ve sözlük seviyesinin dilsel doğrulaması açık. 02.5/14.3 fiziksel oynatma ve paket kapsamı ayrıca açık. HTML son aşamada. Kanıt: kanitlar/KABUL_94.md.
