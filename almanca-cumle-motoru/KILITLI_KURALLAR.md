@@ -60,3 +60,7 @@ Kalan PDF ders içeriği ve PDF işlevi maddeleri önceliklidir. HTML geliştirm
 
 ## 21. Tek oturumda asistanın PDF işleri — kullanıcı talimatı, 2026-12-07
 Bu oturumun bitiş koşulu, kullanıcı katılımı veya HTML gerektirmeyen tüm açık PDF kabul işlerinin tek oturumda tamamlanmasıdır. Her satırın PDF uygulama ve doğrulama kısmı sonuca ulaştırılır; gerekli kanıt alındığında PDF kapsamında kapatılır. Kullanıcının veya bağımsız insanların katılımı, gerçek pilot ve süreye bağlı sonuçlar ile HTML işleri ayrı izlenir ve bu oturumun iş kapsamına girmez. Karışık satırlarda asistanın yapabileceği PDF işi tamamlanır ve dış doğrulama açık kalır. Teknik engel varsa somut kanıtı ve hangi özgün koşulu engellediği kaydedilir. Kanıtsız kapanış yapılmaz.
+
+
+## 22. Oturum başına beş gerçek kabul hedefi — 2026-12-07
+Kullanıcının son talimatı: her oturumda 5 açık maddeyi gerçekten kapatmaya çalış. Önceki 10/tek oturumda tüm PDF işlerini bitirme kota talebinin yerine geçer. Özgün 325 madde, 7 adım, PDF önce/HTML son aşamada, kanıt ve regresyon koşulları değişmez. 5'e ulaşılmazsa doğrulanmış gerçek sayı ve engeller yazılır; sahte kapanış yapılmaz. Bağımsız editör, fiziksel cihaz, gerçek öğrenci ve 60 günlük süre gereklilikleri ayrı kalır.
