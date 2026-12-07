@@ -345,3 +345,9 @@ K65 tam dosya SHA-256 doğrulandı. 05.11.A1–05.30.B1 arasındaki 60 yeni sena
 
 ## K72 — 295/325 (%90,77), 30 açık, +0
 10.3: 19 sözlük sayfasındaki 39 fiil kartına altı şahıs için Präsens modeli eklendi (234 biçim). 39/39 model doğru kartta görünür, sözlük Almanca cevap katmanı kapalıyken gizli. Eski katalog, PDF öneki, bağlantı, widget ve ataç nesneleri korundu. 19 sayfada izinli alan dışı piksel farkı sıfır. 10.1/10.6/14.3: K71 kaynak PDF’de 4205 MP3 anotasyonu, 3620 tekil akış libsndfile PCM çözümleme hatası 0; 2740 benzersiz kartın ses dosya adı ve fiziksel sayfası 2740/2740 eşleşti. 14.6/17.EK.02: 1273 yerleşimde alanının %1'inden fazlası sayfa dışında olan görsel 0. Dört sayfadaki 75 geometrik metin kesişimi görsel olarak incelendi: 18. sayfada kompozit kart geometrisi, 1002–1004'te kurmaca örnek belgeler. Bu kontrol görsel özgünlüğü ve kaynak kırpmasını doğrulamaz. 3542→3542. K72 güncel PDF adayı. Düzeltme ve taramalar kısmi kabul kanıtı, açık satırlar kapatılmadı.
+
+
+## K73 — İlk derse doğrudan erişim
+Kapağa 4 bağlantı eklendi: ilk hikâye fiziksel s. 18, dinleme/dikte s. 22, alıştırma s. 21, kendini tanıtma s. 1840. PDFium ile 4/4 bağlantı hedefi doğrulandı. 663 yer imi ve önceki kapak bağlantıları korundu; kapağın ekleme alanı dışında piksel farkı yok. 3542→3542 sayfa. K73 güncel çalışma PDF’si. İlerleme sayacı 295/325 (%90,77), 30 açık; bu giriş kolaylığı özgün kabul satırı kapanışı değildir.
+
+Kanıt: kanitlar/KABUL_73.md.
