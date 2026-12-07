@@ -415,3 +415,7 @@ Kalan 12 özgün kabul iki oturuma 6+6 ayrıldı. Oturum 1 başladı. K91 fiziks
 
 ## K94 — 313/325 (%96,31), 12 açık, +0
 K82 akustik taramasında işaretlenen iki B1 sözlük kartı OLD-2059 (weder … noch) ve OLD-2060 (je … desto) için yeni de-DE sentetik kayıt üretildi. K91 fiziksel 2798. sayfada yalnız iki MP3 eki değişti. Sağlayıcı zamanlaması iki hedef sözcüğü gösteriyor; yeni iki akış gerçek PCM çözümlemesi geçti. 2740/2740 kart/MP3 kimliği ve benzersiz payload; hedef dışı 2738 dosyanın SHA-256 değeri K82 ile aynı. İki ataç konumu PDFium'da aynı; sayfa pikseli, bağlantılar, TOC, katalog ve önceki bayt öneki sabit. 3802→3802. 10.6 iki ses istisnası ele alındı; bağımsız fonetik ve sözlük seviyesinin dilsel doğrulaması açık. 02.5/14.3 fiziksel oynatma ve paket kapsamı ayrıca açık. HTML son aşamada. Kanıt: kanitlar/KABUL_94.md.
+
+## K95 — 313/325, 12 açık
+
+K94 PDF’de 445 görselli sayfa yeniden render edildi ve 1273 görsel yerleşimi tarandı. Geometrik eşik 5 sayfada 76 metin kutusu kesişimi verdi. Sayfa 18 kompozit yerleşim, 1002–1004 kurmaca belge, 1094 ise fotoğraf gizliyken görünen alıştırma talimatı. 14.6 ve 17.EK.02 için ek PDF kanıtı. Özgün kaynaklarla kırpılma karşılaştırması ve HTML/mobil kabulü açık. Altı öncelikli satırın statüsü değişmedi. Toplam 313/325 (%96,31), 12 açık. HTML son aşamada. Kanıt kanitlar/KABUL_95.md.
