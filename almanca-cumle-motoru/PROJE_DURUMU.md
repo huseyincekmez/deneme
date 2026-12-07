@@ -332,3 +332,9 @@ Kanıt: kanitlar/KABUL_73.md.
 
 ## K74 — 295/325 (%90,77), 30 açık, +0
 Son 30 özgün kabulün tamamlanması KILITLI_KURALLAR.md §19 ile kayda alındı. V65.14 tam sesli HTML kaynak paketi Drive'daki 20 parçadan doğrulanmış SHA-256 ve CRC ile geri kuruldu (7793 kayıt). K41 doğrulanmış dokuz cevap değişikliği uygulandı. K72'deki 39 kişi çekimi aynı kimlikteki 39 HTML sözlük kartına kapalı başlayan açıklama alanıyla aktarıldı. 8427 soru kimliği ve 8418 hedef dışı soru kaydı aynı. 14288 yerel HTML bağlantısı, sözdizimi ve benzersiz ID taraması geçti. 9 hedefte izole doğru/puan/nötr cevap testi geçti. Canlı tarayıcı ve tüm paket PDF eşdeğerliği açık; K74 eski V65.14 tabanına dayalı adaydır. K73 PDF 3542→3542. Kanıt: kanitlar/KABUL_74.md.
+
+
+## K75 — Bağımsız yazma/konuşma değerlendirme PDF’si
+15.12 için K73 içindeki 90 iletişim görevi, 90 bağımsız görev ve 9 sınavın özgün kimliği ve fiziksel/model sayfa etiketiyle ayrı değerlendirici PDF’si oluşturuldu. 189 görev × yazma/konuşma × 4 ölçüt = 1512 puan alanı. Değerlendiren ve tarih alanları mevcut. 1512/1512 PDFium tıklama, karakter girişi, kaydetme ve geri açma testi; 192/192 MuPDF doğrulama olayı. Bağımsız insan değerlendirme sonucu ve diğer serbest görev kapsamı açık, toplam 295/325 (%90,77), 30 açık. Ana K73 PDF 3542 sayfa; değerlendirici formu ayrı 24 sayfa. HTML son aşamada (§20).
+
+Kanıt: kanitlar/KABUL_75.md.
