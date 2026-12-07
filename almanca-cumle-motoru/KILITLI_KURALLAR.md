@@ -52,3 +52,7 @@ Kullanıcının son talimatı: tek oturumda hedef 10 madde kapamaktır. Bu sayı
 
 ## 19. Son 30 kabul maddesi — kullanıcı talimatı, 2026-12-07
 K73 başlangıcında 295/325 kabul ve 30 açık madde var. Tamamlama hedefi kalan 30 özgün kabul satırının tamamıdır; ders başlangıç kolaylığı veya yeni sürüm sayısı hedefin yerine geçmez. Her satırda ilgili özgün gereklilik uygulanır ve yedi adımlı kanıt zinciriyle doğrulanır. PDF önce tamamlanır; HTML karşılığı şart olan son kapanışlarda gerçek HTML kanıtı da gerekir. Bağımsız editör, gerçek öğrenci pilotu ve 60 günlük sonuçlar gerçekleştiğinde kendi kanıtlarıyla kapatılır. Her oturumda sonuca ulaşılabilen satırlar kapatılır ve yalnız eksik doğrulama adımları yeniden ele alınır. 325/325 doğrulanmadan proje tamamlandı olarak yayımlanmaz.
+
+
+## 20. HTML son aşamada — kullanıcı talimatı, 2026-12-07
+Kalan PDF ders içeriği ve PDF işlevi maddeleri önceliklidir. HTML geliştirme, tarayıcı testi ve biçimler arası kabul en son aşamaya bırakılır. Yalnız PDF için doğrulanan maddeler PDF kapsamıyla kayda alınır. HTML eşdeğerliği ile bağımsız editör, gerçek öğrenci pilotu ve 60 günlük takip kendi kanıtlarıyla değerlendirilir.
