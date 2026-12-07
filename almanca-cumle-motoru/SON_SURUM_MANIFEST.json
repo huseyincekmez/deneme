@@ -1,12 +1,12 @@
 {
   "date": "2026-12-06",
-  "session": "K63",
+  "session": "K64",
   "canonical_baseline": "V65.34 HTML / V64.34 PDF",
   "acceptance": {
-    "closed": 203,
-    "open": 122,
+    "closed": 205,
+    "open": 120,
     "total": 325,
-    "new_closed": 0,
+    "new_closed": 2,
     "legacy_dual_format_closed": 125,
     "pdf_only_new_ids": [
       "07.02",
@@ -86,7 +86,9 @@
       "17.EK.05",
       "15.3",
       "06.EK",
-      "07.EK"
+      "07.EK",
+      "08.9",
+      "10.4"
     ]
   },
   "files": [
@@ -674,6 +676,28 @@
       "audit": {
         "name": "K63_denetim.json",
         "sha256": "a6a7db40901dd0bb8581da0d93536c68bed77e8a331d0b784c918f546c1b501f"
+      }
+    },
+    {
+      "name": "Almanca_K64_Kelime_Tekrar_PDF_Aday.pdf",
+      "pages": 3542,
+      "bytes": 259004856,
+      "sha256": "c35f75909bc24412c41115d8b900b22aa1c092e95fa5e89b623904d25660c2a6",
+      "source_sha256": "ddbdb5ff6431bb6b490b7c23e10fed6dc9b7659f9da018eef3cfa68fcba01a45",
+      "github_binary": false,
+      "storage_status": "private Drive K39 base + K42–K64 deltas; 3/3 K64 SHA256 metadata verified",
+      "delta": {
+        "name": "K64_PDF_delta.bin",
+        "bytes": 455878,
+        "sha256": "312de3406cc6088f46ff3ecde5a2e4efc07cbe5dd6fcacf14aa1cd38b852b9e5"
+      },
+      "evidence": {
+        "name": "K64_Kanit_ve_Uretim.zip",
+        "sha256": "aea8a443aec3cd364653c220c347559ae08f476da8e675b3a971cae43eaceecd"
+      },
+      "audit": {
+        "name": "K64_denetim.json",
+        "sha256": "7504aff1d307576f165f1654f09c83572696630c4cb7a4164b5e8cf8573795a9"
       }
     }
   ],
