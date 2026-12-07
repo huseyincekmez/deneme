@@ -48,3 +48,7 @@ Kullanıcı açıkça PDF'yi bitir, HTML'ye sonra gerekirse bak talimatını ver
 
 ## 18. Oturum başına 10 gerçek alt madde hedefi — kullanıcı talimatı, 2026-12-06
 Kullanıcının son talimatı: tek oturumda hedef 10 madde kapamaktır. Bu sayı 15, 16 ve 17. kurallardaki eski 5 kapanış hedefinin yerine geçer. Her çalışma oturumunda 10 özgün açık kabul satırının gerçek PDF üretim/işlev ve yedi adım zinciriyle kapatılması hedeflenir. Kısmi işler, test adedi, soru adedi veya dosya değişikliği kapanış sayılmaz; doğrulanamayan maddeler açık kalır. HTML askıda (kural 17). K54 doğrulanmış başlangıç: 192/325 kapalı, 133 açık; sonraki 10 gerçek kapanış hedefi 202/325 kapalı, 123 açık. Bu hedef güncellemesi kendi başına eğitim maddesi kapanışı değildir. Şartnamenin 18 özgün eğitim başlığı ve diğer koşullar değişmedi.
+
+
+## 19. Son 30 kabul maddesi — kullanıcı talimatı, 2026-12-07
+K73 başlangıcında 295/325 kabul ve 30 açık madde var. Tamamlama hedefi kalan 30 özgün kabul satırının tamamıdır; ders başlangıç kolaylığı veya yeni sürüm sayısı hedefin yerine geçmez. Her satırda ilgili özgün gereklilik uygulanır ve yedi adımlı kanıt zinciriyle doğrulanır. PDF önce tamamlanır; HTML karşılığı şart olan son kapanışlarda gerçek HTML kanıtı da gerekir. Bağımsız editör, gerçek öğrenci pilotu ve 60 günlük sonuçlar gerçekleştiğinde kendi kanıtlarıyla kapatılır. Her oturumda sonuca ulaşılabilen satırlar kapatılır ve yalnız eksik doğrulama adımları yeniden ele alınır. 325/325 doğrulanmadan proje tamamlandı olarak yayımlanmaz.
