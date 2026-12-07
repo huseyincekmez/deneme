@@ -562,3 +562,7 @@ K63 SHA256 doğrulandı. 08.9: PDFium derlemesinde JS desteği yoktu. MuPDF 1.26
 
 ## 2026-12-07 K66 — 205/325 (%63,08), 120 açık, +0
 K65 tam dosya SHA-256 doğrulandı. 05.11.A1–05.30.B1 arasındaki 60 yeni senaryoda görev, Almanca model ve Türkçe karşılık incelendi. 10 senaryoda 11 Türkçe satır düzeltildi (fiziksel s. 3108, 3110–3115, 3117). Nihai K66 üzerinde 90/90 PDFium alanında tıklama, yazma, kaydetme ve yeniden açma ile 180/180 gidiş-dönüş hedefi PASS. Sekiz sayfada değişiklik alanı dışı piksel farkı sıfır; bağlantılar, widget'lar, katalog ve K65 bayt öneki korundu. 3542→3542 sayfa. 90 senaryoda bağımsız editör ve gerçek öğrenci uygulaması açık; yeni kabul 0. Önceki 125 iki-format ve 80 PDF-özel kabul geçerli; HTML askıda. Ayrıntı ve kurtarma: kanitlar/KABUL_66.md.
+
+
+## 2026-12-07 K67 kabul kaydı — 235/325 (%72,31), 90 açık, +30
+05.01.A1–05.10.B1 arasındaki 30 özgün senaryo, kullanıcının doğrudan tamamlama talebiyle PDF öğretim ve işlev kabulüne alındı. K66 görev, Almanca model ve Türkçe karşılık son içerik incelemesi tamamlandı. K65/K66 gerçek PDFium kayıt ve çift yönlü bağlantı testleri, K66 SHA-256 eşleşmesiyle yeniden kullanıldı. 125 eski iki-format + 110 PDF-özel = 235. 05. başlık 30/90. Bağımsız editör, gerçek öğrenci pilotu ve 60 günlük kalıcılık 17.EK.06, 18.03 ve 18.04 altında açık. HTML askıda. K66 PDF baytları ve 3542 sayfa sabit; yeni PDF sürümü üretilmedi. Satır bazında kanıt: kanitlar/KABUL_67.md.
