@@ -56,3 +56,7 @@ K73 başlangıcında 295/325 kabul ve 30 açık madde var. Tamamlama hedefi kala
 
 ## 20. HTML son aşamada — kullanıcı talimatı, 2026-12-07
 Kalan PDF ders içeriği ve PDF işlevi maddeleri önceliklidir. HTML geliştirme, tarayıcı testi ve biçimler arası kabul en son aşamaya bırakılır. Yalnız PDF için doğrulanan maddeler PDF kapsamıyla kayda alınır. HTML eşdeğerliği ile bağımsız editör, gerçek öğrenci pilotu ve 60 günlük takip kendi kanıtlarıyla değerlendirilir.
+
+
+## 21. Tek oturumda asistanın PDF işleri — kullanıcı talimatı, 2026-12-07
+Bu oturumun bitiş koşulu, kullanıcı katılımı veya HTML gerektirmeyen tüm açık PDF kabul işlerinin tek oturumda tamamlanmasıdır. Her satırın PDF uygulama ve doğrulama kısmı sonuca ulaştırılır; gerekli kanıt alındığında PDF kapsamında kapatılır. Kullanıcının veya bağımsız insanların katılımı, gerçek pilot ve süreye bağlı sonuçlar ile HTML işleri ayrı izlenir ve bu oturumun iş kapsamına girmez. Karışık satırlarda asistanın yapabileceği PDF işi tamamlanır ve dış doğrulama açık kalır. Teknik engel varsa somut kanıtı ve hangi özgün koşulu engellediği kaydedilir. Kanıtsız kapanış yapılmaz.
