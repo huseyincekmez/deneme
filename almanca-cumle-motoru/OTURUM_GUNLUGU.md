@@ -446,3 +446,7 @@ K82 akustik taramasında işaretlenen iki B1 sözlük kartı OLD-2059 (weder …
 ## K95 — 313/325, 12 açık
 
 K94 PDF’de 445 görselli sayfa yeniden render edildi ve 1273 görsel yerleşimi tarandı. Geometrik eşik 5 sayfada 76 metin kutusu kesişimi verdi. Sayfa 18 kompozit yerleşim, 1002–1004 kurmaca belge, 1094 ise fotoğraf gizliyken görünen alıştırma talimatı. 14.6 ve 17.EK.02 için ek PDF kanıtı. Özgün kaynaklarla kırpılma karşılaştırması ve HTML/mobil kabulü açık. Altı öncelikli satırın statüsü değişmedi. Toplam 313/325 (%96,31), 12 açık. HTML son aşamada. Kanıt kanitlar/KABUL_95.md.
+
+## K96
+
+K94 PDF içinden çıkarılan 121 raster akışın baytları önceki envanterle eşleşti. Proje arşivindeki 103 kaynakla 108 PDF akışı aynı boyutta eşleşti: 102 bayt eşit, 6 yeniden kodlanmış eşleşme (ortalama RGB farkı en çok 0,654/255). 13 diğer raster ayrı listelendi. Bu kontrol PDF içine gömülen rasteri kapsar; görünür kırpılma ve arşiv dışı özgünler için tam kabul açık. HTML aşaması sona bırakıldı. Toplam 313/325, 12 açık. Kanıt kanitlar/KABUL_96.md.
