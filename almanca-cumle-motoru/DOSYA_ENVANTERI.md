@@ -693,3 +693,7 @@ K94 PDF’de 445 görselli sayfa yeniden render edildi ve 1273 görsel yerleşim
 ## K96
 
 K94 PDF içinden çıkarılan 121 raster akışın baytları önceki envanterle eşleşti. Proje arşivindeki 103 kaynakla 108 PDF akışı aynı boyutta eşleşti: 102 bayt eşit, 6 yeniden kodlanmış eşleşme (ortalama RGB farkı en çok 0,654/255). 13 diğer raster ayrı listelendi. Bu kontrol PDF içine gömülen rasteri kapsar; görünür kırpılma ve arşiv dışı özgünler için tam kabul açık. HTML aşaması sona bırakıldı. Toplam 313/325, 12 açık. Kanıt kanitlar/KABUL_96.md.
+
+## K97
+
+K97 PDF’de 22 sayfada doğru oranlı fotoğrafın arkasındaki gereksiz uzatılmış ikinci çizim kaldırıldı. Hedef kutu dışı piksel regresyonu (en çok 1 piksel kenar toleransı), fotoğraf koordinatı, metin ve bağlantı eşitliği doğrulandı. Sayfa sayısı 3.802. 12 benzer yerleşim henüz yayımlanan düzeltmeye dahil değil, 14.6 ve 17.EK.02 açık. Toplam 313/325, 12 açık. HTML son aşamada. Kanıt kanitlar/KABUL_97.md.
