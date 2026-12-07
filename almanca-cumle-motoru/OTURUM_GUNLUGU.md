@@ -337,3 +337,7 @@ K65 tam dosya SHA-256 doğrulandı. 05.11.A1–05.30.B1 arasındaki 60 yeni sena
 
 ## K70 — 295/325 (%90,77), 30 açık, +0
 13.A0.01 için mevcut K68 PDF'nin fiziksel 3017. sayfasındaki altı MP3 ekini çıkarıp bayt eşitliğiyle doğruladık. ffplay yazılım ses çıkışında 6/6 oynatma tamamlandı. Altı soruluk çevrimdışı HTML yardımcı çalışması ve K70 test paketi Drive SHA-256 ile doğrulandı. Node denetiminde 6/6 başlangıçta gizli yanıt ve doğru/yanlış işlevi geçti. Fiziksel ses cihazı, bağımsız fonetik ve gerçek tarayıcı testi açık; tam kabul verilmedi. 3542→3542 sayfa; K68 PDF geçerli. Kanıt: kanitlar/KABUL_70.md.
+
+
+## K71 — 295/325 (%90,77), 30 açık, +0
+15.12 için 90 iletişim görevi, 90 bağımsız görev ve 9 sınavın yazma/konuşma puanlarına ortak 0/1/2 doğrulaması eklendi. 1512 alan. Gerçek MuPDF doğrulama olaylarında 297/297, kaydet/yeniden aç 33/33. Boş bırakma geçerli. 42 sayfada piksel ve bağlantı eşitliği, PDF katalog ve K68 bayt öneki doğrulandı. 3542→3542. Doğrulama PDF JavaScript destekleyen okuyucu gerektirir. Bağımsız gerçek insan değerlendirmesi ve tüm açık üretim kapsamı ayrı kanıt bekliyor; tam kabul verilmedi. K71 güncel PDF adayı. Kanıt ve kurtarma: kanitlar/KABUL_71.md.
