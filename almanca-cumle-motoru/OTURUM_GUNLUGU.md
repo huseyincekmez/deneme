@@ -351,3 +351,7 @@ K65 tam dosya SHA-256 doğrulandı. 05.11.A1–05.30.B1 arasındaki 60 yeni sena
 Kapağa 4 bağlantı eklendi: ilk hikâye fiziksel s. 18, dinleme/dikte s. 22, alıştırma s. 21, kendini tanıtma s. 1840. PDFium ile 4/4 bağlantı hedefi doğrulandı. 663 yer imi ve önceki kapak bağlantıları korundu; kapağın ekleme alanı dışında piksel farkı yok. 3542→3542 sayfa. K73 güncel çalışma PDF’si. İlerleme sayacı 295/325 (%90,77), 30 açık; bu giriş kolaylığı özgün kabul satırı kapanışı değildir.
 
 Kanıt: kanitlar/KABUL_73.md.
+
+
+## K74 — 295/325 (%90,77), 30 açık, +0
+Son 30 özgün kabulün tamamlanması KILITLI_KURALLAR.md §19 ile kayda alındı. V65.14 tam sesli HTML kaynak paketi Drive'daki 20 parçadan doğrulanmış SHA-256 ve CRC ile geri kuruldu (7793 kayıt). K41 doğrulanmış dokuz cevap değişikliği uygulandı. K72'deki 39 kişi çekimi aynı kimlikteki 39 HTML sözlük kartına kapalı başlayan açıklama alanıyla aktarıldı. 8427 soru kimliği ve 8418 hedef dışı soru kaydı aynı. 14288 yerel HTML bağlantısı, sözdizimi ve benzersiz ID taraması geçti. 9 hedefte izole doğru/puan/nötr cevap testi geçti. Canlı tarayıcı ve tüm paket PDF eşdeğerliği açık; K74 eski V65.14 tabanına dayalı adaydır. K73 PDF 3542→3542. Kanıt: kanitlar/KABUL_74.md.
