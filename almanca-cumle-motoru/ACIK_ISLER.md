@@ -312,3 +312,7 @@ K65 tam dosya SHA-256 doğrulandı. 05.11.A1–05.30.B1 arasındaki 60 yeni sena
 
 ## K69 — 295/325 (%90,77), 30 açık, +30
 05.21.A1–05.30.B1 kapanışıyla 05. başlığın PDF ders içeriği ve kullanım kabulü 90/90. Son 30 görev, Almanca model ve Türkçe karşılık incelendi. PDFium 30/30 kayıt/yeniden açma ve 60/60 iki yönlü bağlantı PASS. 125 eski iki-format + 170 PDF-özel kabul. 3542→3542 sayfa, geçerli K68 PDF. HTML askıda. Açık 30 kabul satırının gerekçeleri kanitlar/KABUL_69.md içinde.
+
+
+## K70 — 295/325 (%90,77), 30 açık, +0
+13.A0.01 için mevcut K68 PDF'nin fiziksel 3017. sayfasındaki altı MP3 ekini çıkarıp bayt eşitliğiyle doğruladık. ffplay yazılım ses çıkışında 6/6 oynatma tamamlandı. Altı soruluk çevrimdışı HTML yardımcı çalışması ve K70 test paketi Drive SHA-256 ile doğrulandı. Node denetiminde 6/6 başlangıçta gizli yanıt ve doğru/yanlış işlevi geçti. Fiziksel ses cihazı, bağımsız fonetik ve gerçek tarayıcı testi açık; tam kabul verilmedi. 3542→3542 sayfa; K68 PDF geçerli. Kanıt: kanitlar/KABUL_70.md.
