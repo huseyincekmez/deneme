@@ -431,3 +431,7 @@ K97 PDF’de 22 sayfada doğru oranlı fotoğrafın arkasındaki gereksiz uzatı
 ## K98
 
 K98 PDF’de K97 sonrasında kalan 12 ikinci fotoğraf çizimi kaldırıldı. 34/34 hedef fotoğraf artık bir kez çiziliyor. Yeni 12 sayfa için hedef dışı piksel farkı yok, asıl fotoğraf koordinatı, metin ve bağlantılar korundu. 1094 ve 1319 kaynak katmanları açılıp tekrar kapatıldı. 3.802 sayfa. 14.6 tam kaynak/kırpılma kabulü açık; 1319 planlı alıştırma kırpımları var. HTML son aşamada. 313/325, 12 açık. Kanıt kanitlar/KABUL_98.md.
+
+## K99
+
+K99’da K98 PDF’nin tam bayt dizisi dört Drive parçası olarak yayımlandı, dört SHA-256 değeri Drive metadata üzerinden doğrulandı. PDFium ile 3.802/3.802 sayfa gri tonlu ve anotasyonsuz oluşturuldu, boş çıktı yok. 1.400 kenar sinyali grafik/renk dahil ham tarama sonucudur. Metin kutusu taramasında 960.944 sözcük içinde sayfa kenarına 3 pt’den yakın kutu yok. Fiziksel baskı, cihaz uyumluluğu ve tam kabul ayrı açık. Toplam 313/325, 12 açık. Kanıt kanitlar/KABUL_99.md.
