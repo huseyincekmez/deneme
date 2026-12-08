@@ -549,3 +549,8 @@ Yedi adım 14.3 PDF: özgün ses/hız/erişim hedefi; K62/K51/K84/K86/K87/K93 ve
 ## K125
 
 K125’te 3.802 sayfada metin, geçici yer tutucular, bozuk karakter ve 19.680 dahili bağlantı hedefi tarandı. Bu kontrollerde hata görünmedi. Sözlükte 352 sayfadaki ortak ‘yeni cumle’ etiketi ‘yeni cümle’ olarak düzeltildi. 352 gerçek sayfa görüntüsünde değişiklik yalnız hedef kutuda. Tüm kitapta metin karşılaştırması geçti, hedef sayfaların anotasyon ve bağlantıları korundu. 17.EK.01 kısmi. 317/325, 8 açık, yeni tam kapanış 0. Kanıt kanitlar/KABUL_125.md.
+
+
+## K130 · 08.12.2026
+
+K127 PDF + K129 HTML devamı. 2740 sözlük kartının başlık/anlam/örnek alanları ve 564 fiil modeli eşlendi; PDF 9 satır, HTML 27 soru kaydı düzeltildi. 525 yeni HTML çekim modeli. 8427 soru kimliği ve hedef dışı PDF pikselleri korundu. 2740 telaffuz kaydı karşılaştırıldı, fonetik ve CEFR doğrulaması açık; gerçek tarayıcı testi tamamlanamadı. Yalnız 10.6, 17.EK.01, 17.EK.04 çalışıldı. 317/325 (%97,54), 8 açık, 0 yeni tam kapanış; diğer beş madde değişmedi. [K130 kanıtı](kanitlar/KABUL_130.md) · [K130 ZIP](https://drive.google.com/file/d/1keyPbu9TRSLOOzmNfGvZ0YkdL82luM1l/view?usp=drivesdk) SHA256 16c07e50a360d18603bb7024db5821b7b8996fe7aa4595b18bc2acc06bbb3161.
