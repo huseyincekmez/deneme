@@ -70,3 +70,6 @@ PDF öncelikli çalışma oturumunda erişilebilir süreyi ve yetkili çalışma
 
 ## 24. Kitabın tamamını tara ve devam talimatı beklemeden kapat — kullanıcı talimatı, 2026-12-08
 Güncel kitabın tamamını ve ilgili kabul matrisini esas al. Tespit edilen eksiklerin tüm tekrarlarını bul, kaynağında düzelt, regresyonu doğrula ve kanıtı yeterli özgün maddeleri kapat. Tek sayfa düzeltmesi, sürüm numarası veya rapor oturumun bitiş ölçütü değildir. Yetki ve araçlar elverdiği sürece bir sonraki açık işe doğrudan geç ve oturumun kullanılabilir süresini değerlendir. Önceki sayısal oturum hedefleri üst sınır değildir. HTML son aşamada kalır. Yedi adımlı kabul ve gerçek dış doğrulama koşulları geçerlidir.
+
+## 25. Üç öncelikli kabul — 2026-12-08
+Önceki doğrulamalar kullanılarak 10.6 sözlük ve 17.EK.01 dil/soru-cevap tamamlanır ve 17.EK.04 PDF–HTML eşdeğerliği doğrulanır. Kullanıcının çalışmasına, fiziksel cihazına, bağımsız editöre ve gerçek öğrenci pilotuna bağlı diğer beş satır sonraya bırakılır. Dosya ve örnek düzeltmeleri özgün madde kapanışı olarak sayılmaz.
