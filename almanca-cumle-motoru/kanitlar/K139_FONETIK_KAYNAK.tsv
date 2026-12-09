@@ -1,0 +1,2192 @@
+# K139 · Bağımsız sözlük fonetik karşılaştırması
+Kaynak: open-dict-data/ipa-dict data/de.txt blob 9a6b0c95c713d1a82cc173b25cc221bc55b278d0; Wiktionary tabanlı CC BY-SA. https://github.com/open-dict-data/ipa-dict/blob/master/data/de.txt
+K138 HTML SHA256 26ef5ba656ca4721aa561083dd06e76b32ebc086ca95a8bedd8036a315e27969. Otomatik fark önceliklendirme; aynı fonem dizisi fonetik/MP3 onayı değildir. Varyantlar, ünlü uzunluğu, hece ve vurgu ayrıca değerlendirilmelidir. Tek başlık eşlemesi; çok sözcüklü bağlamlar ayrı.
+{"total":2740,"single":2353,"match":2185,"missing":168,"phrases":387,"exact":1060,"diff":1125}
+ID	Level	Page	Head	Book IPA	Source IPA	Edit distance
+OLD-0001	A2	2594	abbiegen	/ˈapbˌiːɡən/	/ˈapˌbiːɡŋ̩/, /ˈapˌbiːɡn̩/	1
+OLD-0002	A2	2594	abbrechen	/ˈapbɾˌɛçən/	/ˈapˌbʁɛçn̩/	1
+OLD-0003	B1	2704	abbuchen	/ˈapbˌʊxən/	/ˈapˌbuːxn̩/	3
+OLD-0004	A1	2494	abfahren	/ˈapˌfaːʁən/	/ˈapˌfaːʁən/	0
+OLD-0005	A2	2594	abgeben	/ˈapɡˌeːbən/	/ˈapˌɡeːbn̩/	1
+OLD-0006	A2	2594	abgemacht	/ˈapɡəmˌaxt/	/ˈapɡəˌmaxt/	0
+OLD-0007	B1	2704	abhaken	/ˈaphˌɑːkən/	/ˈapˌhaːkn̩/	1
+OLD-0008	A1	2494	abheben	/ˈaphˌeːbən/	/ˈapˌheːbn̩/	1
+OLD-0009	A1	2494	abholen	/ˈaphˌoːlən/	/ˈapˌhoːlən/	0
+OLD-0010	A2	2594	ablaufen	/ˈaplˌaʊfən/	/ˈapˌlaʊ̯fn̩/	1
+OLD-0011	B1	2704	ablehnen	/ˈaplˌeːnən/	/ˈapˌleːnən/	0
+OLD-0012	A2	2594	ablesen	/ˈaplˌeːzən/	/ˈapˌleːzn̩/	1
+OLD-0013	B1	2704	abrufen	/ˈapɾˌuːfən/	/ˈapˌʁuːfn̩/	1
+OLD-0014	A2	2594	absagen	/ˈapzˌɑːɡən/	/ˈapˌzaːɡn̩/	1
+OLD-0015	A2	2595	abschicken	/ˈapʃˌɪkən/	/ˈapˌʃɪkn̩/	1
+OLD-0016	B1	2704	abschmecken	/ˈapʃmˌɛkən/	/ˈapˌʃmɛkn̩/, /ˈapˌʃmɛkŋ̩/	1
+OLD-0017	B1	2704	absichtlich	/ˈapzˌɪçtlɪç/	/ˈapˌz̥ɪçtlɪç/	0
+OLD-0018	A2	2595	abspeichern	/ˈapʃpˌaɪçɜn/	/ˈapˌʃpaɪ̯çɐn/	0
+OLD-0019	B1	2704	abstimmen	/ˈapʃtˌɪmən/	/ˈapˌʃtɪmən/	0
+OLD-0020	A2	2595	abtrocknen	/ˈaptɾˌɔknən/	/ˈapˌtʁɔknən/	0
+OLD-0021	A2	2595	abwechselnd	/ˈapvˌɛksəlnt/	/ˈapˌvɛksl̩nt/	1
+OLD-0022	B1	2705	abweichen	/ˈapvˌaɪçən/	/ˈapˌvaɪ̯çn̩/	1
+OLD-0023	A2	2595	abwischen	/ˈapvˌɪʃən/	/ˈapˌvɪʃn̩/	1
+OLD-0024	A2	2595	anbringen	/ˈanbɾˌɪŋən/	/ˈanˌbʁɪŋən/	0
+OLD-0025	B1	2705	angemessen	/ˈanɡəmˌɛsən/	/ˈanɡəˌmɛsn̩/	1
+OLD-0026	B1	2705	anhalten	/ˈanhˌaltən/	/ˈanˌhaltn̩/	1
+OLD-0027	B1	2705	anhaltend	/ˈanhˌaltənt/	/ˈanˌhaltn̩t/	1
+OLD-0028	A1	2494	ankommen	/ˈankˌɔmən/	/ˈanˌkɔmən/	0
+OLD-0029	A1	2494	ankreuzen	/ˈankɾˌɔʏtsən/	/ˈanˌkʁɔɪ̯t͡sn̩/	1
+OLD-0030	A1	2494	anmelden	/ˈanmˌɛldən/	/ˈanˌmɛldn̩/	1
+OLD-0031	A2	2595	annehmen	/ˈanˌneːmən/	/ˈanˌneːmən/	0
+OLD-0032	A1	2494	anprobieren	/ˈanpɾoːbˌiːrən/	/ˈanpʁoˌbiːʁən/	1
+OLD-0033	A1	2494	anrufen	/ˈanrˌuːfən/	/ˈanˌʁuːfn̩/	1
+OLD-0034	B1	2705	anwenden	/ˈanvəndən/	/ˈanˌvɛndn̩/	2
+OLD-0035	A1	2495	anziehen	/ˈantsˌiːən/	/ˈanˌt͡siːən/	0
+OLD-0036	A1	2495	arbeiten	/ˈaɾbaɪtən/	/ˈaʁbaɪ̯tn̩/	1
+OLD-0037	A1	2495	atmen	/ˈatmən/	/ˈaːtmən/	1
+OLD-0042	A2	2595	aufbewahren	/ˈaʊfbəˌvaːʁən/	/ˈaʊ̯fbəˌvaːʁən/	0
+OLD-0044	A2	2596	aufheben	/ˈaʊfhˌeːbən/	/ˈaʊ̯fˌheːbm̩/, /ˈaʊ̯fˌheːbn̩/	1
+OLD-0045	A2	2596	aufhängen	/ˈaʊfhˌɛŋən/	/ˈaʊ̯fˌhɛŋən/	0
+OLD-0046	A2	2596	aufhören	/ˈaʊfhˌøːrən/	/ˈaʊ̯fˌhøːʁən/	0
+OLD-0047	B1	2706	aufrechterhalten	/ˈaʊfrˌɛçtɜhˌaltən/	/ˈaʊ̯fʁɛçtʔɛɐ̯ˌhaltn̩/	3
+OLD-0048	A1	2495	aufräumen	/ˈaʊfrˌɔʏmən/	/ˈaʊ̯fˌʁɔɪ̯mən/	0
+OLD-0049	B1	2706	aufschieben	/ˈaʊfʃˌiːbən/	/ˈaʊ̯fˌʃiːbn̩/	1
+OLD-0050	A1	2495	aufstehen	/ˈaʊfʃtˌeːən/	/ˈaʊ̯fˌʃteːən/	0
+OLD-0051	B1	2706	auftreten	/ˈaʊftɾˌeːtən/	/ˈaʊ̯fˌtʁeːtn̩/	1
+OLD-0052	A2	2596	aufwachen	/ˈaʊfvˌaxən/	/ˈaʊ̯fˌvaxn̩/	1
+OLD-0053	A2	2596	ausdrucken	/ˈaʊsdɾˌʊkən/	/ˈaʊ̯sˌdʁʊkn̩/	1
+OLD-0054	B1	2706	ausdrücklich	/ˈaʊsdɾˌʏklɪç/	/ˈaʊ̯sˌdʁʏklɪç/, /ˌaʊ̯sˈdʁʏklɪç/	0
+OLD-0055	B1	2706	ausfallen	/ˈaʊsfˌalən/	/ˈaʊ̯sˌfalən/	0
+OLD-0056	A2	2596	ausgeben	/ˈaʊsɡˌeːbən/	/ˈaʊ̯sˌɡeːbn̩/	1
+OLD-0057	A2	2596	ausgebucht	/ˈaʊsɡəbˌʊxt/	/ˈaʊ̯sɡəˌbuːxt/	2
+OLD-0058	B1	2706	ausgeschlossen	/ˈaʊsɡəʃlˌɔsən/	/ˈaʊ̯sɡəˌʃlɔsn̩/	1
+OLD-0059	B1	2707	aushandeln	/ˈaʊshˌandəln/	/ˈaʊ̯sˌhandl̩n/	1
+OLD-0060	A2	2597	ausleihen	/ˈaʊslˌaɪən/	/ˈaʊ̯sˌlaɪ̯ən/	0
+OLD-0061	A2	2597	auspacken	/ˈaʊspˌakən/	/ˈaʊ̯sˌpakn̩/	1
+OLD-0062	B1	2707	ausprobieren	/ˈaʊspɾoːbˌiːrən/	/ˈaʊ̯spʁoˌbiːʁən/	1
+OLD-0064	A2	2597	ausreichen	/ˈaʊsrˌaɪçən/	/ˈaʊ̯sˌʁaɪ̯çn̩/	1
+OLD-0065	B1	2707	ausreichend	/ˈaʊsrˌaɪçənt/	/ˈaʊ̯sˌʁaɪ̯çn̩t/	1
+OLD-0066	A2	2597	ausräumen	/ˈaʊsrˌɔʏmən/	/ˈaʊ̯sˌʁɔɪ̯mən/	0
+OLD-0067	A1	2495	ausschalten	/ˈaʊsʃˌaltən/	/ˈaʊ̯sˌʃaltn̩/, /ˈaʊ̯sˌʃaːltn̩/	1
+OLD-0068	A1	2495	aussteigen	/ˈaʊsʃtˌaɪɡən/	/ˈaʊ̯sˌʃtaɪ̯ɡn̩/, /ˈaʊ̯sˌʃtaɪ̯ɡŋ̩/	1
+OLD-0069	A2	2597	ausstellen	/ˈaʊsʃtˌɛlən/	/ˈaʊ̯sˌʃtɛlən/	0
+OLD-0070	A2	2597	ausverkauft	/ˈaʊsfɛɾkˌaʊft/	/ˈaʊ̯sfɛɐ̯ˌkaʊ̯ft/	1
+OLD-0071	B1	2707	ausweichen	/ˈaʊsvˌaɪçən/	/ˈaʊ̯sˌvaɪ̯çn̩/	1
+OLD-0072	B1	2707	auswerten	/ˈaʊsvˌɛɾtən/	/ˈaʊ̯sˌveːɐ̯tn̩/	4
+OLD-0073	A2	2597	auswählen	/ˈaʊsvˌɛːlən/	/ˈaʊ̯sˌvɛːlən/	0
+OLD-0074	A2	2598	ausziehen	/ˈaʊstsˌiːən/	/ˈaʊ̯sˌt͡siːən/	0
+OLD-0076	B1	2707	beanstanden	/bəˈanʃtˌandən/	/bəˈʔanʃtandn̩/	2
+OLD-0077	B1	2708	beantragen	/bəˈantɾˌɑːɡən/	/bəˈʔantʁaːɡn̩/	2
+OLD-0078	B1	2708	bearbeiten	/bəˈaɾbaɪtən/	/bəˈʔaʁbaɪ̯tn̩/	2
+OLD-0079	B1	2708	beauftragen	/bəˈaʊftɾˌɑːɡən/	/bəˈʔaʊ̯fˌtʁaːɡn̩/	2
+OLD-0080	A1	2496	beginnen	/bəɡˈɪnən/	/bəˈɡɪnən/	0
+OLD-0081	A2	2598	behalten	/bəhˈaltən/	/bəˈhaltn̩/	1
+OLD-0082	A2	2598	behandeln	/bəhˈandəln/	/bəˈhandl̩n/	1
+OLD-0083	B1	2708	beheben	/bəhˈeːbən/	/bəˈheːbn̩/	1
+OLD-0084	B1	2708	beifügen	/bˈaɪfyːɡən/	/ˈbaɪ̯ˌfyːɡn̩/	1
+OLD-0087	B1	2708	belegen	/bəlˈeːɡən/	/bəˈleːɡn̩/	1
+OLD-0088	A2	2598	bemerken	/bəmˈɛɾkən/	/bəˈmɛʁkn̩/	1
+OLD-0089	A1	2496	bequem	/bəkvˈeːm/	/bəˈkveːm/	0
+OLD-0090	B1	2709	berechnen	/bərˈɛçnən/	/bəˈʁɛçnən/	0
+OLD-0091	B1	2709	berechtigt	/bərˈɛçtɪçt/	/bəˈʁɛçtɪkt/, /bəˈʁɛçtɪçt/	0
+OLD-0093	B1	2709	bereitstellen	/bərˈaɪtʃtɛlən/	/bəˈʁaɪ̯tˌʃtɛlən/	0
+OLD-0094	B1	2709	berichtigen	/bərˈɪçtɪɡən/	/bəˈʁɪçtɪɡn̩/	1
+OLD-0095	B1	2709	beruhigen	/bərˈuːɪɡən/	/bəˈʁuːɪɡn̩/	1
+OLD-0096	B1	2709	berücksichtigen	/bərˈʏksɪçtˌɪɡən/	/bəˈʁʏkˌzɪçtɪɡn̩/	2
+OLD-0099	A2	2599	beschreiben	/bəʃrˈaɪbən/	/bəˈʃʁaɪ̯bm̩/, /bəˈʃʁaɪ̯bn̩/	1
+OLD-0100	A2	2599	beschädigt	/bəʃˈɛːdɪçt/	/bəˈʃɛːdɪkt/, /bəˈʃɛːdɪçt/	0
+OLD-0101	A1	2496	bestellen	/bəʃtˈɛlən/	/bəˈʃtɛlən/	0
+OLD-0102	A2	2599	bestätigen	/bəʃtˈɛːtɪɡən/	/bəˈʃtɛːtɪɡn̩/	1
+OLD-0103	A1	2496	besuchen	/bəzˈuːxən/	/bəˈzuːxn̩/	1
+OLD-0104	A2	2599	betreten	/bətɾˈeːtən/	/bəˈtʁeːtn̩/	1
+OLD-0105	B1	2709	betroffen	/bətɾˈɔfən/	/bəˈtʁɔfn̩/	1
+OLD-0107	A1	2496	bezahlen	/bətsˈɑːlən/	/bəˈt͡saːlən/	0
+OLD-0108	B1	2710	bezüglich	/bətsˈyːklɪç/	/bəˈt͡syːklɪç/	0
+OLD-0109	A1	2496	billig	/bˈɪlɪç/	/ˈbɪlɪk/, /ˈbɪlɪç/	0
+OLD-0112	A1	2496	bitter	/bˈɪtɜ/	/ˈbɪtɐ/	0
+OLD-0113	A1	2497	blau	/blˈaʊ/	/blaʊ̯/	0
+OLD-0114	A1	2497	bleiben	/blˈaɪbən/	/ˈblaɪ̯bm̩/, /ˈblaɪ̯bn̩/	1
+OLD-0115	A1	2497	brauchen	/bɾˈaʊxən/	/ˈbʁaʊ̯xn̩/	1
+OLD-0116	A1	2497	braun	/bɾˈaʊn/	/bʁaʊ̯n/	0
+OLD-0117	A1	2497	buchstabieren	/bˌʊxstabˈiːrən/	/ˌbuːxʃtaˈbiːʁən/	3
+OLD-0118	A2	2599	bügeln	/bˈyːɡəln/	/ˈbyːɡl̩n/	1
+OLD-0121	B1	2710	darlegen	/daɾlˈeːɡən/	/ˈdaːɐ̯ˌleːɡn̩/	3
+OLD-0122	A1	2497	das Abendessen	/das ˈɑːbəndˌɛsən/	/ˈaːbn̩tˌʔɛsn̩/	4
+OLD-0123	B1	2710	das Aktenzeichen	/das ˈaktəntsˌaɪçən/	/ˈaktn̩ˌt͡saɪ̯çn̩/	2
+OLD-0124	A1	2497	das Alter	/das ˈaltɜ/	/ˈaltɐ/	0
+OLD-0125	A2	2600	das Angebot	/das ˈanɡəbˌoːt/	/ˈanɡəˌboːt/	0
+OLD-0126	B1	2710	das Anliegen	/das ˈanlˌiːɡən/	/ˈanˌliːɡn̩/	1
+OLD-0128	A1	2498	das Auge	/das ˈaʊɡə/	/ˈaʊ̯ɡə/	0
+OLD-0129	A1	2498	das Baby	/das ˈbeːbi/	/ˈbeːbi/	0
+OLD-0130	A1	2498	das Badezimmer	/das bˈɑdeːtsˌɪmɜ/	/ˈbaːdəˌt͡sɪmɐ/	3
+OLD-0131	A2	2600	das Bargeld	/das bˈaɾɡɛlt/	/ˈbaːɐ̯ˌɡɛlt/	2
+OLD-0132	A1	2498	das Bein	/das bˈaɪn/	/baɪ̯n/	0
+OLD-0133	A2	2600	das Besteck	/das bəʃtˈɛk/	/bəˈʃtɛk/	0
+OLD-0134	A1	2498	das Bett	/das bˈɛt/	/bɛt/	0
+OLD-0135	A2	2600	das Bettlaken	/das bˈɛtlɑːkən/	/ˈbɛtˌlaːkn̩/	1
+OLD-0136	A1	2498	das Blut	/das blˈuːt/	/bluːt/	0
+OLD-0137	A1	2498	das Brot	/das bɾˈoːt/	/bʁoːt/	0
+OLD-0138	A1	2498	das Brötchen	/das bɾˈøːtçən/	/ˈbʁøːtçən/	0
+OLD-0139	A1	2499	das Buch	/das bˈʊx/	/buːx/	2
+OLD-0140	A1	2499	das Bücherregal	/das ˈbyːçɐʁeˌɡaːl/	/ˈbyːçɐʁeˌɡaːl/	0
+OLD-0141	A2	2600	das Bügeleisen	/das bˈyːɡəlˌaɪzən/	/ˈbyːɡl̩ˌʔaɪ̯zn̩/	3
+OLD-0143	A1	2499	das Büro	/das bˈyːroː/	/byˈʁoː/	1
+OLD-0144	A1	2499	das Café	/das kafˈeː/	/kaˈfeː/	0
+OLD-0145	A2	2600	das Dokument	/das dˌoːkuːmˈɛnt/	/ˌdokuˈmɛnt/	2
+OLD-0146	A1	2499	das Doppelzimmer	/das dˈɔpəltsˌɪmɜ/	/ˈdɔpl̩ˌt͡sɪmɐ/	1
+OLD-0147	A2	2601	das Dressing	/das dɾˈɛsɪŋ/	/ˈdʁɛsɪŋ/	0
+OLD-0148	A1	2499	das Ei	/das ˈaɪ/	/aɪ̯/	0
+OLD-0149	B1	2710	das Einschreiben	/das ˈaɪnʃrˌaɪbən/	/ˈaɪ̯nˌʃʁaɪ̯bn̩/	1
+OLD-0150	B1	2711	das Einvernehmen	/das ˈaɪnfɛɾnˌeːmən/	/ˈaɪ̯nfɛɐ̯ˌneːmən/	1
+OLD-0151	B1	2711	das Einverständnis	/das ˈaɪnfɛɾʃtˌɛndnɪs/	/ˈaɪ̯nfɛɐ̯ˌʃtɛntnɪs/	2
+OLD-0152	A1	2499	das Einzelzimmer	/das ˈaɪntsˌɛltsɪmɜ/	/ˈaɪ̯nt͡sl̩ˌt͡sɪmɐ/	1
+OLD-0153	A2	2601	das Erdgeschoss	/das ɛɾdɡˈɛʃɔs/	/ˈeːɐ̯tɡəˌʃɔs/	5
+OLD-0154	A2	2601	das Ergebnis	/das ɛɾɡˈeːbnɪs/	/ɛɐ̯ˈɡeːpnɪs/	2
+OLD-0155	B1	2711	das Ersatzteil	/das ɛɾzˈatstaɪl/	/ɛɐ̯ˈzat͡staɪ̯l/	1
+OLD-0156	A2	2601	das Etikett	/das ˌeːtiːkˈɛt/	/etiˈkɛt/	2
+OLD-0157	A1	2499	das Fach	/das fˈax/	/fax/	0
+OLD-0158	A1	2500	das Fahrrad	/das fˈɑːrɑːt/	/ˈfaːɐ̯ˌʁaːt/	1
+OLD-0159	A2	2601	das Fahrzeug	/das fˈɑːɾtsɔʏk/	/ˈfaːɐ̯ˌt͡sɔɪ̯k/	1
+OLD-0160	A1	2500	das Feld	/das fˈɛlt/	/fɛlt/	0
+OLD-0161	A1	2500	das Fenster	/das ˈfɛnstɐ/	/ˈfɛnstɐ/	0
+OLD-0162	A2	2601	das Fieber	/das fˈiːbɜ/	/ˈfiːbɐ/	0
+OLD-0163	A1	2500	das Fleisch	/das flˈaɪʃ/	/flaɪ̯ʃ/	0
+OLD-0164	A1	2500	das Flugzeug	/das ˈfluːktsɔʏk/	/ˈfluːkˌt͡sɔɪ̯k/	0
+OLD-0165	A1	2500	das Formular	/das fˌɔɾmuːlˈɑːɾ/	/fɔʁmuˈlaːɐ̯/	2
+OLD-0166	A1	2500	das Frühstück	/das frˈyːʃtʏk/	/ˈfʁyːˌʃtʏk/	0
+OLD-0167	A2	2601	das Frühstücksbuffet	/das frˈyːʃtʏksbˌʊfət/	/ˈfʁyːʃtʏksbʏˌfeː/	3
+OLD-0168	A1	2500	das Gate	/das ɡˈɑːtə/	/ɡeːt/, /ɡɛɪ̯t/, /ˈɡatə/	1
+OLD-0169	A1	2501	das Geburtsdatum	/das ɡəbˈʊɐtsdatˌuːm/	/ɡəˈbuːɐ̯t͡sˌdaːtʊm/, /ɡəˈbʊʁt͡sˌdaːtʊm/	4
+OLD-0170	A1	2501	das Gemüse	/das ɡəmˈyːzə/	/ɡəˈmyːzə/	0
+OLD-0171	A2	2601	das Gepäck	/das ɡəpˈɛk/	/ɡəˈpɛk/	0
+OLD-0172	A2	2602	das Gepäckband	/das ɡəpˈɛkbant/	/ɡəˈpɛkˌbant/	0
+OLD-0173	A2	2602	das Gericht	/das ɡərˈɪçt/	/ɡəˈʁɪçt/	0
+OLD-0174	A2	2602	das Gerät	/das ɡərˈɛːt/	/ɡəˈʁɛːt/	0
+OLD-0175	A2	2602	das Geräusch	/das ɡərˈɔʏʃ/	/ɡəˈʁɔɪ̯ʃ/	0
+OLD-0177	A2	2602	das Geschirrtuch	/das ɡəʃˈɪɾtʊx/	/ɡəˈʃɪʁˌtuːx/	2
+OLD-0178	A1	2501	das Gesicht	/das ɡəzˈɪçt/	/ɡəˈzɪçt/	0
+OLD-0179	A2	2602	das Getränk	/das ɡətɾˈɛŋk/	/ɡəˈtʁɛŋk/	0
+OLD-0180	A2	2603	das Gewicht	/das ɡəvˈɪçt/	/ɡəˈvɪçt/	0
+OLD-0181	A1	2501	das Glas	/das ɡlˈɑːs/	/ɡlaːs/	0
+OLD-0182	A1	2501	das Gleis	/das ɡlˈaɪs/	/ɡlaɪ̯s/	0
+OLD-0183	A1	2501	das Gramm	/das ɡɾˈam/	/ɡʁam/	0
+OLD-0184	B1	2711	das Guthaben	/das ɡˈʊthɑːbən/	/ˈɡuːtˌhaːbn̩/	3
+OLD-0185	A2	2603	das Handgepäck	/das hˈantɡəpˌɛk/	/ˈhantɡəˌpɛk/	0
+OLD-0186	A1	2501	das Handtuch	/das hˈanttˌʊx/	/ˈhantˌtuːx/	2
+OLD-0188	A2	2603	das Hauptgericht	/das hˈaʊptɡərˌɪçt/	/ˈhaʊ̯ptɡəˌʁɪçt/	0
+OLD-0189	A1	2502	das Heft	/das hˈɛft/	/hɛft/	0
+OLD-0190	A1	2502	das Hemd	/das hˈɛmt/	/hɛmt/	0
+OLD-0191	A1	2502	das Herz	/das hˈɛɾts/	/hɛʁt͡s/	0
+OLD-0192	A2	2603	das Hörbuch	/das hˈœɾbʊx/	/ˈhøːɐ̯ˌbuːx/	5
+OLD-0193	A1	2502	das Kabel	/das kˈɑbəl/	/ˈkaːbl̩/	2
+OLD-0194	A1	2502	das Kilo	/das kˈiːloː/	/ˈkiːlo/	1
+OLD-0195	A1	2502	das Kind	/das kˈɪnt/	/kɪnt/	0
+OLD-0196	A1	2502	das Kissen	/das kˈɪsən/	/ˈkɪsn̩/	1
+OLD-0197	A2	2603	das Klebeband	/das klˈeːbeːbˌant/	/ˈkleːbəˌbant/	2
+OLD-0198	A1	2503	das Kleid	/das klˈaɪt/	/klaɪ̯t/	0
+OLD-0199	A2	2603	das Kleingeld	/das klˈaɪŋɛlt/	/ˈklaɪ̯nˌɡɛlt/	2
+OLD-0200	A1	2503	das Knie	/das knˈiː/	/kniː/	0
+OLD-0201	A1	2503	das Konto	/das kɔntˈoː/	/ˈkɔnto/	1
+OLD-0202	A1	2503	das Kopfkissen	/das kˈɔpfkɪsən/	/ˈkɔp͡fˌkɪsn̩/	1
+OLD-0203	A1	2503	das Krankenhaus	/das kɾˈankənhˌaʊs/	/ˈkʁaŋkn̩ˌhaʊ̯s/, /ˈkʁaŋkŋ̩ˌhaʊ̯s/	2
+OLD-0204	A1	2503	das Kreuz	/das kɾˈɔʏts/	/kʁɔɪ̯t͡s/	0
+OLD-0205	A2	2603	das Ladekabel	/das lˌɑdeːkˈɑːbəl/	/ˈlaːdəˌkaːbl̩/	4
+OLD-0206	A2	2604	das Lagerregal	/das lˌɑɡɜreːɡˈɑːl/	/ˈlaːɡɐʁeˌɡaːl/	2
+OLD-0207	A2	2604	das Leitungswasser	/das lˈaɪtˌʊnksvˌasɜ/	/ˈlaɪ̯tʊŋsˌvasɐ/	2
+OLD-0208	A1	2503	das Lineal	/das lˌiːneːˈɑːl/	/lineˈaːl/	2
+OLD-0209	A2	2604	das Medikament	/das mˌeːdiːkamˈɛnt/	/medikaˈmɛnt/	2
+OLD-0210	A1	2503	das Mehl	/das mˈeːl/	/meːl/	0
+OLD-0211	A2	2604	das Mehrfamilienhaus	/das mˌeːɾfamˈiːlɪənhˌaʊs/	/ˈmeːɐ̯famiːli̯ənˌhaʊ̯s/	2
+OLD-0212	A1	2504	das Messer	/das mˈɛsɜ/	/ˈmɛsɐ/	0
+OLD-0213	B1	2711	das Mindesthaltbarkeitsdatum	/das mˈɪndɛstˌaltbaɾkˌaɪtsdatˌuːm/	/ˈmɪndəstˌhaltbaːɐ̯kaɪ̯t͡sˌdaːtʊm/	7
+OLD-0214	A1	2504	das Mineralwasser	/das mˈiːneːrˌalvasɜ/	/mineˈʁaːlˌvasɐ/	3
+OLD-0215	B1	2711	das Missverständnis	/das mˈɪsfɜʃtˌɛndnɪs/	/ˈmɪsfɛɐ̯ˌʃtɛntnɪs/	2
+OLD-0216	A1	2504	das Mittagessen	/das mˈɪtaɡˌɛsən/	/ˈmɪtaːkˌʔɛsn̩/	4
+OLD-0217	A2	2604	das Modell	/das moːdˈɛl/	/moˈdɛl/	1
+OLD-0218	A2	2604	das Namensschild	/das nˈɑmənsçˌɪlt/	/ˈnaːmənsˌʃɪlt/	2
+OLD-0219	A2	2604	das Netzwerk	/das nˈɛtsvɛɾk/	/ˈnɛt͡sˌvɛʁk/	0
+OLD-0220	A1	2504	das Obst	/das ˈoːpst/	/oːpst/, /ɔpst/	0
+OLD-0221	A1	2504	das Ohr	/das ˈoːɾ/	/oːɐ̯/	1
+OLD-0222	A2	2604	das Onlinebanking	/das ˈɔnliːnˌeːbankˌɪŋ/	/ˈɔnlaɪ̯nˌbɛŋkɪŋ/	6
+OLD-0223	A2	2605	das Original	/das ˌoːrɪɡiːnˈɑːl/	/oʁiɡiˈnaːl/	3
+OLD-0224	A1	2504	das Paket	/das pakˈeːt/	/paˈkeːt/	0
+OLD-0225	A1	2504	das Papier	/das papˈiːɾ/	/paˈpiːɐ̯/	1
+OLD-0226	A1	2504	das Passwort	/das pˈasvɔɾt/	/ˈpasˌvɔʁt/	0
+OLD-0227	A2	2605	das Pfand	/das pfˈant/	/p͡fant/	0
+OLD-0228	A1	2505	das Pflaster	/das pflˈastɜ/	/ˈp͡flastɐ/	0
+OLD-0229	A1	2505	das Portemonnaie	/das pˈɔɾteːmˌɔnaɪə/	/ˈpɔʁtmoˌneː/, /ˈpɔʁtmɔˌneː/, /ˌpɔʁtmoˈneː/, /ˌpɔʁtmɔˈneː/	5
+OLD-0230	A2	2605	das Porto	/das pˈɔɾtoː/	/ˈpɔʁto/	1
+OLD-0231	A1	2505	das Regal	/das reːɡˈɑːl/	/ʁeˈɡaːl/	1
+OLD-0232	A2	2605	das Rezept	/das reːtsˈɛpt/	/ʁeˈt͡sɛpt/	1
+OLD-0233	A2	2605	das Rohr	/das rˈoːɾ/	/ʁoːɐ̯/	1
+OLD-0235	A1	2505	das Salz	/das zˈalts/	/zalt͡s/	0
+OLD-0236	A1	2505	das Schild	/das ʃˈɪlt/	/ʃɪlt/	0
+OLD-0237	A1	2505	das Schlafzimmer	/das ʃlˈaftsɪmɜ/	/ˈʃlaːfˌt͡sɪmɐ/	1
+OLD-0238	A2	2605	das Schneidebrett	/das ʃnˌaɪdɛbɾˈɛt/	/ˈʃnaɪ̯dəˌbʁɛt/	1
+OLD-0239	A1	2505	das Shampoo	/das ʃˈampuː/	/ˈʃampu/, /ˈʃampo/	1
+OLD-0240	A1	2505	das Sofa	/das zˈoːfɑː/	/ˈzoːfa/	1
+OLD-0241	A2	2606	das Sommerfest	/das zˈɔmɜfəst/	/ˈzɔmɐˌfɛst/	1
+OLD-0242	A2	2606	das Sonderangebot	/das zˈɔndeːrˌaŋeːbˌoːt/	/ˈzɔndɐʔanɡəˌboːt/	6
+OLD-0243	A2	2606	das Stockwerk	/das ʃtˈɔkvɛɾk/	/ˈʃtɔkˌvɛʁk/	0
+OLD-0244	A1	2506	das Stück	/das ʃtˈʏk/	/ʃtʏk/	0
+OLD-0245	A1	2506	das Tablett	/das tablˈɛt/	/taˈblɛt/	0
+OLD-0246	A2	2606	das Tagesgericht	/das tˈɑɡɛsɡˌeːrɪçt/	/ˈtaːɡəsɡəˌʁɪçt/	4
+OLD-0248	A1	2506	das Telefon	/das tˌeːleːfˈoːn/	/teleˈfoːn/, /ˈteːlefoːn/, /ˈteːləfoːn/	1
+OLD-0249	A1	2506	das Thermometer	/das tˌɛɾmoːmˈeːtɜ/	/tɛʁmoˈmeːtɐ/	1
+OLD-0250	A1	2506	das Tor	/das tˈoːɾ/	/toːɐ̯/	1
+OLD-0251	A2	2606	das Treppenhaus	/das tɾˈɛpənhˌaʊs/	/ˈtʁɛpn̩ˌhaʊ̯s/	1
+OLD-0252	A2	2606	das Trinkgeld	/das tɾˈɪŋkɡɛlt/	/ˈtʁɪŋkˌɡelt/	1
+OLD-0253	B1	2711	das Verhältnis	/das fɛɾhˈɛltnɪs/	/fɛɐ̯ˈhɛltnɪs/	1
+OLD-0256	A2	2606	das Verständnis	/das fɛɾʃtˈɛndnɪs/	/fɛɐ̯ˈʃtɛntnɪs/	2
+OLD-0258	A2	2607	das Vorstellungsgespräch	/das fˈoːɾʃtˌɛlʊŋsɡəʃpɾˌɛç/	/ˈfoːɐ̯ʃtɛlʊŋsɡəˌʃpʁɛːç/	2
+OLD-0260	A1	2506	das Wartezimmer	/das vˈaɾteːtsˌɪmɜ/	/ˈvaʁtəˌt͡sɪmɐ/	2
+OLD-0261	A1	2506	das Waschbecken	/das vˈaʃbˌɛkən/	/ˈvaʃˌbɛkn̩/	1
+OLD-0262	A2	2607	das Waschmittel	/das vˈaʃmˌɪtəl/	/ˈvaʃˌmɪtl̩/	1
+OLD-0263	A1	2506	das Wasser	/das vˈasɜ/	/ˈvasɐ/	0
+OLD-0264	A2	2607	das Wechselgeld	/das vˈɛksəlɡˌɛlt/	/ˈvɛksl̩ˌɡɛlt/	1
+OLD-0265	A2	2607	das Werkzeug	/das vˈɛɾktsɔʏk/	/ˈvɛʁkˌt͡sɔɪ̯k/	0
+OLD-0266	A1	2507	das Wetter	/das vˈɛtɜ/	/ˈvɛtɐ/	0
+OLD-0267	A1	2507	das Wohnzimmer	/das vˈoːntsɪmɜ/	/ˈvoːnˌt͡sɪmɐ/	0
+OLD-0268	A2	2607	das Zielland	/das tsˈiːllˌant/	/ˈt͡siːlˌlant/	0
+OLD-0269	A1	2507	das Zimmer	/das tsˈɪmɜ/	/ˈt͡sɪmɐ/	0
+OLD-0270	B1	2712	das Zusammengehörigkeitsgefühl	/das tsuːzˈamənɡəhˌøːrɪçkˌaɪtsɡeːfˌyːl/	/t͡suˈzamənɡəhøːʁɪçkaɪ̯t͡sɡəˌfyːl/	3
+OLD-0271	B1	2712	das Zusammenleben	/das tsuːzˈamənlˌeːbən/	/t͡suˈzamənˌleːbn̩/	2
+OLD-0272	A1	2507	das Öl	/das ˈøːl/	/øːl/	0
+OLD-0275	A1	2507	der Abend	/dɛɾ ˈɑːbənt/	/ˈaːbm̩t/, /ˈaːbn̩t/	1
+OLD-0276	A1	2507	der Abflug	/dɛɾ ˈapflˌuːk/	/ˈapˌfluːk/	0
+OLD-0278	A2	2607	der Abfluss	/dɛɾ ˈapflˌʊs/	/ˈapˌflʊs/	0
+OLD-0279	A2	2607	der Absender	/dɛɾ ˈapzəndɜ/	/ˈapˌzɛndɐ/	1
+OLD-0280	A2	2608	der Abstellraum	/dɛɾ ˈapʃtˌɛlraʊm/	/ˈapʃtɛlˌʁaʊ̯m/	0
+OLD-0281	A2	2608	der Abwasch	/dɛɾ ˈapvˌaʃ/	/ˈapˌvaʃ/	0
+OLD-0282	B1	2712	der Anhang	/dɛɾ ˈanhˌaŋ/	/ˈanhaŋ/	0
+OLD-0283	A2	2608	der Anhänger	/dɛɾ ˈanhˌɛŋɜ/	/ˈanˌhɛŋɐ/	0
+OLD-0284	A2	2608	der Anschluss	/dɛɾ ˈanʃlˌʊs/	/ˈanʃlʊs/	0
+OLD-0285	A2	2608	der Anschlusszug	/dɛɾ ˈanʃlˌʊstsuːk/	/ˈanʃlʊsˌt͡suːk/	0
+OLD-0286	B1	2713	der Anspruch	/dɛɾ ˈanʃpɾˌʊx/	/ˈanˌʃpʁʊx/	0
+OLD-0287	A2	2608	der Antrag	/dɛɾ ˈantɾˌɑːk/	/ˈantʁaːk/	0
+OLD-0288	A1	2507	der Apfel	/dɛɾ ˈapfəl/	/ˈap͡fl̩/	1
+OLD-0289	A1	2507	der Apfelsaft	/dɛɾ ˈapfəlzˌaft/	/ˈap͡fl̩ˌzaft/	1
+OLD-0290	B1	2713	der Arbeitsauftrag	/dɛɾ ˈaɾbaɪtzˌaʊftɾɑːk/	/ˈaʁbaɪ̯t͡sˌʔaʊ̯ftʁaːk/	2
+OLD-0292	A1	2508	der Arbeitsplatz	/dɛɾ ˈaɾbaɪtsplˌats/	/ˈaʁbaɪ̯t͡sˌplat͡s/	0
+OLD-0293	B1	2713	der Arbeitsschritt	/dɛɾ ˈaɾbaɪtsçrˌɪt/	/ˈaʁbaɪ̯t͡sˌʃʁɪt/	1
+OLD-0294	A1	2508	der Arm	/dɛɾ ˈaɾm/	/aʁm/	0
+OLD-0295	A1	2508	der Arzt	/dɛɾ ˈaɾtst/	/aʁt͡st/, /aːɐ̯t͡st/	0
+OLD-0296	B1	2713	der Aufbruch	/dɛɾ ˈaʊfbɾˌʊx/	/ˈaʊ̯fˌbʁʊx/	0
+OLD-0297	A2	2608	der Aufkleber	/dɛɾ ˈaʊfklˌeːbɜ/	/ˈaʊ̯fˌkleːbɐ/	0
+OLD-0298	B1	2713	der Aufpreis	/dɛɾ ˈaʊfpɾˌaɪs/	/ˈaʊ̯fˌpʁaɪ̯s/	0
+OLD-0299	B1	2713	der Aufwand	/dɛɾ ˈaʊfvˌant/	/ˈaʊ̯fvant/	0
+OLD-0300	A1	2508	der Aufzug	/dɛɾ ˈaʊftsˌuːk/	/ˈaʊ̯fˌt͡suːk/	0
+OLD-0301	B1	2713	der Ausdruck	/dɛɾ ˈaʊsdɾˌʊk/	/ˈaʊ̯sˌdʁʊk/	0
+OLD-0302	B1	2713	der Ausfall	/dɛɾ ˈaʊsfˌal/	/ˈaʊ̯sfal/	0
+OLD-0303	A2	2609	der Ausflug	/dɛɾ ˈaʊsflˌuːk/	/ˈaʊ̯sˌfluːk/	0
+OLD-0304	A1	2508	der Ausgang	/dɛɾ ˈaʊsɡˌaŋ/	/ˈaʊ̯sˌɡaŋ/	0
+OLD-0305	B1	2714	der Aushang	/dɛɾ ˈaʊshˌaŋ/	/ˈaʊ̯sˌhaŋ/	0
+OLD-0306	B1	2714	der Austausch	/dɛɾ ˈaʊstˌaʊʃ/	/ˈaʊ̯sˌtaʊ̯ʃ/	0
+OLD-0307	A1	2508	der Ausweis	/dɛɾ ˈaʊsvˌaɪs/	/ˈaʊ̯sˌvaɪ̯s/	0
+OLD-0308	A1	2508	der Backofen	/dɛɾ bˈakoːfən/	/ˈbakˌʔoːfən/, /ˈbakˌʔoːfɱ̍/	1
+OLD-0309	A1	2508	der Bahnhof	/dɛɾ bˈɑːnhoːf/	/ˈbaːnˌhoːf/	0
+OLD-0310	A1	2509	der Bahnsteig	/dɛʁ ˈbaːnʃtaɪk/	/ˈbaːnˌʃtaɪ̯k/	0
+OLD-0311	A1	2509	der Balkon	/dɛɾ balkˈoːn/	/balˈkoːn/, /balˈkɔ̃ː/	0
+OLD-0312	A1	2509	der Ball	/dɛɾ bˈal/	/bal/	0
+OLD-0313	A1	2509	der Bauch	/dɛɾ bˈaʊx/	/baʊ̯x/	0
+OLD-0315	B1	2714	der Befund	/dɛɾ bəfˈʊnt/	/bəˈfʊnt/	0
+OLD-0316	B1	2714	der Beipackzettel	/dɛɾ bˈaɪpaktsˌɛtəl/	/ˈbaɪ̯pakˌt͡sɛtl̩/	1
+OLD-0317	A2	2609	der Beitrag	/dɛɾ bˈaɪtɾɑːk/	/ˈbaɪ̯ˌtʁaːk/	0
+OLD-0318	B1	2714	der Beleg	/dɛɾ bəlˈeːk/	/bəˈleːk/	0
+OLD-0319	A2	2609	der Bereich	/dɛɾ bərˈaɪç/	/bəˈʁaɪ̯ç/	0
+OLD-0320	B1	2714	der Bescheid	/dɛɾ bəʃˈaɪt/	/bəˈʃaɪ̯t/	0
+OLD-0321	A1	2509	der Besen	/dɛɾ bˈeːzən/	/ˈbeːzn̩/	1
+OLD-0322	A2	2609	der Besuch	/dɛɾ bəzˈuːx/	/bəˈzuːx/	0
+OLD-0323	A2	2609	der Betrag	/dɛɾ bətɾˈɑːk/	/bəˈtʁaːk/	0
+OLD-0325	A2	2609	der Bettbezug	/dɛɾ bˈɛtbeːtsˌuːk/	/ˈbɛtbəˌt͡suːk/	2
+OLD-0326	A2	2609	der Bibliotheksausweis	/dɛɾ bˈɪblɪˌoːthɛkzˌaʊsvaɪs/	/biblioˈteːksʔaʊ̯sˌvaɪ̯s/	7
+OLD-0327	A1	2509	der Bildschirm	/dɛɾ bˈɪltʃɪɾm/	/ˈbɪltˌʃɪʁm/	0
+OLD-0328	A2	2609	der Blumentopf	/dɛɾ blˈuːməntˌɔpf/	/ˈbluːmənˌtɔp͡f/	0
+OLD-0329	A2	2610	der Blutdruck	/dɛɾ blˈʊtdɾʊk/	/ˈbluːtˌdʁʊk/	2
+OLD-0330	A1	2509	der Boden	/dɛɾ bˈoːdən/	/ˈboːdn̩/	1
+OLD-0331	A2	2610	der Briefkasten	/dɛɾ bɾˈiːfkastən/	/ˈbʁiːfˌkastn̩/	1
+OLD-0332	A2	2610	der Briefumschlag	/dɛɾ bɾˈiːfʊmʃlˌɑːk/	/ˈbʁiːfʔʊmˌʃlaːk/	1
+OLD-0333	A1	2509	der Bruder	/dɛɾ bɾˈuːdɜ/	/ˈbʁuːdɐ/	0
+OLD-0335	A1	2510	der Bus	/dɛɾ bˈʊs/	/buːs/, /bœs/, /bʊs/, /bʌs/	0
+OLD-0336	A1	2510	der Cent	/dɛɾ tsˈɛnt/	/sɛnt/, /t͡sɛnt/	0
+OLD-0337	A1	2510	der Computer		/kɔmˈpjuːtɐ/	9
+OLD-0338	A2	2610	der Dachboden	/dɛɾ dˈaxboːdən/	/ˈdaxˌboːdn̩/	1
+OLD-0339	B1	2715	der Dauerauftrag	/dɛɾ dˈaʊeːrˌaʊftɾɑːk/	/ˈdaʊ̯ɐˌʔaʊ̯ftʁaːk/	3
+OLD-0340	B1	2715	der Defekt	/dɛɾ deːfˈɛkt/	/deˈfɛkt/	1
+OLD-0343	A1	2510	der Drucker	/dɛɾ dɾˈʊkɜ/	/ˈdʁʊkɐ/	0
+OLD-0344	A2	2610	der Duschvorhang	/dɛɾ dˈuːʃfoːɾhˌaŋ/	/ˈduːʃˌfoːɐ̯haŋ/, /ˈdʊʃˌfoːɐ̯haŋ/	1
+OLD-0345	A1	2510	der Eimer	/dɛɾ ˈaɪmɜ/	/ˈaɪ̯mɐ/	0
+OLD-0346	B1	2715	der Eindruck	/dɛɾ ˈaɪndɾˌʊk/	/ˈaɪ̯nˌdʁʊk/	0
+OLD-0347	A1	2510	der Eingang	/dɛɾ ˈaɪnɡˌaŋ/	/ˈaɪ̯nˌɡaŋ/	0
+OLD-0348	A2	2610	der Einkauf	/dɛɾ ˈaɪnkˌaʊf/	/ˈaɪ̯nˌkaʊ̯f/	0
+OLD-0349	B1	2715	der Einkaufspreis	/dɛɾ ˈaɪnkˌaʊfʃpɾaɪs/	/ˈaɪ̯nkaʊ̯fsˌpʁaɪ̯s/	1
+OLD-0350	A2	2611	der Einkaufswagen	/dɛɾ ˈaɪnkˌaʊfsvɑːɡən/	/ˈaɪ̯nkaʊ̯fsˌvaːɡn̩/	1
+OLD-0351	B1	2715	der Einwand	/dɛɾ ˈaɪnvˌant/	/ˈaɪ̯nˌvant/	0
+OLD-0353	A2	2611	der Empfang	/dɛɾ ɛmpfˈaŋ/	/ɛmˈp͡faŋ/	0
+OLD-0354	B1	2715	der Empfänger	/dɛɾ ɛmpfˈɛŋɜ/	/ɛmˈp͡fɛŋɐ/	0
+OLD-0355	B1	2715	der Entwurf	/dɛɾ ɛntvˈʊɐf/	/ɛntˈvʊʁf/	1
+OLD-0356	B1	2716	der Ersatz	/dɛɾ ɛɾzˈats/	/ɛɐ̯ˈzat͡s/	1
+OLD-0358	A2	2611	der Ersatzschlüssel	/dɛɾ ɛɾzˈatsʃlʏsəl/	/ɛɐ̯ˈzat͡sˌʃlʏsl̩/	2
+OLD-0360	A2	2611	der Facharzt	/dɛɾ fˈaxaɾtst/	/ˈfaxˌʔaʁt͡st/, /ˈfaxˌʔaːɐ̯t͡st/	1
+OLD-0361	A2	2611	der Faden	/dɛɾ fˈɑːdən/	/ˈfaːdn̩/	1
+OLD-0362	A2	2611	der Fahrgast	/dɛɾ fˈɑːɾɡast/	/ˈfaːɐ̯ˌɡast/	1
+OLD-0363	A2	2611	der Fahrkartenautomat	/dɛɾ fˌɑːɾkaɾtˌɛnaʊtoːmˈɑːt/	/ˈfaːɐ̯kaʁtn̩ʔaʊ̯toˌmaːt/	4
+OLD-0364	A2	2612	der Fahrplan	/dɛɾ fɑːɾplˈɑːn/	/ˈfaːɐ̯ˌplaːn/	1
+OLD-0365	B1	2716	der Fehler	/dɛɾ fˈeːlɜ/	/ˈfeːlɐ/	0
+OLD-0366	A1	2510	der Feierabend	/dɛɾ fˈaɪeːrˌɑːbənt/	/ˈfaɪ̯ɐˌʔaːbn̩t/	4
+OLD-0368	A1	2510	der Finger	/dɛɾ fˈɪŋɜ/	/ˈfɪŋɐ/	0
+OLD-0369	A1	2511	der Fisch	/dɛɾ fˈɪʃ/	/fɪʃ/	0
+OLD-0370	A2	2612	der Fleck	/dɛɾ flˈɛk/	/flɛk/	0
+OLD-0371	A1	2511	der Flughafen	/dɛɾ flˈuːɡhɑːfən/	/ˈfluːkˌhaːfn̩/	2
+OLD-0372	B1	2716	der Flur	/dɛɾ flˈuːɾ/	/fluːɐ̯/	1
+OLD-0373	B1	2716	der Fortschritt	/dɛɾ fˈɔɾtʃrɪt/	/ˈfɔʁtˌʃʁɪt/	0
+OLD-0374	A1	2511	der Freund	/dɛɾ frˈɔʏnt/	/fʁɔɪ̯nt/	0
+OLD-0375	A1	2511	der Fuß	/dɛɾ fˈuːs/	/fuːs/	0
+OLD-0376	A1	2511	der Garten	/dɛɾ ɡˈaɾtən/	/ˈɡaʁtn̩/	1
+OLD-0377	A1	2511	der Gast	/dɛɾ ɡˈast/	/ɡast/	0
+OLD-0378	A1	2511	der Geburtsort	/dɛɾ ɡəbˈʊɐtsɔɾt/	/ɡəˈbuːɐ̯t͡sˌʔɔʁt/	3
+OLD-0379	A2	2612	der Gehweg	/dɛɾ ɡəhvˈeːk/	/ˈɡeːˌveːk/	2
+OLD-0380	A1	2511	der Geldautomat	/dɛɾ ɡˌɛldaʊtoːmˈɑːt/	/ˈɡɛltʔaʊ̯toˌmaːt/	3
+OLD-0381	A1	2512	der Geldbeutel	/dɛɾ ɡˈɛldbɔʏtəl/	/ˈɡɛltˌbɔɪ̯tl̩/	2
+OLD-0382	A2	2612	der Geldschein	/dɛɾ ɡˈɛltʃaɪn/	/ˈɡɛltˌʃaɪ̯n/	0
+OLD-0383	A2	2612	der Gepäckanhänger	/dɛɾ ɡəpˈɛkanhˌɛŋɜ/	/ɡəˈpɛkʔanˌhɛŋɐ/	1
+OLD-0384	B1	2716	der Gepäckschein	/dɛɾ ɡəpˈɛkʃaɪn/	/ɡəˈpɛkˌʃaɪ̯n/	0
+OLD-0386	A1	2512	der Großvater	/dɛɾ ɡɾˈɔsfɑːtɜ/	/ˈɡʁoːsˌfaːtɐ/	2
+OLD-0387	B1	2717	der Grundpreis	/dɛɾ ɡɾˈʊntpɾaɪs/	/ˈɡʁʊntˌpʁaɪ̯s/	0
+OLD-0388	B1	2717	der Grundriss	/dɛɾ ɡɾˈʊndɾɪs/	/ˈɡʁʊntˌʁɪs/	1
+OLD-0389	A2	2612	der Haken	/dɛɾ hˈɑːkən/	/ˈhaːkn̩/	1
+OLD-0390	A1	2512	der Hals	/dɛɾ hˈɑːls/	/hals/	1
+OLD-0391	A1	2512	der Hammer	/dɛɾ hˈamɜ/	/ˈhamɐ/	0
+OLD-0392	B1	2717	der Handlungsspielraum	/dɛɾ hˈandlʊŋspˌiːlraʊm/	/ˈhandlʊŋsˌʃpiːlʁaʊ̯m/	1
+OLD-0393	B1	2717	der Handwerker	/dɛɾ hˈantvˌɛɾkɜ/	/ˈhantˌvɛʁkɐ/	0
+OLD-0394	A2	2612	der Hausflur	/dɛɾ hˈaʊsflˌuːɾ/	/ˈhaʊ̯sˌfluːɐ̯/	1
+OLD-0395	A2	2613	der Hausmeister	/dɛɾ hˈaʊsmˌaɪstɜ/	/ˈhaʊ̯sˌmaɪ̯stɐ/	0
+OLD-0396	A2	2613	der Hausschuh	/dɛɾ hˈaʊsʃˌuː/	/ˈhaʊ̯sˌʃuː/	0
+OLD-0397	A2	2613	der Heimweg	/dɛɾ hˈaɪmveːk/	/ˈhaɪ̯mˌveːk/	0
+OLD-0398	B1	2717	der Heizkörper	/dɛɾ hˈaɪtskœɾpɜ/	/ˈhaɪ̯t͡sˌkœʁpɐ/	0
+OLD-0399	A1	2512	der Herd	/dɛɾ hˈeːɾt/	/heːɐ̯t/, /hɛʁt/	1
+OLD-0400	B1	2717	der Hergang	/dɛɾ hˈɛɾɡaŋ/	/ˈheːɐ̯ˌɡaŋ/	3
+OLD-0401	A2	2613	der Hinweis	/dɛɾ hˈɪnvaɪs/	/ˈhɪnˌvaɪ̯s/	0
+OLD-0402	A1	2512	der Honig	/dɛɾ hˈoːnɪç/	/ˈhoːnɪk/, /ˈhoːnɪç/	0
+OLD-0403	A1	2512	der Hund	/dɛɾ hˈʊnt/	/hʊnt/	0
+OLD-0404	A2	2613	der Husten	/dɛɾ hˈʊstən/	/ˈhuːstn̩/	3
+OLD-0406	B1	2717	der Innenhof	/dɛɾ ˈɪnənhˌoːf/	/ˈɪnənˌhoːf/	0
+OLD-0408	A1	2513	der Kaffee	/dɛɾ kˈafeː/	/kaˈfeː/, /ˈkafe/	0
+OLD-0409	A1	2513	der Kakao	/dɛɾ kˈɑkaˌoː/	/kaˈkaʊ̯/, /kaˈkaːo/	2
+OLD-0410	A1	2513	der Kalender	/dɛɾ kˈɑːləndɜ/	/kaˈlɛndɐ/	2
+OLD-0411	A1	2513	der Kamm	/dɛɾ kˈam/	/kam/	0
+OLD-0412	A1	2513	der Kassenbon	/dɛɾ kˈasənbˌoːn/	/ˈkasn̩ˌbɔŋ/, /ˈkasn̩ˌbɔ̃ː/	3
+OLD-0415	A2	2613	der Keller	/dɛɾ kˈɛlɜ/	/ˈkɛlɐ/	0
+OLD-0416	A1	2513	der Kleber	/dɛɾ klˈeːbɜ/	/ˈkleːbɐ/	0
+OLD-0417	A2	2613	der Kleiderbügel	/dɛɾ klˈaɪdɜbˌyːɡəl/	/ˈklaɪ̯dɐˌbyːɡl̩/	1
+OLD-0418	A2	2613	der Klingelton	/dɛɾ klˈɪŋəltˌoːn/	/ˈklɪŋl̩ˌtoːn/	1
+OLD-0419	A1	2513	der Knopf	/dɛɾ knˈɔpf/	/knɔp͡f/	0
+OLD-0420	A1	2513	der Koffer	/dɛɾ kˈɔfɜ/	/ˈkɔfɐ/	0
+OLD-0421	A2	2614	der Kollege	/dɛɾ kɔlˈeːɡə/	/kɔˈleːɡə/	0
+OLD-0422	B1	2718	der Kompromiss	/dɛɾ kɔmpɾˈoːmɪs/	/kɔmpʁoˈmɪs/	1
+OLD-0423	B1	2718	der Kontoauszug	/dɛɾ kɔntˈoːaʊstsˌuːk/	/ˈkɔntoˌʔaʊ̯st͡suːk/	1
+OLD-0424	B1	2718	der Kontoinhaber	/dɛɾ kɔntˈoːɪnhˌɑːbɜ/	/ˈkɔntoˌʔɪnhaːbɐ/	1
+OLD-0425	B1	2718	der Kontostand	/dɛɾ kɔntˈɔstant/	/ˈkɔntoˌʃtant/	2
+OLD-0426	A1	2514	der Kopf	/dɛɾ kˈɔpf/	/kɔp͡f/	0
+OLD-0427	A1	2514	der Korb	/dɛɾ kˈɔɾp/	/kɔʁp/	0
+OLD-0429	A1	2514	der Kuchen	/dɛɾ kˈʊxən/	/ˈkuːxn̩/	3
+OLD-0430	A1	2514	der Kugelschreiber	/dɛɾ kˈuːɡəlʃrˌaɪbɜ/	/ˈkuːɡl̩ˌʃʁaɪ̯bɐ/	1
+OLD-0431	A1	2514	der Kurs	/dɛɾ kˈuːɾs/	/kʊʁs/	2
+OLD-0432	A1	2514	der Käse	/dɛɾ kˈɛːzə/	/ˈkeːzə/, /ˈkɛːzə/	0
+OLD-0433	A1	2514	der Körper	/dɛɾ kˈœɾpɜ/	/ˈkœʁpɐ/	0
+OLD-0434	A1	2514	der Kühlschrank	/dɛɾ kˈyːlʃraŋk/	/ˈkyːlˌʃʁaŋk/	0
+OLD-0435	A2	2614	der Lappen	/dɛɾ lˈapən/	/ˈlapm̩/, /ˈlapn̩/	1
+OLD-0436	A2	2614	der Lichtschalter	/dɛɾ lˈɪçtʃaltɜ/	/ˈlɪçtˌʃaltɐ/	0
+OLD-0437	B1	2718	der Lieferant	/dɛɾ lˌiːfeːrˈant/	/ˌliːfəˈʁant/	2
+OLD-0438	B1	2719	der Lieferschein	/dɛɾ lˈiːfɜʃˌaɪn/	/ˈliːfɐˌʃaɪ̯n/	0
+OLD-0439	A1	2515	der Liter	/dɛɾ lˈiːtɜ/	/ˈliːtɐ/, /ˈlɪtɐ/	0
+OLD-0440	A2	2614	der Lärm	/dɛɾ lˈɛɾm/	/lɛʁm/	0
+OLD-0441	A1	2515	der Löffel	/dɛɾ lˈœfəl/	/ˈlœfl̩/	1
+OLD-0442	B1	2719	der Mangel	/dɛɾ mˈaŋəl/	/ˈmaŋl̩/	1
+OLD-0444	A1	2515	der Mann	/dɛɾ mˈan/	/man/	0
+OLD-0445	A2	2614	der Marktplatz	/dɛɾ mˈaɾktplats/	/ˈmaʁktˌplat͡s/	0
+OLD-0447	A2	2614	der Mieter	/dɛɾ mˈiːtɜ/	/ˈmiːtɐ/	0
+OLD-0448	A2	2614	der Mietvertrag	/dɛɾ mˈiːtfɛɾtɾˌɑːk/	/ˈmiːtfɛɐ̯ˌtʁaːk/	1
+OLD-0449	A1	2515	der Mittag	/dɛɾ mˈɪtɑːk/	/ˈmɪtaːk/	0
+OLD-0450	A1	2515	der Morgen	/dɛɾ mˈɔɾɡən/	/ˈmɔʁɡn̩/, /ˈmɔʁɡŋ̍/	1
+OLD-0451	A1	2515	der Mund	/dɛɾ mˈʊnt/	/mʊnt/	0
+OLD-0452	A1	2515	der Nachbar	/dɛɾ nˈɑːxbɑːɾ/	/ˈnaxˌbaːɐ̯/	2
+OLD-0453	A1	2515	der Nachmittag	/dɛɾ nˈaxmɪtˌɑːk/	/ˈnaːxmɪˌtaːk/	1
+OLD-0454	A1	2516	der Nachname	/dɛɾ nˈaxnɑːmə/	/ˈnaːxˌnaːmə/	1
+OLD-0455	A2	2615	der Nachschlag	/dɛɾ nˈaxʃlɑːk/	/ˈnaːxˌʃlaːk/	1
+OLD-0456	B1	2719	der Nachteil	/dɛɾ nˈaxtaɪl/	/ˈnaːxˌtaɪ̯l/	1
+OLD-0457	A2	2615	der Nachtisch	/dɛɾ nˈaxtɪʃ/	/ˈnaːxˌtɪʃ/	1
+OLD-0458	A1	2516	der Nachttisch	/dɛɾ nˈaxtɪʃ/	/ˈnaxtˌtɪʃ/	1
+OLD-0459	B1	2719	der Nachweis	/dɛɾ nˈaxvaɪs/	/ˈnaːxˌvaɪ̯s/	1
+OLD-0460	A1	2516	der Name	/dɛɾ nˈɑːmə/	/ˈnaːmə/	0
+OLD-0461	A2	2615	der Notruf	/dɛɾ nˈɔtɾuːf/	/ˈnoːtˌʁuːf/	2
+OLD-0462	A1	2516	der Orangensaft	/dɛɾ ˈoːraŋˌɛnzaft/	/oˈʁaŋʒn̩ˌzaft/, /oˈʁɑ̃ːʒn̩ˌzaft/	2
+OLD-0463	A1	2516	der Ordner	/dɛɾ ˈɔɾdnɜ/	/ˈɔʁdnɐ/	0
+OLD-0464	A1	2516	der Park	/dɛɾ pˈaɾk/	/paʁk/	0
+OLD-0465	A1	2516	der Pass	/dɛɾ pˈas/	/pas/	0
+OLD-0466	A2	2615	der Patient	/dɛɾ pˌɑtsɪˈɛnt/	/paˈt͡si̯ɛnt/	1
+OLD-0467	A2	2615	der Pfirsich	/dɛɾ pfˈɪɾzɪç/	/ˈp͡fɪʁzɪç/	0
+OLD-0469	B1	2719	der Puffer	/dɛɾ pˈʊfɜ/	/ˈpʊfɐ/	0
+OLD-0470	A1	2517	der Pullover	/dɛɾ pˈʊloːvɜ/	/pʊˈloːvɐ/, /pʊlˈʔoːvɐ/	0
+OLD-0471	A2	2615	der Puls	/dɛɾ pˈuːls/	/pʊls/	2
+OLD-0472	A2	2615	der Quadratmeter	/dɛɾ kvˌadɾatmˈeːtɜ/	/kvaˈdʁaːtˌmeːtɐ/	1
+OLD-0473	A2	2615	der Rabatt	/dɛɾ rˈɑbat/	/ʁaˈbat/	0
+OLD-0474	A2	2616	der Radweg	/dɛɾ rˈadveːk/	/ˈʁaːtˌveːk/	2
+OLD-0475	A1	2517	der Regen	/dɛɾ rˈeːɡən/	/ˈʁeːɡn̩/, /ˈʁeːɡŋ̩/	1
+OLD-0476	A1	2517	der Regenschirm	/dɛɾ rˈeːɡənʃˌɪɾm/	/ˈʁeːɡn̩ˌʃɪʁm/	1
+OLD-0477	A2	2616	der Reifen	/dɛɾ rˈaɪfən/	/ˈʁaɪ̯fn̩/	1
+OLD-0479	A1	2517	der Reis	/dɛɾ rˈaɪs/	/ʁaɪ̯s/	0
+OLD-0480	A1	2517	der Reisepass	/dɛɾ rˈaɪzeːpˌas/	/ˈʁaɪ̯zəˌpas/	2
+OLD-0481	B1	2719	der Reiseverlauf	/dɛɾ rˈaɪzeːfɜlˌaʊf/	/ˈʁaɪ̯zəfɛɐ̯ˌlaʊ̯f/	3
+OLD-0482	B1	2720	der Reißverschluss	/dɛɾ rˈaɪsfɜʃlˌʊs/	/ˈʁaɪ̯sfɛɐ̯ˌʃlʊs/	1
+OLD-0484	B1	2720	der Rückblick	/dɛɾ rˈʏkblɪk/	/ˈʁʏkˌblɪk/	0
+OLD-0485	A1	2517	der Rücken	/dɛɾ rˈʏkən/	/ˈʁʏkn̩/	1
+OLD-0486	B1	2720	der Sachverhalt	/dɛɾ zˈaxfɜhˌalt/	/ˈzaxfɛɐ̯ˌhalt/	1
+OLD-0487	A1	2517	der Saft	/dɛɾ zˈaft/	/zaft/	0
+OLD-0488	A1	2517	der Salat	/dɛɾ zalˈɑːt/	/zaˈlaːt/	0
+OLD-0489	B1	2720	der Saldo	/dɛɾ zˈaldoː/	/ˈzaldo/	1
+OLD-0490	A2	2616	der Satz	/dɛɾ zˈats/	/zat͡s/	0
+OLD-0491	B1	2720	der Schaden	/dɛɾ ʃˈɑːdən/	/ˈʃaːdn̩/	1
+OLD-0492	A1	2518	der Schalter	/dɛɾ ʃˈaltɜ/	/ˈʃaltɐ/	0
+OLD-0493	B1	2720	der Schauer	/dɛɾ ʃˈaʊɜ/	/ˈʃaʊ̯ɐ/	0
+OLD-0494	B1	2720	der Schienenersatzverkehr	/dɛɾ ʃˈiːnənɜzˌatsfɜkˌeːɾ/	/ˌʃiːnənʔɛɐ̯ˈzat͡sfɛɐ̯ˌkeːɐ̯/	4
+OLD-0495	B1	2721	der Schimmel	/dɛɾ ʃˈɪməl/	/ˈʃɪml̩/	1
+OLD-0496	A1	2518	der Schlafanzug	/dɛɾ ʃlˈɑfantsˌuːk/	/ˈʃlaːfʔanˌt͡suːk/	2
+OLD-0497	A1	2518	der Schlüssel	/dɛɾ ʃlˈʏsəl/	/ˈʃlʏsl̩/	1
+OLD-0498	A2	2616	der Schlüsselbund	/dɛɾ ʃlˈʏsəlbˌʊnt/	/ˈʃlʏsl̩ˌbʊnt/	1
+OLD-0499	A2	2616	der Schnupfen	/dɛɾ ʃnˈʊpfən/	/ˈʃnʊp͡fn̩/	1
+OLD-0500	A1	2518	der Schrank	/dɛɾ ʃrˈaŋk/	/ʃʁaŋk/	0
+OLD-0501	A2	2616	der Schraubenzieher	/dɛɾ ʃrˈaʊbəntsˌiːɜ/	/ˈʃʁaʊ̯bənˌt͡siːɐ/	0
+OLD-0502	A2	2616	der Schritt	/dɛɾ ʃrˈɪt/	/ʃʁɪt/	0
+OLD-0503	A1	2518	der Schuh	/dɛɾ ʃˈuː/	/ʃuː/	0
+OLD-0504	A2	2617	der Schuhschrank	/dɛɾ ʃˈuːʃraŋk/	/ˈʃuːˌʃʁaŋk/	0
+OLD-0505	A2	2617	der Schwindel	/dɛɾ ʃvˈɪndəl/	/ˈʃvɪndl̩/	1
+OLD-0506	A2	2617	der Senf	/dɛɾ zˈɛnf/	/zɛnf/, /zɛɱf/	0
+OLD-0507	B1	2721	der Sicherungskasten	/dɛɾ zˈɪçeːrˌʊŋskastən/	/ˈzɪçəʁʊŋsˌkastn̩/	3
+OLD-0508	A1	2518	der Sitzplatz	/dɛɾ zˈɪtsplats/	/ˈzɪt͡sˌplat͡s/	0
+OLD-0509	A1	2518	der Sohn	/dɛɾ zˈoːn/	/zoːn/	0
+OLD-0510	A1	2518	der Spaß	/dɛɾ ʃpˈɑːs/	/ʃpaːs/	0
+OLD-0511	A1	2519	der Spiegel	/dɛɾ ʃpˈiːɡəl/	/ˈʃpiːɡl̩/	1
+OLD-0512	A2	2617	der Spind	/dɛɾ ʃpˈɪnt/	/ʃpɪnt/	0
+OLD-0513	A1	2519	der Sportplatz	/dɛɾ ʃpˈɔɾtplats/	/ˈʃpɔʁtˌplat͡s/	0
+OLD-0514	B1	2721	der Standort	/dɛɾ ʃtˈandɔɾt/	/ˈʃtantˌʔɔʁt/	2
+OLD-0515	B1	2721	der Standpunkt	/dɛɾ ʃtˈantpʊŋkt/	/ˈʃtantˌpʊŋkt/	0
+OLD-0516	A2	2617	der Status	/dɛɾ ʃtˈɑtʊs/	/ˈstaːtʊs/, /ˈʃtaːtʊs/	1
+OLD-0518	A2	2617	der Stempel	/dɛɾ ʃtˈɛmpəl/	/ˈʃtɛmpl̩/	1
+OLD-0519	A1	2519	der Stift	/dɛɾ ʃtˈɪft/	/ʃtɪft/	0
+OLD-0520	A2	2617	der Stoff	/dɛɾ ʃtˈɔf/	/ʃtɔf/	0
+OLD-0521	B1	2721	der Streit	/dɛɾ ʃtɾˈaɪt/	/ʃtʁaɪ̯t/	0
+OLD-0522	A2	2618	der Strohhalm	/dɛɾ ʃtɾˈoːalm/	/ˈʃtʁoːˌhalm/	1
+OLD-0523	A2	2618	der Strom	/dɛɾ ʃtɾˈoːm/	/ʃtʁoːm/	0
+OLD-0524	B1	2721	der Stromausfall	/dɛɾ ʃtɾˈoːmaʊsfˌal/	/ˈʃtʁoːmʔaʊ̯sˌfal/	1
+OLD-0525	A1	2519	der Stuhl	/dɛɾ ʃtˈuːl/	/ʃtuːl/	0
+OLD-0526	B1	2721	der Tagesablauf	/dɛɾ tˈɑɡeːzˌablaʊf/	/ˈtaːɡəsˌʔaplaʊ̯f/	5
+OLD-0527	A1	2519	der Tee	/dɛɾ tˈeː/	/teː/, /tiː/	0
+OLD-0528	A1	2519	der Teller	/dɛɾ tˈɛlɜ/	/ˈtɛlɐ/	0
+OLD-0529	A1	2519	der Teppich	/dɛɾ tˈɛpɪç/	/ˈtɛpɪç/	0
+OLD-0530	A1	2519	der Termin	/dɛɾ tɛɾmˈiːn/	/tɛʁˈmiːn/	0
+OLD-0531	A1	2520	der Tisch	/dɛɾ tˈɪʃ/	/tɪʃ/	0
+OLD-0532	A1	2520	der Topf	/dɛɾ tˈɔpf/	/tɔp͡f/	0
+OLD-0533	A2	2618	der Trockner	/dɛɾ tɾˈɔknɜ/	/ˈtʁɔknɐ/	0
+OLD-0534	A2	2618	der Türgriff	/dɛɾ tˈʏɾɡɾɪf/	/ˈtyːɐ̯ˌɡʁɪf/	3
+OLD-0535	B1	2721	der Umfang	/dɛɾ ʊmfˈaŋ/	/ˈʊmfaŋ/	0
+OLD-0536	A2	2618	der Umstieg	/dɛɾ ˈʊmʃtˌiːk/	/ˈʊmˌʃtiːk/	0
+OLD-0537	A2	2618	der Umtausch	/dɛɾ ʊmtˈaʊʃ/	/ˈʊmˌtaʊ̯ʃ/	0
+OLD-0538	A2	2618	der Umweg	/dɛɾ ˈʊmvˌeːk/	/ˈʊmˌveːk/	0
+OLD-0539	A2	2618	der Umzug	/dɛɾ ʊmtsˈuːk/	/ˈʊmˌt͡suːk/	0
+OLD-0540	A2	2619	der Umzugskarton	/dɛɾ ʊmtsˈuːkskaɾtˌoːn/	/ˈʊmt͡suːkskaʁˌtoːn/	0
+OLD-0541	A2	2619	der Unfall	/dɛɾ ˈʊnfˌal/	/ˈʊnfal/	0
+OLD-0542	A1	2520	der Unterricht	/dɛɾ ˌʊntɜrˈɪçt/	/ˈʊntɐˌʁɪçt/	0
+OLD-0543	A2	2619	der Urlaub	/dɛɾ ˈuːɾlaʊp/	/ˈuːɐ̯ˌlaʊ̯p/	1
+OLD-0544	A2	2619	der Urlaubstag	/dɛɾ ˈuːɾlaʊpstˌɑːk/	/ˈuːɐ̯laʊ̯psˌtaːk/	1
+OLD-0545	A1	2520	der Vater	/dɛɾ fˈɑːtɜ/	/ˈfaːtɐ/	0
+OLD-0546	B1	2722	der Verbesserungsvorschlag	/dɛɾ fɛɾbˈɛseːrˌʊŋsfoːɾʃlˌɑːk/	/fɛɐ̯ˈbɛsəʁʊŋsˌfoːɐ̯ʃlaːk/	4
+OLD-0547	B1	2722	der Verbleib	/dɛɾ fɛɾblˈaɪp/	/fɛɐ̯ˈblaɪ̯p/	1
+OLD-0548	B1	2722	der Verbrauch	/dɛɾ fɛɾbɾˈaʊx/	/fɛɐ̯ˈbʁaʊ̯x/	1
+OLD-0550	B1	2722	der Verlauf	/dɛɾ fɛɾlˈaʊf/	/fɛɐ̯ˈlaʊ̯f/	1
+OLD-0551	A2	2619	der Vermieter	/dɛɾ fɛɾmˈiːtɜ/	/fɛɐ̯ˈmiːtɐ/	1
+OLD-0552	A2	2619	der Versand	/dɛɾ fɛɾzˈant/	/fɛɐ̯ˈzant/	1
+OLD-0553	B1	2722	der Verwendungszweck	/dɛɾ fɛɾvˈɛndʊŋstsvˌɛk/	/fɛɐ̯ˈvɛndʊŋsˌt͡svɛk/	1
+OLD-0554	B1	2722	der Vorgang	/dɛɾ fˈoːɾɡˌaŋ/	/ˈfoːɐ̯ˌɡaŋ/	1
+OLD-0555	A1	2520	der Vorhang	/dɛɾ fˈoːɾhˌaŋ/	/ˈfoːɐ̯ˌhaŋ/	1
+OLD-0556	A1	2520	der Vormittag	/dɛɾ fˈoːɾmˌɪtɑːk/	/ˈfoːɐ̯mɪˌtaːk/	1
+OLD-0557	A1	2520	der Vorname	/dɛɾ fˈɔɾnɑːmə/	/ˈfoːɐ̯ˌnaːmə/	3
+OLD-0558	A2	2619	der Vorrat	/dɛɾ fˈoːɾrˌɑːt/	/ˈfoːɐ̯ˌʁaːt/	1
+OLD-0559	A2	2619	der Vorschlag	/dɛɾ fˈoːɾʃlˌɑːk/	/ˈfoːɐ̯ˌʃlaːk/	1
+OLD-0560	B1	2722	der Vorteil	/dɛɾ fˈoːɾtˌaɪl/	/ˈfɔʁˌtaɪ̯l/, /ˈfoːɐ̯ˌtaɪ̯l/	1
+OLD-0561	B1	2723	der Vorwurf	/dɛɾ fˈoːɾvˌʊɐf/	/ˈfoːɐ̯ˌvʊʁf/	2
+OLD-0564	A2	2620	der Wasserhahn	/dɛɾ vˈasɜhˌɑːn/	/ˈvasɐˌhaːn/	0
+OLD-0565	A2	2620	der Wasserkocher	/dɛɾ vˈasɜkˌɔxɜ/	/ˈvasɐˌkɔxɐ/	0
+OLD-0566	B1	2723	der Wasserschaden	/dɛɾ vˈasɜʃˌɑːdən/	/ˈvasɐˌʃaːdn̩/	1
+OLD-0567	A1	2520	der Wecker	/dɛɾ vˈɛkɜ/	/ˈvɛkɐ/	0
+OLD-0568	B1	2723	der Widerruf	/dɛɾ vˈiːdɜrˌuːf/	/ˈviːdɐˌʁuːf/	0
+OLD-0569	B1	2723	der Widerspruch	/dɛɾ vˈiːdɜʃpɾˌʊx/	/ˈviːdɐˌʃpʁʊx/	0
+OLD-0570	A2	2620	der Wind	/dɛɾ vˈɪnt/	/vɪnt/	0
+OLD-0571	A2	2620	der Wochenplan	/dɛɾ vˌɔxənplˈɑːn/	/ˈvɔxn̩ˌplaːn/	1
+OLD-0572	A2	2620	der Wäschekorb	/dɛɾ vˈɛʃeːkˌɔɾp/	/ˈvɛʃəˌkɔʁp/	2
+OLD-0573	B1	2723	der Zahlungseingang	/dɛɾ tsˈɑːlʊŋsˌaɪŋaŋ/	/ˈt͡saːlʊŋsˌʔaɪ̯nɡaŋ/	3
+OLD-0574	B1	2723	der Zahlungsempfänger	/dɛɾ tsˈɑːlʊŋsˌɛmpfɛŋɜ/	/ˈt͡saːlʊŋsʔɛmˌp͡fɛŋɐ/	1
+OLD-0576	B1	2724	der Zahlungstermin	/dɛɾ tsˌɑːlʊŋstɜmˈiːn/	/ˈt͡saːlʊŋstɛʁˌmiːn/	2
+OLD-0577	A1	2521	der Zahn	/dɛɾ tsˈɑːn/	/t͡saːn/	0
+OLD-0578	A1	2521	der Zahnarzt	/dɛɾ tsˈɑːnaɾtst/	/ˈt͡saːnˌʔaʁt͡st/, /ˈt͡saːnˌʔaːɐ̯t͡st/	1
+OLD-0580	A2	2620	der Zeitplan	/dɛɾ tsˈaɪtplˌɑːn/	/ˈt͡saɪ̯tˌplaːn/	0
+OLD-0582	A2	2620	der Zielort	/dɛɾ tsˈiːlˌɔɾt/	/ˈt͡siːlˌʔɔʁt/	1
+OLD-0583	A1	2521	der Zucker	/dɛɾ tsˈʊkɜ/	/ˈt͡sʊkɐ/	0
+OLD-0584	A1	2521	der Zug	/dɛɾ tsˈuːk/	/t͡suːk/	0
+OLD-0585	B1	2724	der Zugang	/dɛɾ tsˈuːɡaŋ/	/ˈt͡suːˌɡaŋ/	0
+OLD-0586	B1	2724	der Zugausfall	/dɛɾ tsˈuːɡaʊsfˌal/	/ˈt͡suːkʔaʊ̯sˌfal/	2
+OLD-0587	B1	2724	der Zugriff	/dɛɾ tsˈuːɡɾɪf/	/ˈt͡suːˌɡʁɪf/	0
+OLD-0588	B1	2724	der Zusammenhang	/dɛɾ tsuːzˈamənhˌaŋ/	/t͡suˈzamənhaŋ/	1
+OLD-0590	B1	2725	der Zählerstand	/dɛɾ tsˈɛːlɜstˌant/	/ˈt͡sɛːlɐˌʃtant/	1
+OLD-0591	A2	2621	deshalb	/dɛshˈalp/	/ˈdɛsˈhalp/	0
+OLD-0592	A1	2521	Deutschland	/dˈɔʏtʃlant/	/ˈdɔɪ̯t͡ʃlant/	0
+OLD-0593	B1	2725	die Abbuchung	/diː ˈapbˌʊxʊŋ/	/ˈapˌbuːxʊŋ/	2
+OLD-0594	A2	2621	die Abfahrt	/diː ˈapfˌɑːɾt/	/ˈapˌfaːɐ̯t/	1
+OLD-0598	B1	2725	die Ablehnung	/diː ˈaplˌeːnʊŋ/	/ˈapˌleːnʊŋ/	0
+OLD-0599	B1	2725	die Ablenkung	/diː ˈaplˌɛnkʊŋ/	/ˈapˌlɛŋkʊŋ/	1
+OLD-0600	B1	2725	die Abnutzung	/diː ˈapnˌʊtsʊŋ/	/ˈapnʊt͡sʊŋ/	0
+OLD-0601	B1	2726	die Abrechnung	/diː ˈapɾˌɛçnʊŋ/	/ˈapˌʁɛçnʊŋ/	0
+OLD-0602	A2	2621	die Absage	/diː ˈapzˌɑːɡə/	/ˈapˌz̥aːɡə/	0
+OLD-0604	B1	2726	die Absprache	/diː ˈapʃpɾˌɑːxə/	/ˈapˌʃpʁaːxə/	0
+OLD-0605	B1	2726	die Abstimmung	/diː ˈapʃtˌɪmʊŋ/	/ˈapˌʃtɪmʊŋ/	0
+OLD-0606	A2	2621	die Abteilung	/diː ˈaptˌaɪlʊŋ/	/apˈtaɪ̯lʊŋ/, /ˈaptaɪ̯lʊŋ/	0
+OLD-0607	B1	2726	die Abweichung	/diː ˈapvˌaɪçʊŋ/	/ˈapˌvaɪ̯çʊŋ/	0
+OLD-0609	A1	2521	die Adresse	/diː ˈadɾɛsə/	/aˈdʁɛsə/	0
+OLD-0610	A2	2621	die Allergie	/diː ˈalɜɡˌiː/	/ˌalɛʁˈɡiː/	2
+OLD-0611	B1	2726	die Alternative	/diː ˌaltɜnatˈiːvə/	/ˌaltɛʁnaˈtiːvə/	2
+OLD-0612	A1	2521	die Ampel	/diː ˈampəl/	/ˈampl̩/	1
+OLD-0613	B1	2726	die Anfrage	/diː ˈanfrˌɑːɡə/	/ˈanˌfʁaːɡə/	0
+OLD-0614	A2	2621	die Angabe	/diː ˈanɡˌɑːbə/	/ˈanˌɡaːbə/	0
+OLD-0615	A2	2621	die Ankunft	/diː ˈankˌʊnft/	/ˈankʊnft/	0
+OLD-0616	B1	2727	die Anlage	/diː ˈanlˌɑːɡə/	/ˈanˌlaːɡə/	0
+OLD-0617	A2	2621	die Anmeldung	/diː ˈanmˌɛldʊŋ/	/ˈanˌmɛldʊŋ/	0
+OLD-0618	B1	2727	die Anreise	/diː ˈanrˌaɪzə/	/ˈanˌʁaɪ̯zə/	0
+OLD-0619	A1	2522	die Ansichtskarte	/diː ˈanzˌɪçtskaɾtə/	/ˈanzɪçt͡sˌkaʁtə/	0
+OLD-0621	B1	2727	die Antragstellung	/diː ˈantɾˌakʃtɛlˌʊŋ/	/ˈantʁaːkˌʃtɛlʊŋ/	1
+OLD-0622	B1	2727	die Anweisung	/diː ˈanvˌaɪzʊŋ/	/ˈanˌvaɪ̯zʊŋ/	0
+OLD-0623	A2	2622	die Anwendung	/diː ˈanvˌɛndʊŋ/	/ˈanvɛndʊŋ/	0
+OLD-0624	A2	2622	die Anzeige	/diː ˈantsˌaɪɡə/	/ˈanˌt͡saɪ̯ɡə/	0
+OLD-0626	A1	2522	die Apotheke	/diː ˈɑpɔthˌeːkə/	/apoˈteːkə/	2
+OLD-0627	A1	2522	die Arbeit	/diː ˈaɾbaɪt/	/ˈaʁbaɪ̯t/	0
+OLD-0628	B1	2727	die Arbeitsanweisung	/diː ˈaɾbaɪtzˌanvaɪzˌʊŋ/	/ˈaʁbaɪ̯t͡sˌʔanvaɪ̯zʊŋ/	2
+OLD-0630	B1	2727	die Arbeitsbelastung	/diː ˈaɾbaɪtsbˌɛlastˌʊŋ/	/ˈaʁbaɪ̯t͡sbəˌlastʊŋ/	1
+OLD-0631	A2	2622	die Arbeitskleidung	/diː ˈaɾbaɪtsklˌaɪdʊŋ/	/ˈaʁbaɪ̯t͡sˌklaɪ̯dʊŋ/	0
+OLD-0632	A2	2622	die Arbeitszeit	/diː ˈaɾbaɪtstsˌaɪt/	/ˈaʁbaɪ̯t͡sˌt͡saɪ̯t/	0
+OLD-0633	A2	2622	die Aufgabe	/diː ˈaʊfɡˌɑːbə/	/ˈaʊ̯fˌɡaːbə/	0
+OLD-0634	B1	2728	die Aufgabenverteilung	/diː ˈaʊfɡˌɑbənfɜtˌaɪlʊŋ/	/ˈaʊ̯fɡaːbn̩fɛɐ̯ˌtaɪ̯lʊŋ/	3
+OLD-0635	B1	2728	die Aufklärung	/diː ˈaʊfklˌɛːrʊŋ/	/ˈaʊ̯fˌklɛːʁʊŋ/	0
+OLD-0636	B1	2728	die Auseinandersetzung	/diː ˌaʊzaɪnˈandɜzˌɛtsʊŋ/	/aʊ̯sʔaɪ̯ˈnandɐˌzɛt͡sʊŋ/	2
+OLD-0637	A2	2622	die Ausgabe	/diː ˈaʊsɡˌɑːbə/	/ˈaʊ̯sˌɡaːbə/	0
+OLD-0639	B1	2728	die Ausstattung	/diː ˈaʊsʃtˌatʊŋ/	/ˈaʊ̯sˌʃtatʊŋ/	0
+OLD-0640	A2	2622	die Ausstellung	/diː ˈaʊsʃtˌɛlʊŋ/	/ˈaʊ̯sˌʃtɛlʊŋ/	0
+OLD-0641	A2	2623	die Auswahl	/diː ˈaʊsvˌɑːl/	/ˈaʊ̯svaːl/	0
+OLD-0642	B1	2728	die Auswertung	/diː ˈaʊsvˌɛɾtʊŋ/	/ˈaʊ̯sveːɐ̯tʊŋ/	3
+OLD-0643	B1	2728	die Auswirkung	/diː ˈaʊsvˌɪɾkʊŋ/	/ˈaʊ̯svɪʁkʊŋ/	0
+OLD-0644	A2	2623	die Auszahlung	/diː ˈaʊstsˌɑːlʊŋ/	/ˈaʊ̯sˌt͡saːlʊŋ/	0
+OLD-0645	A2	2623	die Badewanne	/diː bˈɑdeːvˌanə/	/ˈbaːdəˌvanə/	3
+OLD-0646	A1	2522	die Banane	/diː banˈɑːnə/	/baˈnaːnə/	0
+OLD-0647	A1	2522	die Bank	/diː bˈaŋk/	/baŋk/	0
+OLD-0648	A2	2623	die Bankkarte	/diː bˈaŋkaɾtə/	/ˈbaŋkˌkaʁtə/	1
+OLD-0649	A2	2623	die Bankverbindung	/diː bˈaŋkfɛɾbˌɪndʊŋ/	/ˈbaŋkfɛɐ̯ˌbɪndʊŋ/	1
+OLD-0650	A2	2623	die Baumwolle	/diː bˈaʊmvɔlə/	/ˈbaʊ̯mˌvɔlə/	0
+OLD-0651	A2	2623	die Baustelle	/diː bˈaʊʃtɛlə/	/ˈbaʊ̯ˌʃtɛlə/	0
+OLD-0652	B1	2728	die Beanstandung	/diː bəˈanʃtˌandʊŋ/	/bəˈʔanʃtandʊŋ/	1
+OLD-0653	B1	2729	die Bearbeitung	/diː bəˈaɾbaɪtˌʊŋ/	/bəˈʔaʁbaɪ̯tʊŋ/	1
+OLD-0654	B1	2729	die Bearbeitungsdauer	/diː bəˈaɾbaɪtˌʊŋsdaʊɜ/	/bəˈʔaʁbaɪ̯tʊŋsˌdaʊ̯ɐ/	1
+OLD-0655	B1	2729	die Bearbeitungszeit	/diː bəˈaɾbaɪtˌʊŋstsaɪt/	/bəˈʔaʁbaɪ̯tʊŋsˌt͡saɪ̯t/	1
+OLD-0656	A2	2623	die Bedeutung	/diː bədˈɔʏtʊŋ/	/bəˈdɔɪ̯tʊŋ/	0
+OLD-0657	A2	2624	die Bedienung	/diː bədˈiːnʊŋ/	/bəˈdiːnʊŋ/	0
+OLD-0658	B1	2729	die Beeinträchtigung	/diː bəˈaɪntɾˌɛçtɪɡˌʊŋ/	/bəˈʔaɪ̯ntʁɛçtɪɡʊŋ/	1
+OLD-0659	B1	2729	die Begründung	/diː bəɡɾˈʏndʊŋ/	/bəˈɡʁʏndʊŋ/	0
+OLD-0660	B1	2729	die Behandlung	/diː bəhˈandlʊŋ/	/bəˈhandlʊŋ/	0
+OLD-0661	B1	2729	die Behauptung	/diː bəhˈaʊptʊŋ/	/bəˈhaʊ̯ptʊŋ/	0
+OLD-0662	B1	2729	die Behebung	/diː bəhˈeːbʊŋ/	/bəˈheːbʊŋ/	0
+OLD-0663	A2	2624	die Beilage	/diː bˈaɪlɑːɡə/	/ˈbaɪ̯ˌlaːɡə/	0
+OLD-0664	B1	2730	die Belastung	/diː bəlˈastʊŋ/	/bəˈlastʊŋ/	0
+OLD-0665	B1	2730	die Benachrichtigung	/diː bənˈaxrɪçtˌɪɡʊŋ/	/bəˈnaːxˌʁɪçtɪɡʊŋ/	1
+OLD-0666	A2	2624	die Beobachtung	/diː bˌəoːbˈaxtʊŋ/	/bəˈʔoːbaxtʊŋ/	1
+OLD-0667	B1	2730	die Berechtigung	/diː bərˈɛçtɪɡˌʊŋ/	/bəˈʁɛçtɪɡʊŋ/	0
+OLD-0668	B1	2730	die Bereitschaft	/diː bərˈaɪtʃaft/	/bəˈʁaɪ̯tʃaft/	0
+OLD-0669	B1	2730	die Berichtigung	/diː bərˈɪçtɪɡˌʊŋ/	/bəˈʁɪçtɪɡʊŋ/	0
+OLD-0670	B1	2730	die Berufserfahrung	/diː bərˈʊfzɜfˌɑːrʊŋ/	/bəˈʁuːfsʔɛɐ̯ˌfaːʁʊŋ/	5
+OLD-0671	B1	2730	die Bescheinigung	/diː bəʃˈaɪnɪɡˌʊŋ/	/bəˈʃaɪ̯nɪɡʊŋ/	0
+OLD-0672	B1	2730	die Beschwerde	/diː bəʃvˈeːɾdə/	/bəˈʃveːɐ̯də/	1
+OLD-0674	A2	2624	die Besichtigung	/diː bəzˈɪçtɪɡˌʊŋ/	/bəˈzɪçtɪɡʊŋ/	0
+OLD-0675	A2	2624	die Besprechung	/diː bəʃpɾˈɛçʊŋ/	/bəˈʃpʁɛçʊŋ/	0
+OLD-0676	B1	2731	die Bestandsaufnahme	/diː bəʃtˈandzaʊfnˌɑːmə/	/bəˈʃtant͡sʔaʊ̯fˌnaːmə/	3
+OLD-0677	B1	2731	die Bestellung	/diː bəʃtˈɛlʊŋ/	/bəˈʃtɛlʊŋ/	0
+OLD-0678	A2	2624	die Bestätigung	/diː bəʃtˈɛːtɪɡˌʊŋ/	/bəˈʃtɛːtɪɡʊŋ/	0
+OLD-0679	B1	2731	die Beteiligung	/diː bətˈaɪlɪɡˌʊŋ/	/bəˈtaɪ̯lɪɡʊŋ/	0
+OLD-0680	B1	2731	die Betriebsstörung	/diː bətɾˈiːpsʃtøːrˌʊŋ/	/bəˈtʁiːpsˌʃtøːʁʊŋ/	0
+OLD-0681	A1	2522	die Bettdecke	/diː bˈɛtdɛkə/	/ˈbɛtˌdɛkə/	0
+OLD-0683	A2	2624	die Bewerbung	/diː bəvˈɛɾbʊŋ/	/bəˈvɛʁbʊŋ/	0
+OLD-0684	B1	2731	die Bezeichnung	/diː bətsˈaɪçnʊŋ/	/bəˈt͡saɪ̯çnʊŋ/	0
+OLD-0685	A1	2522	die Bibliothek	/diː bˈɪblɪˌoːtheːk/	/biblioˈteːk/	4
+OLD-0686	A1	2523	die Birne	/diː bˈɪɾnə/	/ˈbɪʁnə/	0
+OLD-0687	A2	2625	die Bordkarte	/diː bˈɔɾtkaɾtə/	/ˈbɔʁtˌkaʁtə/	0
+OLD-0688	A2	2625	die Briefmarke	/diː bɾˈiːfmaɾkə/	/ˈbʁiːfˌmaʁkə/	0
+OLD-0689	A2	2625	die Brotdose	/diː bɾˈɔtdoːzə/	/ˈbʁoːtˌdoːzə/	2
+OLD-0690	A2	2625	die Brücke	/diː bɾˈʏkə/	/ˈbʁʏkə/	0
+OLD-0691	A2	2625	die Buchung	/diː bˈʊxʊŋ/	/ˈbuːxʊŋ/	2
+OLD-0694	A1	2523	die Butter	/diː bˈʊtɜ/	/ˈbʊtɐ/	0
+OLD-0695	A1	2523	die Bäckerei	/diː bˌɛkeːrˈaɪ/	/ˌbɛkəˈʁaɪ̯/	2
+OLD-0696	A2	2625	die Datei	/diː datˈaɪ/	/daˈtaɪ̯/	0
+OLD-0697	B1	2731	die Datensicherung	/diː dˈatənzˌɪçərˌʊŋ/	/ˈdaːtənzɪçəʁʊŋ/	1
+OLD-0698	A2	2625	die Dauer	/diː dˈaʊɜ/	/ˈdaʊ̯ɐ/	0
+OLD-0699	A1	2523	die Decke	/diː dˈɛkə/	/ˈdɛkə/	0
+OLD-0700	B1	2732	die Diagnose	/diː dˌiːaɡnˈoːzə/	/diaˈɡnoːzə/	1
+OLD-0701	A2	2626	die Dichtung	/diː dˈɪçtʊŋ/	/ˈdɪçtʊŋ/	0
+OLD-0702	B1	2732	die Differenz	/diː dˌɪfeːrˈɛnts/	/ˌdɪfəˈʁɛnt͡s/	2
+OLD-0705	B1	2732	die Dosierung	/diː doːzˈiːrʊŋ/	/doˈziːʁʊŋ/	1
+OLD-0706	A2	2626	die Durchsage	/diː dˈʊɐçzˌɑːɡə/	/ˈdʊʁçˌzaːɡə/	1
+OLD-0708	A1	2523	die Dusche	/diː dˈuːʃə/	/ˈduːʃə/, /ˈdʊʃə/	0
+OLD-0709	A1	2523	die Ecke	/diː ˈɛkə/	/ˈɛkə/	0
+OLD-0710	B1	2732	die Einarbeitung	/diː ˈaɪnˌaɾbaɪtˌʊŋ/	/ˈaɪ̯nʔaʁˌbaɪ̯tʊŋ/	1
+OLD-0712	A2	2626	die Eingangstür	/diː ˈaɪnɡˌaŋʃtyːɾ/	/ˈaɪ̯nɡaŋsˌtyːɐ̯/	2
+OLD-0713	B1	2733	die Einigung	/diː ˈaɪnɪɡˌʊŋ/	/ˈaɪ̯nɪɡʊŋ/	0
+OLD-0714	A2	2626	die Einkaufsliste	/diː ˈaɪnkaʊfslˌɪstə/	/ˈaɪ̯nkaʊ̯fsˌlɪstə/	0
+OLD-0715	A2	2626	die Einladung	/diː ˈaɪnlˌɑdʊŋ/	/ˈaɪ̯nˌlaːdʊŋ/	1
+OLD-0716	A2	2626	die Einnahme	/diː ˈaɪnnˌɑːmə/	/ˈaɪ̯nˌnaːmə/	0
+OLD-0717	B1	2733	die Einschränkung	/diː ˈaɪnʃrˌɛnkʊŋ/	/ˈaɪ̯nˌʃʁɛŋkʊŋ/	1
+OLD-0718	B1	2733	die Einschätzung	/diː ˈaɪnʃˌɛtsʊŋ/	/ˈaɪ̯nˌʃɛt͡sʊŋ/	0
+OLD-0719	B1	2733	die Einstellung	/diː ˈaɪnʃtˌɛlʊŋ/	/ˈaɪ̯nˌʃtɛlʊŋ/	0
+OLD-0720	A2	2626	die Einweisung	/diː ˈaɪnvˌaɪzʊŋ/	/ˈaɪ̯nˌvaɪ̯zʊŋ/	0
+OLD-0721	B1	2733	die Einwilligung	/diː ˈaɪnvˌɪlɪɡˌʊŋ/	/ˈaɪ̯nˌvɪlɪɡʊŋ/	0
+OLD-0722	B1	2733	die Einzahlung	/diː ˈaɪntsˌɑːlʊŋ/	/ˈaɪ̯nˌt͡saːlʊŋ/	0
+OLD-0723	B1	2733	die Einzugsermächtigung	/diː ˈaɪntsˌuːɡzɜmˌɛçtɪɡˌʊŋ/	/ˈaɪ̯nt͡suːksʔɛɐ̯ˌmɛçtɪɡʊŋ/	4
+OLD-0724	A1	2523	die Eltern	/diː ˈɛltɜn/	/ˈɛltɐn/	0
+OLD-0725	B1	2733	die Empfangsbestätigung	/diː ɛmpfˈaŋsbɛʃtˌɛːtɪɡˌʊŋ/	/ɛmˈp͡faŋsbəˌʃtɛːtɪɡʊŋ/	1
+OLD-0726	B1	2734	die Empfehlung	/diː ɛmpfˈeːlʊŋ/	/ɛmˈp͡feːlʊŋ/	0
+OLD-0728	A2	2626	die Entfernung	/diː ɛntfˈɛɾnʊŋ/	/ɛntˈfɛʁnʊŋ/	0
+OLD-0729	B1	2734	die Entlastung	/diː ɛntlˈastʊŋ/	/ɛntˈlastʊŋ/	0
+OLD-0730	A2	2627	die Erdnuss	/diː ɛɾdnˈʊs/	/ˈeːɐ̯tˌnʊs/	4
+OLD-0731	B1	2734	die Erfahrung	/diː ɛɾfˈɑːrʊŋ/	/ɛɐ̯ˈfaːʁʊŋ/	1
+OLD-0732	B1	2734	die Ergänzung	/diː ɛɾɡˈɛntsʊŋ/	/ɛɐ̯ˈɡɛnt͡sʊŋ/	1
+OLD-0733	B1	2734	die Erholung	/diː ɛɾhˈoːlʊŋ/	/ɛɐ̯ˈhoːlʊŋ/	1
+OLD-0734	A2	2627	die Erinnerung	/diː ɛɾˈɪnərˌʊŋ/	/ɛɐ̯ˈʔɪnəʁʊŋ/	2
+OLD-0735	A2	2627	die Erklärung	/diː ɛɾklˈɛːrʊŋ/	/ɛɐ̯ˈklɛːʁʊŋ/	1
+OLD-0736	A2	2627	die Erkältung	/diː ɛɾkˈɛltʊŋ/	/ɛɐ̯ˈkɛltʊŋ/	1
+OLD-0737	B1	2734	die Erledigung	/diː ɛɾlˈeːdɪɡˌʊŋ/	/ɛɐ̯ˈleːdɪɡʊŋ/	1
+OLD-0738	B1	2734	die Ermäßigung	/diː ɛɾmˈɛːsɪɡˌʊŋ/	/ɛɐ̯ˈmɛːsɪɡʊŋ/	1
+OLD-0739	B1	2735	die Ersatzhaltestelle	/diː ɛɾzˈatshaltˌɛʃtɛlə/	/ɛɐ̯ˈzat͡shaltəˌʃtɛlə/	2
+OLD-0742	B1	2735	die Erstattung	/diː ɛɾʃtˈatʊŋ/	/ɛɐ̯ˈʃtatʊŋ/	1
+OLD-0743	A2	2627	die Fachärztin	/diː fˈaxɛɾtstˌɪn/	/ˈfaxˌʔɛʁt͡stɪn/, /ˈfaxˌʔɛːɐ̯t͡stɪn/	1
+OLD-0744	B1	2735	die Fahrgastrechte	/diː fˈɑːɾɡastɾˌɛçtə/	/ˈfaːɐ̯ɡastˌʁɛçtə/	1
+OLD-0745	A1	2523	die Fahrkarte	/diː fˈɑːɾkaɾtə/	/ˈfaːɐ̯ˌkaʁtə/	1
+OLD-0746	B1	2735	die Fahrplanänderung	/diː fˌɑːɾplanˈɛndərˌʊŋ/	/ˈfaːɐ̯plaːnˌʔɛndəʁʊŋ/	3
+OLD-0747	A2	2627	die Fahrt	/diː fˈɑːɾt/	/faːɐ̯t/	1
+OLD-0749	A2	2627	die Fahrzeit	/diː fˈɑːɾtsaɪt/	/ˈfaːɐ̯ˌt͡saɪ̯t/	1
+OLD-0750	A1	2524	die Familie	/diː famˈiːlɪə/	/faˈmiːli̯ə/	1
+OLD-0751	A1	2524	die Farbe	/diː fˈaɾbə/	/ˈfaʁbə/	0
+OLD-0752	B1	2735	die Fassung	/diː fˈasʊŋ/	/ˈfasʊŋ/	0
+OLD-0754	B1	2736	die Fehlermeldung	/diː fˈeːlɜmˌɛldʊŋ/	/ˈfeːlɐˌmɛldʊŋ/	0
+OLD-0755	B1	2736	die Fehlerquelle	/diː fˌeːlɜkvˈɛlə/	/ˈfeːlɐˌkvɛlə/	0
+OLD-0756	A2	2627	die Fernbedienung	/diː fˈɛɾnbeːdˌiːnʊŋ/	/ˈfɛʁnbəˌdiːnʊŋ/	2
+OLD-0757	B1	2736	die Fertigstellung	/diː fˈɛɾtiçʃtˌɛlʊŋ/	/ˈfɛʁtɪçˌʃtɛlʊŋ/	1
+OLD-0758	B1	2736	die Feuchtigkeit	/diː fˈɔʏçtɪçkˌaɪt/	/ˈfɔɪ̯çtɪkkaɪ̯t/, /ˈfɔɪ̯çtɪçkaɪ̯t/	0
+OLD-0759	A1	2524	die Flasche	/diː flˈaʃə/	/ˈflaʃə/	0
+OLD-0761	A2	2628	die Fläche	/diː flˈɛçə/	/ˈflɛçə/	0
+OLD-0762	B1	2736	die Folge	/diː fˈɔlɡə/	/ˈfɔlɡə/	0
+OLD-0763	B1	2736	die Folgekosten	/diː fˈɔlɡeːkˌɔstən/	/ˈfɔlɡəˌkɔstn̩/	3
+OLD-0764	B1	2736	die Forderung	/diː fˈɔɾdərˌʊŋ/	/ˈfɔʁdəʁʊŋ/	0
+OLD-0765	B1	2737	die Formulierung	/diː fˌɔɾmuːlˈiːrʊŋ/	/fɔʁmuˈliːʁʊŋ/	1
+OLD-0766	A1	2524	die Frage	/diː frˈɑːɡə/	/ˈfʁaːɡə/	0
+OLD-0767	A1	2524	die Frau	/diː frˈaʊ/	/fʁaʊ̯/	0
+OLD-0768	B1	2737	die Freigabe	/diː frˈaɪɡɑːbə/	/ˈfʁaɪ̯ˌɡaːbə/	0
+OLD-0769	A1	2524	die Freizeit	/diː frˈaɪtsaɪt/	/ˈfʁaɪ̯ˌt͡saɪ̯t/	0
+OLD-0770	A1	2524	die Freundin	/diː frˈɔʏndɪn/	/ˈfʁɔɪ̯ndɪn/	0
+OLD-0771	B1	2737	die Frist	/diː frˈɪst/	/fʁɪst/	0
+OLD-0772	B1	2737	die Fristverlängerung	/diː frˌɪstfɜlˈɛŋərˌʊŋ/	/ˈfʁɪstfɛɐ̯ˌlɛŋəʁʊŋ/	1
+OLD-0773	A2	2628	die Frühschicht	/diː frˈyːʃɪçt/	/ˈfʁyːˌʃɪçt/	0
+OLD-0774	A2	2628	die Fußgängerzone	/diː fˌʊsɡɛŋɜtsˈoːnə/	/ˈfuːsɡɛŋɐˌt͡soːnə/	2
+OLD-0775	A2	2628	die Fußmatte	/diː fˈʊsmatə/	/ˈfuːsˌmatə/	2
+OLD-0776	B1	2737	die Fähigkeit	/diː fˈɛːɪçkˌaɪt/	/ˈfɛːɪkkaɪ̯t/, /ˈfɛːɪçkaɪ̯t/	0
+OLD-0777	A1	2524	die Gabel	/diː ɡˈɑbəl/	/ˈɡaːbl̩/	2
+OLD-0778	B1	2737	die Garantie	/diː ɡˌɑrantˈiː/	/ɡaʁanˈtiː/	0
+OLD-0779	A2	2628	die Gardine	/diː ɡˈaɾdɪnə/	/ɡaʁˈdiːnə/	2
+OLD-0780	A2	2628	die Gastgeberin	/diː ɡˈastɡeːbərˌɪn/	/ˈɡastˌɡeːbəʁɪn/	0
+OLD-0781	A2	2628	die Gebühr	/diː ɡəbˈyːɾ/	/ɡəˈbyːɐ̯/	1
+OLD-0782	B1	2737	die Geduld	/diː ɡədˈʊlt/	/ɡəˈdʊlt/, /ˈɡədʊlt/	0
+OLD-0783	B1	2737	die Gegensprechanlage	/diː ɡeːɡənʃpɾˈɛçanlˌɑːɡə/	/ˈɡeːɡn̩ʃpʁɛçˌʔanlaːɡə/	2
+OLD-0785	A2	2629	die Geheimzahl	/diː ɡəhˈaɪmtsɑːl/	/ɡəˈhaɪ̯mˌt͡saːl/	0
+OLD-0786	B1	2738	die Genehmigung	/diː ɡənˈeːmɪɡˌʊŋ/	/ɡəˈneːmɪɡʊŋ/	0
+OLD-0790	A1	2525	die Geschichte	/diː ɡəʃˈɪçtə/	/ɡəˈʃɪçtə/	0
+OLD-0791	B1	2738	die Gesprächsbereitschaft	/diː ɡəʃpɾˈɛksbeːrˌaɪtʃaft/	/ɡəˈʃpʁɛːçsbəˌʁaɪ̯tʃaft/	4
+OLD-0792	A2	2629	die Getränkekarte	/diː ɡətɾˈɛnkeːkˌaɾtə/	/ɡəˈtʁɛŋkəˌkaʁtə/	3
+OLD-0793	A2	2629	die Gewohnheit	/diː ɡəvˈoːnhaɪt/	/ɡəˈvoːnhaɪ̯t/	0
+OLD-0795	B1	2738	die Gewährleistung	/diː ɡəvˈɛːɾlaɪstˌʊŋ/	/ɡəˈvɛːɐ̯laɪ̯stʊŋ/	1
+OLD-0796	A2	2629	die Gießkanne	/diː ɡˈiːskanə/	/ˈɡiːsˌkanə/	0
+OLD-0797	A2	2629	die Glühbirne	/diː ɡlˈyːbɪɾnə/	/ˈɡlyːˌbɪʁnə/	0
+OLD-0798	A1	2525	die Großeltern	/diː ɡɾˈoːsɛltɜn/	/ˈɡʁoːsˌʔɛltɐn/	1
+OLD-0799	A1	2525	die Großmutter	/diː ɡɾˈɔsmʊtɜ/	/ˈɡʁoːsˌmʊtɐ/	2
+OLD-0800	A2	2629	die Gruppe	/diː ɡɾˈʊpə/	/ˈɡʁʊpə/	0
+OLD-0801	A1	2525	die Größe	/diː ɡɾˈøːsə/	/ˈɡʁøːsə/	0
+OLD-0802	A1	2525	die Gurke	/diː ɡˈʊɐkə/	/ˈɡʊʁkə/	1
+OLD-0803	B1	2738	die Gutschrift	/diː ɡˈʊtʃrɪft/	/ˈɡuːtˌʃʁɪft/	2
+OLD-0804	A2	2629	die Haferflocken	/diː hˈɑfɜflˌɔkən/	/ˈhaːfɐˌflɔkŋ̍/, /ˈhaːfɐˌflɔkən/	1
+OLD-0805	A2	2630	die Hafermilch	/diː hˈɑfɜmˌɪlç/	/ˈhaːfɐˌmɪlç/	1
+OLD-0806	B1	2739	die Haftung	/diː hˈaftʊŋ/	/ˈhaftʊŋ/	0
+OLD-0807	A1	2525	die Haltestelle	/diː hˈaltɛʃtˌɛlə/	/ˈhaltəˌʃtɛlə/	1
+OLD-0808	A1	2525	die Hand	/diː hˈant/	/hant/	0
+OLD-0809	A1	2525	die Handschuhe	/diː hˈantʃˌuːə/	/ˈhantˌʃuːə/	0
+OLD-0810	A2	2630	die Hausarbeit	/diː hˈaʊsˌaɾbaɪt/	/ˈhaʊ̯sʔaʁˌbaɪ̯t/	1
+OLD-0811	B1	2739	die Hausgemeinschaft	/diː hˈaʊsɡəmˌaɪnʃaft/	/ˈhaʊ̯sɡəˌmaɪ̯nʃaft/	0
+OLD-0812	A1	2526	die Hausnummer	/diː hˈaʊsnˌʊmɜ/	/ˈhaʊ̯sˌnʊmɐ/	0
+OLD-0813	B1	2739	die Hausordnung	/diː hˈaʊsˌɔɾdnʊŋ/	/ˈhaʊ̯sˌʔɔʁdnʊŋ/	1
+OLD-0814	B1	2739	die Hausverwaltung	/diː hˈaʊsfɛɾvˌaltʊŋ/	/ˈhaʊ̯sfɛɐ̯ˌvaltʊŋ/	1
+OLD-0815	A1	2526	die Haut	/diː hˈaʊt/	/haʊ̯t/	0
+OLD-0816	A2	2630	die Heizung	/diː hˈaɪtsʊŋ/	/ˈhaɪ̯t͡sʊŋ/	0
+OLD-0817	A1	2526	die Hilfe	/diː hˈɪlfə/	/ˈhɪlfə/	0
+OLD-0818	A2	2630	die Hinfahrt	/diː hˈɪnfɑːɾt/	/ˈhɪnˌfaːɐ̯t/	1
+OLD-0819	A1	2526	die Hose	/diː hˈoːzə/	/ˈhoːzə/	0
+OLD-0820	A2	2630	die Hälfte	/diː hˈɛlftə/	/ˈhɛlftə/	0
+OLD-0821	A2	2630	die Information	/diː ˌɪnfɔɾmˌatsɪˈoːn/	/ɪnfɔʁmaˈt͡si̯oːn/	1
+OLD-0822	B1	2739	die Initiative	/diː ˌiːniːtˌiːatˈiːvə/	/init͡si̯aˈtiːvə/	4
+OLD-0823	B1	2739	die Instandhaltung	/diː ˈɪnstanthˌaltʊŋ/	/ɪnˈʃtantˌhaltʊŋ/	1
+OLD-0824	B1	2739	die Instandsetzung	/diː ˈɪnstandzˌɛtsʊŋ/	/ɪnˈʃtantˌzɛt͡sʊŋ/	2
+OLD-0825	A1	2526	die Jacke	/diː jˈakə/	/ˈjakə/	0
+OLD-0826	A1	2526	die Kaffeepause	/diː kˈafeːpˌaʊzə/	/ˈkafeˌpaʊ̯zə/	1
+OLD-0827	B1	2739	die Kaltmiete	/diː kˈaltmiːtə/	/ˈkaltˌmiːtə/	0
+OLD-0828	A2	2630	die Kamera	/diː kˈɑmeːrˌɑː/	/ˈkaməʁa/	3
+OLD-0829	A1	2526	die Kantine	/diː kˈantɪnə/	/kanˈtiːnə/	2
+OLD-0830	A1	2526	die Karotte	/diː kˈɑrɔtə/	/kaˈʁɔtə/	0
+OLD-0831	A1	2527	die Karte	/diː kˈaɾtə/	/ˈkaʁtə/	0
+OLD-0832	A1	2527	die Kartoffel	/diː kaɾtˈɔfəl/	/kaʁˈtɔfl̩/	1
+OLD-0833	A1	2527	die Kasse	/diː kˈasə/	/ˈkasə/	0
+OLD-0835	B1	2740	die Kassiererin	/diː kˈasiːrərˌɪn/	/kaˈsiːʁəʁɪn/	0
+OLD-0836	A1	2527	die Katze	/diː kˈatsə/	/ˈkat͡sə/	0
+OLD-0837	A2	2631	die Kaution	/diː kˌaʊtsɪˈoːn/	/kaʊ̯ˈt͡si̯oːn/	1
+OLD-0838	B1	2740	die Kennzeichnung	/diː kˈɛntsaɪçnˌʊŋ/	/ˈkɛnˌt͡saɪ̯çnʊŋ/	0
+OLD-0839	A1	2527	die Kerze	/diː kˈɛɾtsə/	/ˈkɛʁt͡sə/	0
+OLD-0840	A1	2527	die Kirsche	/diː kˈɪɾʃə/	/ˈkɪʁʃə/	0
+OLD-0841	A1	2527	die Kiste	/diː kˈɪstə/	/ˈkɪstə/	0
+OLD-0842	A2	2631	die Klingel	/diː klˈɪŋəl/	/ˈklɪŋl̩/	1
+OLD-0843	B1	2740	die Klärung	/diː klˈɛːrʊŋ/	/ˈklɛːʁʊŋ/	0
+OLD-0844	A2	2631	die Kollegin	/diː kɔlˈeːɡɪn/	/ˌkɔˈleːɡɪn/	0
+OLD-0845	A1	2527	die Kommode	/diː kˈɔmoːdə/	/kɔˈmoːdə/	0
+OLD-0847	B1	2740	die Kontoführung	/diː kɔntˈoːfyːrˌʊŋ/	/ˈkɔntoˌfyːʁʊŋ/	1
+OLD-0848	B1	2740	die Kontoführungsgebühr	/diː kɔntˈoːfyːrˌʊŋsɡəbˌyːɾ/	/ˈkɔntofyːʁʊŋsɡəˌbyːɐ̯/	2
+OLD-0849	A2	2631	die Kontonummer	/diː kɔntˈoːnʊmɜ/	/ˈkɔntoˌnʊmɐ/	1
+OLD-0850	B1	2740	die Kontrolle	/diː kɔntɾˈɔlə/	/kɔnˈtʁɔlə/	0
+OLD-0851	A2	2631	die Kopie	/diː koːpˈiː/	/koˈpiː/	1
+OLD-0855	B1	2741	die Krankmeldung	/diː kɾˈaŋkməldˌʊŋ/	/ˈkʁaŋkˌmɛldʊŋ/	1
+OLD-0857	A1	2528	die Kreuzung	/diː kɾˈɔʏtsʊŋ/	/ˈkʁɔɪ̯t͡sʊŋ/	0
+OLD-0858	B1	2741	die Kulanz	/diː kˈuːlants/	/kuˈlant͡s/	1
+OLD-0859	A1	2528	die Küche	/diː kˈʏçə/	/ˈkʏçə/	0
+OLD-0860	B1	2741	die Kündigungsfrist	/diː kˌʏndɪɡʊŋsfrˈɪst/	/ˈkʏndɪɡʊŋsˌfʁɪst/	0
+OLD-0862	A1	2528	die Lampe	/diː lˈampə/	/ˈlampə/	0
+OLD-0863	A2	2631	die Landung	/diː lˈandʊŋ/	/ˈlandʊŋ/	0
+OLD-0864	B1	2741	die Lastschrift	/diː lˈastʃrɪft/	/ˈlastˌʃʁɪft/	0
+OLD-0865	A2	2632	die Lautstärke	/diː lˈaʊtʃtɛɾkə/	/ˈlaʊ̯tˌʃtɛʁkə/	0
+OLD-0867	B1	2741	die Leihfrist	/diː laɪhfrˈɪst/	/ˈlaɪ̯ˌfʁɪst/	1
+OLD-0868	B1	2742	die Leistung	/diː lˈaɪstʊŋ/	/ˈlaɪ̯stʊŋ/	0
+OLD-0869	B1	2742	die Leistungsbeschreibung	/diː lˈaɪstʊŋsbəʃrˌaɪbʊŋ/	/ˈlaɪ̯stʊŋsbəˌʃʁaɪ̯bʊŋ/	0
+OLD-0870	B1	2742	die Leitstelle	/diː lˈaɪtʃtˌɛlə/	/ˈlaɪ̯tˌʃtɛlə/	0
+OLD-0872	B1	2742	die Lieferung	/diː lˈiːfərˌʊŋ/	/ˈliːfəʁʊŋ/	0
+OLD-0873	A2	2632	die Lieferzeit	/diː lˈiːfɜtsˌaɪt/	/ˈliːfɐˌt͡saɪ̯t/	0
+OLD-0874	A1	2528	die Liste	/diː lˈɪstə/	/ˈlɪstə/	0
+OLD-0875	B1	2742	die Lösung	/diː lˈøːzʊŋ/	/ˈløːzʊŋ/	0
+OLD-0877	A2	2632	die Mahlzeit	/diː mˈɑːltsaɪt/	/ˈmaːlˌt͡saɪ̯t/	0
+OLD-0878	B1	2742	die Mahngebühr	/diː mˈɑːŋeːbˌyːɾ/	/ˈmaːnɡəˌbyːɐ̯/	4
+OLD-0879	B1	2743	die Mahnung	/diː mˈɑːnʊŋ/	/ˈmaːnʊŋ/	0
+OLD-0880	A1	2528	die Mannschaft	/diː mˈanʃaft/	/ˈmanʃaft/	0
+OLD-0881	A1	2528	die Mappe	/diː mˈapə/	/ˈmapə/	0
+OLD-0882	A1	2528	die Marmelade	/diː mˈaɾməlˌɑːdə/	/ˌmaʁməˈlaːdə/	0
+OLD-0883	B1	2743	die Maßnahme	/diː mˈasnɑːmə/	/ˈmaːsˌnaːmə/	1
+OLD-0884	B1	2743	die Materialbeschaffung	/diː mˈɑteːrˌiːalbˌɛʃafˌʊŋ/	/mateˈʁi̯aːlbəˌʃafʊŋ/	4
+OLD-0885	A1	2528	die Maus	/diː mˈaʊs/	/maʊ̯s/	0
+OLD-0886	B1	2743	die Meinungsverschiedenheit	/diː mˈaɪnʊŋsfɜʃˌiːdənhˌaɪt/	/ˈmaɪ̯nʊŋsfɛɐ̯ˌʃiːdn̩haɪ̯t/	2
+OLD-0888	A2	2632	die Meldung	/diː mˈɛldʊŋ/	/ˈmɛldʊŋ/	0
+OLD-0889	A2	2632	die Menge	/diː mˈɛŋə/	/ˈmɛŋə/	0
+OLD-0890	B1	2743	die Methode	/diː meːtˈoːdə/	/meˈtoːdə/	1
+OLD-0892	A1	2529	die Miete	/diː mˈiːtə/	/ˈmiːtə/	0
+OLD-0893	A1	2529	die Milch	/diː mˈɪlç/	/mɪlç/	0
+OLD-0894	A1	2529	die Minute	/diː miːnˈuːtə/	/miˈnuːtə/	1
+OLD-0895	A1	2529	die Mittagspause	/diː mˈɪtakspˌaʊzə/	/ˈmɪtaːksˌpaʊ̯zə/	1
+OLD-0896	A2	2632	die Mitteilung	/diː mˈɪttaɪlˌʊŋ/	/ˈmɪtˌtaɪ̯lʊŋ/	0
+OLD-0897	A2	2632	die Monatsmiete	/diː mˈoːnatsmˌiːtə/	/ˈmoːnat͡sˌmiːtə/	0
+OLD-0899	A2	2633	die Musik	/diː muːzˈiːk/	/muˈziːk/	1
+OLD-0900	A1	2529	die Mutter	/diː mˈʊtɜ/	/ˈmʊtɐ/	0
+OLD-0901	B1	2743	die Mängelliste	/diː mˌɛŋəlˈɪstə/	/ˈmɛŋl̩ˌlɪstə/	1
+OLD-0902	A2	2633	die Möbel	/diː mˈøːbəl/	/ˈmøːbl̩/	1
+OLD-0903	A2	2633	die Möglichkeit	/diː mˈøːklɪçkˌaɪt/	/ˈmøːklɪçkaɪ̯t/	0
+OLD-0904	B1	2744	die Müdigkeit	/diː mˈyːdɪçkˌaɪt/	/ˈmyːdɪkkaɪ̯t/, /ˈmyːdɪçkaɪ̯t/	0
+OLD-0905	A2	2633	die Müllabfuhr	/diː mˈʏlapfˌuːɾ/	/ˈmʏlˌʔapfuːɐ̯/	2
+OLD-0906	A2	2633	die Mülltonne	/diː mˈʏltɔnə/	/ˈmʏlˌtɔnə/	0
+OLD-0907	A1	2529	die Münze	/diː mˈʏntsə/	/ˈmʏnt͡sə/	0
+OLD-0908	A1	2529	die Mütze	/diː mˈʏtsə/	/ˈmʏt͡sə/	0
+OLD-0909	A1	2529	die Nachbarin	/diː nˈaxbarˌɪn/	/ˈnaxbaːʁɪn/	1
+OLD-0913	B1	2744	die Nachforschung	/diː nˈaxfɔɾʃˌʊŋ/	/ˈnaːxˌfɔʁʃʊŋ/	1
+OLD-0914	B1	2744	die Nachfrage	/diː nˈaxfrɑːɡə/	/ˈnaːxˌfʁaːɡə/	1
+OLD-0915	A1	2530	die Nachricht	/diː nˈaxrɪçt/	/ˈnaːxˌʁɪçt/	1
+OLD-0916	A1	2530	die Nacht	/diː nˈaxt/	/naxt/	0
+OLD-0919	A2	2633	die Nase	/diː nˈɑːzə/	/ˈnaːzə/	0
+OLD-0920	A2	2633	die Nebenkosten	/diː nˈeːbənkˌɔstən/	/ˈneːbn̩ˌkɔstn̩/	2
+OLD-0921	B1	2745	die Nebenwirkung	/diː nˈeːbənvˌɪɾkʊŋ/	/ˈneːbn̩ˌvɪʁkʊŋ/	1
+OLD-0922	A2	2633	die Notiz	/diː nˈoːtiːts/	/noˈtiːt͡s/	1
+OLD-0923	A1	2530	die Nudeln	/diː nˈuːdəln/	/ˈnuːdl̩n/	1
+OLD-0924	A2	2634	die Nuss	/diː nˈʊs/	/nʊs/	0
+OLD-0925	A1	2530	die Orange	/diː ˈoːraŋə/	/oˈʁɑ̃ːʃ/, /oˈʁɑ̃ːʒə/	3
+OLD-0926	A1	2530	die Packung	/diː pˈakʊŋ/	/ˈpakʊŋ/	0
+OLD-0927	B1	2745	die Packungsbeilage	/diː pˈakʊŋsbˌaɪlɑːɡə/	/ˈpakʊŋsˌbaɪ̯laːɡə/	0
+OLD-0928	A2	2634	die Patientin	/diː pˈɑtiːntˌɪn/	/paˈt͡si̯ɛntɪn/	2
+OLD-0929	A1	2530	die Pause	/diː pˈaʊzə/	/ˈpaʊ̯zə/	0
+OLD-0930	A1	2530	die Pfanne	/diː pfˈanə/	/ˈp͡fanə/	0
+OLD-0931	A1	2530	die Pflaume	/diː pflˈaʊmə/	/ˈp͡flaʊ̯mə/	0
+OLD-0932	A2	2634	die Pflege	/diː pflˈeːɡə/	/ˈp͡fleːɡə/	0
+OLD-0933	A2	2634	die Pinnwand	/diː pˈɪnvant/	/ˈpɪnˌvant/	0
+OLD-0934	A2	2634	die Portion	/diː pˌɔɾtsɪˈoːn/	/pɔʁˈt͡si̯oːn/	1
+OLD-0935	B1	2745	die Position	/diː pˌoːziːtsɪˈoːn/	/poziˈt͡si̯oːn/	3
+OLD-0936	A1	2531	die Post	/diː pˈɔst/	/poːst/, /pɔst/	0
+OLD-0937	A1	2531	die Postleitzahl	/diː pˈɔstlaɪtsˌɑːl/	/ˈpɔstlaɪ̯tˌt͡saːl/	1
+OLD-0938	A2	2634	die Praxis	/diː pɾˈaksɪs/	/ˈpʁaksɪs/	0
+OLD-0940	B1	2745	die Priorität	/diː pɾˌɪoːriːtˈɛːt/	/pʁioʁiˈtɛːt/	3
+OLD-0942	B1	2745	die Qualifikation	/diː kvˌɑliːfˌiːkatsɪˈoːn/	/kvalifikaˈt͡si̯oːn/	3
+OLD-0943	A2	2634	die Qualität	/diː kvˌɑːliːtˈɛːt/	/ˌkvaliˈtɛːt/	2
+OLD-0944	B1	2745	die Qualitätskontrolle	/diː kvˈɑliːtˌɛtskɔntɾˌɔlə/	/kvaliˈtɛːt͡skɔnˌtʁɔlə/	2
+OLD-0945	A2	2635	die Quittung	/diː kvˈɪtʊŋ/	/ˈkvɪtʊŋ/	0
+OLD-0946	A2	2635	die Rate	/diː rˈɑːtə/	/ˈʁaːtə/	0
+OLD-0947	B1	2745	die Ratenzahlung	/diː rˈɑtəntsˌɑːlʊŋ/	/ˈʁaːtn̩ˌt͡saːlʊŋ/	2
+OLD-0948	A2	2635	die Raumtemperatur	/diː rˈaʊmtɛmpˌeːratˌuːɾ/	/ˈʁaʊ̯mtɛmpəʁaˌtuːɐ̯/	3
+OLD-0949	A1	2531	die Rechnung	/diː rˈɛçnʊŋ/	/ˈʁɛçnʊŋ/	0
+OLD-0951	A1	2531	die Regel	/diː rˈeːɡəl/	/ˈʁeːɡl̩/	1
+OLD-0952	A2	2635	die Reihenfolge	/diː rˈaɪhənfˌɔlɡə/	/ˈʁaɪ̯ənˌfɔlɡə/	1
+OLD-0954	B1	2746	die Reklamation	/diː rˌɛklamˌatsɪˈoːn/	/ʁeklamaˈt͡si̯oːn/	2
+OLD-0956	B1	2746	die Reparatur	/diː rˈeːparˌɑtuːɾ/	/ʁepaʁaˈtuːɐ̯/	2
+OLD-0957	A1	2531	die Reservierung	/diː rˌeːzɛɾvˈiːrʊŋ/	/ʁezɛʁˈviːʁʊŋ/	1
+OLD-0958	A2	2635	die Rezeption	/diː rˌeːtsɛptsɪˈoːn/	/ˌʁet͡sɛpˈt͡si̯oːn/	2
+OLD-0959	A1	2531	die Richtung	/diː rˈɪçtʊŋ/	/ˈʁɪçtʊŋ/	0
+OLD-0960	A1	2531	die Ruhe	/diː rˈuːə/	/ˈʁuːə/	0
+OLD-0961	A2	2635	die Ruhezeit	/diː rˈuːeːtsˌaɪt/	/ˈʁuːəˌt͡saɪ̯t/	2
+OLD-0963	B1	2746	die Rückerstattung	/diː rˈʏkɜstˌatʊŋ/	/ˈʁʏkʔɛɐ̯ˌʃtatʊŋ/	3
+OLD-0964	A2	2635	die Rückfahrt	/diː rˈʏkfɑːɾt/	/ˈʁʏkˌfaːɐ̯t/	1
+OLD-0965	B1	2746	die Rückfrage	/diː rˈʏkfrɑːɡə/	/ˈʁʏkˌfʁaːɡə/	0
+OLD-0966	B1	2747	die Rückgabe	/diː rˈʏkɡɑːbə/	/ˈʁʏkˌɡaːbə/	0
+OLD-0967	A2	2635	die Rückmeldung	/diː rˈʏkməldˌʊŋ/	/ˈʁʏkˌmɛldʊŋ/	1
+OLD-0968	B1	2747	die Rücksendung	/diː rˈʏkzəndˌʊŋ/	/ˈʁʏkˌzɛndʊŋ/	1
+OLD-0969	B1	2747	die Rücksicht	/diː rˈʏksɪçt/	/ˈʁʏkˌzɪçt/	1
+OLD-0970	B1	2747	die Rücksichtnahme	/diː rˈʏksɪçtnˌɑːmə/	/ˈʁʏkzɪçtˌnaːmə/	1
+OLD-0971	B1	2747	die Rücksprache	/diː rˈʏkʃpɾɑːxə/	/ˈʁʏkˌʃpʁaːxə/	0
+OLD-0972	B1	2747	die Sachbearbeiterin	/diː zˈaxbeːˌaɾbaɪtərˌɪn/	/ˈzaxbəˌʔaʁbaɪ̯təʁɪn/	2
+OLD-0973	B1	2747	die Sachlage	/diː zˈaxlɑːɡə/	/ˈzaxˌlaːɡə/	0
+OLD-0974	A1	2531	die Sahne	/diː zˈɑːnə/	/ˈzaːnə/	0
+OLD-0975	A2	2636	die Salbe	/diː zˈalbə/	/ˈzalbə/	0
+OLD-0976	B1	2747	die Sammelstelle	/diː zˈaməlʃtˌɛlə/	/ˈzaml̩ˌʃtɛlə/	1
+OLD-0977	A1	2532	die Schachtel	/diː ʃˈaxtəl/	/ˈʃaxtl̩/	1
+OLD-0981	A1	2532	die Schere	/diː ʃˈeːrə/	/ˈʃeːʁə/	0
+OLD-0982	A2	2636	die Schicht	/diː ʃˈɪçt/	/ʃɪçt/	0
+OLD-0983	B1	2748	die Schichtarbeit	/diː ʃˈɪçtaɾbˌaɪt/	/ˈʃɪçtʔaʁˌbaɪ̯t/	1
+OLD-0984	B1	2748	die Schlüsselübergabe	/diː ʃlˈʏsəlˌyːbɜɡˌɑːbə/	/ˈʃlʏsl̩ʔyːbɐˌɡaːbə/	2
+OLD-0985	A1	2532	die Schmerzen	/diː ʃmˈɛɾtsən/	/ˈʃmɛʁt͡sn̩/	1
+OLD-0986	A2	2636	die Schnur	/diː ʃnˈuːɾ/	/ʃnuːɐ̯/	1
+OLD-0987	A2	2636	die Schraube	/diː ʃrˈaʊbə/	/ˈʃʁaʊ̯bə/	0
+OLD-0988	A2	2636	die Schreibtischlampe	/diː ʃrˈaɪptɪʃlˌampə/	/ˈʃʁaɪ̯ptɪʃˌlampə/	0
+OLD-0989	A2	2636	die Schublade	/diː ʃˈʊblɑːdə/	/ˈʃuːpˌlaːdə/	3
+OLD-0990	A1	2532	die Schulter	/diː ʃˈuːltɜ/	/ˈʃʊltɐ/	2
+OLD-0991	B1	2748	die Schweigepflicht	/diː ʃvˈaɪɡɛpflˌɪçt/	/ˈʃvaɪ̯ɡəˌp͡flɪçt/	1
+OLD-0992	A2	2636	die Schwellung	/diː ʃvˈɛlʊŋ/	/ˈʃvɛlʊŋ/	0
+OLD-0993	A1	2532	die Schwester	/diː ʃvˈɛstɜ/	/ˈʃvɛstɐ/	0
+OLD-0994	A2	2636	die Schwierigkeit	/diː ʃvˈiːrɪçkˌaɪt/	/ˈʃviːʁɪkkaɪ̯t/, /ˈʃviːʁɪçkaɪ̯t/	0
+OLD-0995	B1	2748	die Schwäche	/diː ʃvˈɛçə/	/ˈʃvɛçə/	0
+OLD-0996	A2	2637	die Schürze	/diː ʃˈʏɾtsə/	/ˈʃʏʁt͡sə/	0
+OLD-0997	A1	2532	die Schüssel	/diː ʃˈʏsəl/	/ˈʃʏsl̩/	1
+OLD-0998	A1	2532	die Seife	/diː zˈaɪfə/	/ˈzaɪ̯fə/	0
+OLD-0999	A2	2637	die Seitenstraße	/diː zˈaɪtənstɾˌɑːsə/	/ˈzaɪ̯tn̩ˌʃtʁaːsə/	2
+OLD-1000	B1	2748	die Selbstständigkeit	/diː zˈɛlpstʃtˌɛndɪçkˌaɪt/	/ˈzɛlpstˌʃtɛndɪkkaɪ̯t/, /ˈzɛlpstˌʃtɛndɪçkaɪ̯t/	0
+OLD-1001	A2	2637	die Sendung	/diː zˈɛndʊŋ/	/ˈzɛndʊŋ/	0
+OLD-1003	B1	2749	die Sendungsverfolgung	/diː zˈɛndʊŋsfɜfˌɔlɡʊŋ/	/ˈzɛndʊŋsfɛɐ̯ˌfɔlɡʊŋ/	1
+OLD-1005	A1	2532	die Serviette	/diː zˈɛɾviːtə/	/zɛʁˈvi̯ɛtə/	1
+OLD-1006	B1	2749	die Sicherheitskontrolle	/diː zˈɪçɜhˌaɪtskɔntɾˌɔlə/	/ˈzɪçɐhaɪ̯t͡skɔnˌtʁɔlə/	0
+OLD-1007	A2	2637	die Sicherung	/diː zˈɪçərˌʊŋ/	/ˈzɪçəʁʊŋ/	0
+OLD-1009	A1	2533	die Socke	/diː zˈɔkə/	/ˈzɔkə/	0
+OLD-1010	A1	2533	die Sonne	/diː zˈɔnə/	/ˈzɔnə/	0
+OLD-1011	B1	2749	die Sorge	/diː zˈɔɾɡə/	/ˈzɔʁɡə/	0
+OLD-1012	B1	2749	die Sorgfalt	/diː zˈɔɾkfalt/	/ˈzɔʁkfalt/	0
+OLD-1013	A2	2637	die Soße	/diː zˈoːsə/	/ˈzoːsə/	0
+OLD-1014	A1	2533	die Speisekarte	/diː ʃpˈaɪzeːkˌaɾtə/	/ˈʃpaɪ̯zəˌkaʁtə/	2
+OLD-1015	B1	2749	die Sperre	/diː ʃpˈɛrə/	/ˈʃpɛʁə/	0
+OLD-1016	A2	2637	die Sprechstunde	/diː ʃpɾˈɛkstʊndə/	/ˈʃpʁɛçˌʃtʊndə/	2
+OLD-1017	A2	2638	die Spur	/diː ʃpˈuːɾ/	/ʃpuːɐ̯/	1
+OLD-1018	A2	2638	die Spätschicht	/diː ʃpˈɛtʃɪçt/	/ˈʃpɛːtˌʃɪçt/	1
+OLD-1019	A2	2638	die Spüle	/diː ʃpˈyːlə/	/ˈʃpyːlə/	0
+OLD-1020	B1	2749	die Staatsangehörigkeit	/diː ʃtˈɑːtzaŋˌeːøːrˌɪçkaɪt/	/ˈʃtaːt͡sʔanɡəˌhøːʁɪkkaɪ̯t/, /ˈʃtaːt͡sʔanɡəˌhøːʁɪçkaɪ̯t/	6
+OLD-1021	A1	2533	die Stadt	/diː ʃtˈat/	/ʃtat/	0
+OLD-1022	A2	2638	die Steckdose	/diː ʃtˈɛkdoːzə/	/ˈʃtɛkˌdoːzə/	0
+OLD-1024	B1	2749	die Stellungnahme	/diː ʃtˈɛlʊŋnˌɑːmə/	/ˈʃtɛlʊŋˌnaːmə/	0
+OLD-1025	B1	2750	die Stichprobe	/diː ʃtˈɪçpɾoːbə/	/ˈʃtɪçˌpʁoːbə/	0
+OLD-1027	A1	2533	die Straße	/diː ʃtɾˈɑːsə/	/ˈʃtʁaːsə/	0
+OLD-1028	A1	2533	die Straßenbahn	/diː ʃtɾˈɑsənbˌɑːn/	/ˈʃtʁaːsn̩ˌbaːn/	2
+OLD-1029	A2	2638	die Strecke	/diː ʃtɾˈɛkə/	/ˈʃtʁɛkə/	0
+OLD-1030	B1	2750	die Stromrechnung	/diː ʃtɾˈɔmrɛçnˌʊŋ/	/ˈʃtʁoːmˌʁɛçnʊŋ/	2
+OLD-1031	A1	2533	die Stunde	/diː ʃtˈʊndə/	/ˈʃtʊndə/	0
+OLD-1032	B1	2750	die Stärke	/diː ʃtˈɛɾkə/	/ˈʃtɛʁkə/	0
+OLD-1033	A2	2638	die Störung	/diː ʃtˈøːrʊŋ/	/ˈʃtøːʁʊŋ/	0
+OLD-1035	B1	2750	die Stückzahl	/diː ʃtˈʏktsɑːl/	/ˈʃtʏkˌt͡saːl/	0
+OLD-1036	A1	2533	die Suppe	/diː zˈʊpə/	/ˈzʊpə/	0
+OLD-1037	A2	2638	die Tablette	/diː tˈablɛtə/	/taˈblɛtə/	0
+OLD-1038	A2	2639	die Tageskarte	/diː tˈɑɡɛskˌaɾtə/	/ˈtaːɡəsˌkaʁtə/	2
+OLD-1039	B1	2750	die Tagesordnung	/diː tˈɑɡeːzˌɔɾdnʊŋ/	/ˈtaːɡəsˌʔɔʁdnʊŋ/	4
+OLD-1040	A1	2534	die Tasche	/diː tˈaʃə/	/ˈtaʃə/	0
+OLD-1041	A1	2534	die Tasse	/diː tˈasə/	/ˈtasə/	0
+OLD-1042	A2	2639	die Tastatur	/diː tˈastatˌuːɾ/	/tastaˈtuːɐ̯/	1
+OLD-1043	B1	2750	die Tatsache	/diː tˈatzaxə/	/ˈtaːtˌzaxə/	1
+OLD-1044	B1	2751	die Teilnahme	/diː tˈaɪlnɑːmə/	/ˈtaɪ̯lˌnaːmə/	0
+OLD-1045	A2	2639	die Teilnehmerin	/diː tˈaɪlneːmərˌɪn/	/ˈtaɪ̯lˌneːməʁɪn/	0
+OLD-1046	A2	2639	die Temperatur	/diː tˈɛmpeːrˌɑtuːɾ/	/tɛmpəʁaˈtuːɐ̯/	3
+OLD-1047	A2	2639	die Terrasse	/diː tˈɛrasə/	/tɛˈʁasə/	0
+OLD-1048	A1	2534	die Tochter	/diː tˈɔxtɜ/	/ˈtɔxtɐ/	0
+OLD-1049	A1	2534	die Tomate	/diː toːmˈɑːtə/	/toˈmaːtə/	1
+OLD-1050	A2	2639	die Tonne	/diː tˈɔnə/	/ˈtɔnə/	0
+OLD-1051	A1	2534	die Traube	/diː tɾˈaʊbə/	/ˈtʁaʊ̯bə/	0
+OLD-1052	A1	2534	die Treppe	/diː tɾˈɛpə/	/ˈtʁɛpə/	0
+OLD-1054	A2	2639	die Tropfen	/diː tɾˈɔpfən/	/ˈtʁɔp͡fn̩/	1
+OLD-1055	A1	2534	die Tür	/diː tˈyːɾ/	/tyːɐ̯/	1
+OLD-1056	A1	2534	die Türkei	/diː tʏɾkˈaɪ/	/tʏʁˈkaɪ̯/	0
+OLD-1057	A1	2535	die Türklingel	/diː tˈʏɾklɪŋəl/	/ˈtyːɐ̯ˌklɪŋl̩/	4
+OLD-1058	A1	2535	die Tüte	/diː tˈyːtə/	/ˈtyːtə/	0
+OLD-1059	A1	2535	die U-Bahn	/diː ˈuːbˈɑːn/	/ˈuːˌbaːn/	0
+OLD-1061	A1	2535	die Uhrzeit	/diː ˈuːɾtsaɪt/	/ˈuːɐ̯ˌt͡saɪ̯t/	1
+OLD-1062	A2	2640	die Umkleidekabine	/diː ʊmklˈaɪdeːkˌɑbɪnə/	/ˈʊmklaɪ̯dəkaˌbiːnə/	4
+OLD-1063	A2	2640	die Umleitung	/diː ʊmlˈaɪtˌʊŋ/	/ˈʊmˌlaɪ̯tʊŋ/	0
+OLD-1065	B1	2751	die Umsetzung	/diː ʊmzˈɛtsʊŋ/	/ˈʊmˌzɛt͡sʊŋ/	0
+OLD-1067	B1	2751	die Unklarheit	/diː ˈʊnklˌaɾhaɪt/	/ˈʊnˌklaːɐ̯haɪ̯t/	2
+OLD-1068	B1	2751	die Unsicherheit	/diː ˈʊnzˌɪçɜhˌaɪt/	/ˈʊnˌzɪçɐhaɪ̯t/	0
+OLD-1069	B1	2751	die Unstimmigkeit	/diː ˈʊnʃtˌɪmɪçkˌaɪt/	/ˈʊnʃtɪmɪkkaɪ̯t/, /ˈʊnʃtɪmɪçkaɪ̯t/	0
+OLD-1070	B1	2751	die Unterbrechung	/diː ˌʊntɜbɾˈɛçʊŋ/	/ˌʊntɐˈbʁɛçʊŋ/	0
+OLD-1071	A2	2640	die Unterkunft	/diː ˌʊntɜkˈʊnft/	/ˈʊntɐˌkʊnft/	0
+OLD-1072	B1	2751	die Unterlage	/diː ˌʊntɜlˈɑːɡə/	/ˈʊntɐˌlaːɡə/	0
+OLD-1073	A2	2640	die Unterlagen	/diː ˌʊntɜlˈɑːɡən/	/ˈʊntɐlaːɡn̩/	1
+OLD-1074	A1	2535	die Unterschrift	/diː ˌʊntɜʃrˈɪft/	/ˈʊntɐˌʃʁɪft/	0
+OLD-1076	B1	2752	die Unterstützung	/diː ˌʊntɜʃtˈʏtsʊŋ/	/ʊntɐˈʃtʏt͡sʊŋ/	0
+OLD-1077	A2	2640	die Untersuchung	/diː ˌʊntɜzˈuːxʊŋ/	/ʊntɐˈzuːxʊŋ/	0
+OLD-1078	A2	2640	die Untertasse	/diː ˌʊntɜtˈasə/	/ˈʊntɐˌtasə/	0
+OLD-1079	B1	2752	die Unverträglichkeit	/diː ˈʊnfɛɾtɾˌɛːklɪçkˌaɪt/	/ˈʊnfɛɐ̯ˌtʁɛːklɪçkaɪ̯t/	1
+OLD-1080	B1	2752	die Ursache	/diː ˈʊɐzaxə/	/ˈuːɐ̯ˌzaxə/	2
+OLD-1081	B1	2752	die Verabredung	/diː fɛɾˈapɾˌeːdʊŋ/	/fɛɐ̯ˈʔapʁeːdʊŋ/	2
+OLD-1082	B1	2752	die Verantwortung	/diː fɛɾˈantvɔɾtˌʊŋ/	/fɛɐ̯ˈʔantvɔʁtʊŋ/	2
+OLD-1083	B1	2752	die Verbesserung	/diː fɛɾbˈɛsərˌʊŋ/	/fɛɐ̯ˈbɛsəʁʊŋ/	1
+OLD-1084	B1	2752	die Verbindlichkeit	/diː fɛɾbˈɪntlɪçkˌaɪt/	/fɛɐ̯ˈbɪntlɪçkaɪ̯t/	1
+OLD-1085	A1	2535	die Verbindung	/diː fɛɾbˈɪndʊŋ/	/fɛɐ̯ˈbɪndʊŋ/	1
+OLD-1088	B1	2753	die Vereinbarkeit	/diː fɛɾˈaɪnbˌaɾkaɪt/	/fɛɐ̯ˈʔaɪ̯nbaːɐ̯kaɪ̯t/	4
+OLD-1089	B1	2753	die Vereinbarung	/diː fɛɾˈaɪnbˌɑrʊŋ/	/fɛɐ̯ˈʔaɪ̯nbaːʁʊŋ/	3
+OLD-1090	B1	2753	die Verfügbarkeit	/diː fɛɾfˈʏɡbaɾkˌaɪt/	/fɛɐ̯ˈfyːkbaːɐ̯kaɪ̯t/	6
+OLD-1092	A2	2641	die Verletzung	/diː fɛɾlˈɛtsʊŋ/	/fɛɐ̯ˈlɛt͡sʊŋ/	1
+OLD-1094	A2	2641	die Verlängerung	/diː fɛɾlˈɛŋərˌʊŋ/	/fɛɐ̯ˈlɛŋəʁʊŋ/	1
+OLD-1095	A2	2641	die Vermieterin	/diː fɛɾmˈiːtərˌɪn/	/fɛɐ̯ˈmiːtəʁɪn/	1
+OLD-1096	B1	2753	die Vermutung	/diː fɛɾmˈuːtʊŋ/	/fɛɐ̯ˈmuːtʊŋ/	1
+OLD-1097	A2	2641	die Verpackung	/diː fɛɾpˈakʊŋ/	/fɛɐ̯ˈpakʊŋ/	1
+OLD-1099	A2	2641	die Versammlung	/diː fɛɾzˈamlʊŋ/	/fɛɐ̯ˈzamlʊŋ/	1
+OLD-1101	A2	2641	die Verspätung	/diː fɛɾʃpˈɛːtʊŋ/	/fɛɐ̯ˈʃpɛːtʊŋ/	1
+OLD-1103	B1	2754	die Vertragspartei	/diː fɛɾtɾˈakspaɾtˌaɪ/	/fɛɐ̯ˈtʁaːkspaʁˌtaɪ̯/	2
+OLD-1104	B1	2754	die Vertretung	/diː fɛɾtɾˈeːtʊŋ/	/ˌfɛɐ̯ˈtʁeːtʊŋ/	1
+OLD-1105	B1	2754	die Verträglichkeit	/diː fɛɾtɾˈɛːklɪçkˌaɪt/	/fɛɐ̯ˈtʁɛːklɪçkaɪ̯t/	1
+OLD-1106	B1	2754	die Verwechslung	/diː fɛɾvˈɛkslʊŋ/	/fɛɐ̯ˈvɛkslʊŋ/	1
+OLD-1107	B1	2754	die Verzögerung	/diː fɛɾtsˈøːɡərˌʊŋ/	/fɛɐ̯ˈt͡søːɡəʁʊŋ/	1
+OLD-1108	B1	2754	die Vollmacht	/diː fˈɔlmˌaxt/	/ˈfɔlmaxt/	0
+OLD-1109	B1	2754	die Voraussetzung	/diː foːrˈaʊszˌɛtsʊŋ/	/foˈʁaʊ̯szɛt͡sʊŋ/	1
+OLD-1111	B1	2755	die Vorgehensweise	/diː fˈoːɾɡˌeːənsvˌaɪzə/	/ˈfoːɐ̯ɡeːənsˌvaɪ̯zə/	1
+OLD-1112	A2	2642	die Vorhersage	/diː foːɾhˈeːɾzˌɑːɡə/	/foːɐ̯ˈheːɐ̯ˌzaːɡə/	2
+OLD-1113	B1	2755	die Vorkehrung	/diː fˈoːɾkˌeːrʊŋ/	/ˈfoːɐ̯ˌkeːʁʊŋ/	1
+OLD-1114	B1	2755	die Vorlage	/diː fˈoːɾlˌɑːɡə/	/ˈfoːɐ̯ˌlaːɡə/	1
+OLD-1116	B1	2755	die Vorsorge	/diː fˈoːɾzˌɔɾɡə/	/ˈfoːɐ̯ˌzɔʁɡə/	1
+OLD-1117	A2	2642	die Vorspeise	/diː fˈoːɾʃpˌaɪzə/	/ˈfoːɐ̯ˌʃpaɪ̯zə/	1
+OLD-1118	A1	2535	die Waage	/diː vˈɑːɡə/	/ˈvaːɡə/	0
+OLD-1120	B1	2755	die Wahrscheinlichkeit	/diː vˈɑːɾʃaɪnlˌɪçkaɪt/	/vaːɐ̯ˈʃaɪ̯nlɪçkaɪ̯t/	1
+OLD-1121	A1	2536	die Wand	/diː vˈant/	/vant/	0
+OLD-1122	B1	2755	die Warmmiete	/diː vˈaɾmiːtə/	/ˈvaʁmˌmiːtə/	1
+OLD-1124	A2	2642	die Warteschlange	/diː vˈaɾtɛʃlˌaŋə/	/ˈvaʁtəˌʃlaŋə/	1
+OLD-1125	A2	2642	die Wartezeit	/diː vˈaɾteːtsˌaɪt/	/ˈvaʁtəˌt͡saɪ̯t/	2
+OLD-1126	A2	2642	die Waschmaschine	/diː vˈaʃmˌaʃɪnə/	/ˈvaʃmaˌʃiːnə/	2
+OLD-1127	A2	2642	die Wasserleitung	/diː vˈasɜlˌaɪtˌʊŋ/	/ˈvasɐlaɪ̯tʊŋ/	0
+OLD-1128	B1	2756	die Wechselwirkung	/diː vˈɛksəlvˌɪɾkʊŋ/	/ˈvɛksl̩ˌvɪʁkʊŋ/	1
+OLD-1129	B1	2756	die Weiterbildung	/diː vˈaɪtɜbˌɪldʊŋ/	/ˈvaɪ̯tɐˌbɪldʊŋ/	0
+OLD-1130	A2	2642	die Weiterfahrt	/diː vˈaɪtɜfˌɑːɾt/	/ˈvaɪ̯tɐˌfaːɐ̯t/	1
+OLD-1131	A2	2643	die Werkstatt	/diː vˈɛɾkstat/	/ˈvɛʁkˌʃtat/	1
+OLD-1132	A2	2643	die Werkzeugkiste	/diː vˌɛɾktsɔʏkkˈɪstə/	/ˈvɛʁkt͡sɔɪ̯kˌkɪstə/	0
+OLD-1134	B1	2756	die Wetterbedingungen	/diː vˈɛtɜbˌeːdɪŋˌʊŋən/	/ˈvɛtɐbəˌdɪŋʊŋən/	2
+OLD-1135	A2	2643	die Wettervorhersage	/diː vˈɛtɛɾfˌoːɾhɜzˌɑːɡə/	/ˈvɛtɐfoːɐ̯ˌheːɐ̯zaːɡə/	5
+OLD-1137	B1	2756	die Wohnfläche	/diː vˈoːnflɛçə/	/ˈvoːnˌflɛçə/	0
+OLD-1138	A2	2643	die Wohngegend	/diː vˈoːŋeːɡənt/	/ˈvoːnˌɡeːɡn̩t/	3
+OLD-1139	A1	2536	die Wohnung	/diː vˈoːnʊŋ/	/ˈvoːnʊŋ/	0
+OLD-1142	A1	2536	die Wolke	/diː vˈɔlkə/	/ˈvɔlkə/	0
+OLD-1143	A2	2643	die Wunde	/diː vˈʊndə/	/ˈvʊndə/	0
+OLD-1144	A2	2643	die Wäscheklammer	/diː vˈɛʃɛklˌamɜ/	/ˈvɛʃəˌklamɐ/	1
+OLD-1145	A2	2643	die Wäscheleine	/diː vˈɛʃəlˌaɪnə/	/ˈvɛʃəˌlaɪ̯nə/	0
+OLD-1146	B1	2757	die Zahlungsfrist	/diː tsˌɑːlʊŋsfrˈɪst/	/ˈt͡saːlʊŋsˌfʁɪst/	0
+OLD-1147	A1	2536	die Zahnbürste	/diː ˈtsaːnbʏʁstə/	/ˈt͡saːnˌbʏʁstə/	0
+OLD-1148	A1	2536	die Zahnpasta	/diː tsɑːnpˈastɑː/	/ˈt͡saːnˌpasta/	1
+OLD-1149	A1	2536	die Zahnärztin	/diː tsˈɑːnɛɾtstˌɪn/	/ˈt͡saːnˌʔɛːɐ̯t͡stɪn/	3
+OLD-1150	A2	2643	die Zange	/diː tsˈaŋə/	/ˈt͡saŋə/	0
+OLD-1151	A1	2536	die Zeit	/diː tsˈaɪt/	/t͡saɪ̯t/	0
+OLD-1153	B1	2757	die Zimmerausstattung	/diː tsˈɪmeːrˌaʊsʃtatˌʊŋ/	/ˈt͡sɪmɐˌʔaʊ̯sʃtatʊŋ/	3
+OLD-1154	A2	2644	die Zimmernummer	/diː tsˈɪmɜnˌʊmɜ/	/ˈt͡sɪmɐˌnʊmɐ/	0
+OLD-1155	A2	2644	die Zimmerpflanze	/diː tsˈɪmɜpflˌantsə/	/ˈt͡sɪmɐˌp͡flant͡sə/	0
+OLD-1156	A1	2536	die Zitrone	/diː tsɪtɾˈonə/	/t͡siˈtʁoːnə/	2
+OLD-1157	B1	2757	die Zubereitung	/diː tsuːbərˈaɪtʊŋ/	/ˈt͡suːbəˌʁaɪ̯tʊŋ/	0
+OLD-1159	B1	2757	die Zusage	/diː tsuːzˈɑːɡə/	/ˈt͡suːˌzaːɡə/	0
+OLD-1160	B1	2757	die Zusammenfassung		/t͡suˈzamənˌfasʊŋ/	13
+OLD-1161	B1	2757	die Zusammensetzung	/diː tsuːzˈamənzˌɛtsʊŋ/	/t͡suˈzamənˌzɛt͡sʊŋ/	1
+OLD-1163	B1	2758	die Zustellung	/diː tsuːʃtˈɛlʊŋ/	/ˈt͡suːˌʃtɛlʊŋ/	0
+OLD-1164	B1	2758	die Zustimmung	/diː tsuːʃtˈɪmʊŋ/	/ˈt͡suːʃtɪmʊŋ/	0
+OLD-1165	B1	2758	die Zuständigkeit	/diː tsuːʃtˈɛndɪçkˌaɪt/	/ˈt͡suːˌʃtɛndɪkkaɪ̯t/, /ˈt͡suːˌʃtɛndɪçkaɪ̯t/	0
+OLD-1166	A2	2644	die Zutat	/diː tsuːtˈɑːt/	/ˈt͡suːtaːt/	0
+OLD-1168	B1	2758	die Zuverlässigkeit	/diː tsuːfɛɾlˈɛsɪçkˌaɪt/	/ˈt͡suːfɛɐ̯ˌlɛsɪkkaɪ̯t/, /ˈt͡suːfɛɐ̯ˌlɛsɪçkaɪ̯t/	1
+OLD-1169	A1	2537	die Zwiebel	/diː tsvˈiːbəl/	/ˈt͡sviːbl̩/	1
+OLD-1170	B1	2758	die Zwischenlandung	/diː tsvˈɪʃənlˌandʊŋ/	/ˈt͡svɪʃn̩ˌlandʊŋ/	1
+OLD-1171	B1	2758	die Zwischenlösung	/diː tsvˈɪʃənlˌøːzʊŋ/	/ˈt͡svɪʃn̩ˌløːzʊŋ/	1
+OLD-1173	B1	2759	die Änderung	/diː ˈɛndərˌʊŋ/	/ˈɛndəʁʊŋ/	0
+OLD-1174	A1	2537	die Ärztin	/diː ˈɛɾtstɪn/	/ˈɛːɐ̯t͡stɪn/	2
+OLD-1175	A2	2644	die Öffnungszeit	/diː ˈœfnʊŋstsˌaɪt/	/ˈœfnʊŋsˌt͡saɪ̯t/	0
+OLD-1176	A2	2644	die Übelkeit	/diː ˈyːbəlkˌaɪt/	/ˈyːbl̩kaɪ̯t/	1
+OLD-1177	B1	2759	die Übereinstimmung	/diː ˌyːbɜˈaɪnʃtˌɪmʊŋ/	/yːbɐˈʔaɪ̯nʃtɪmʊŋ/	1
+OLD-1178	B1	2759	die Überforderung	/diː ˌyːbɜfˈɔɾdərˌʊŋ/	/ˌyːbɐˈfɔʁdəʁʊŋ/	0
+OLD-1179	B1	2759	die Übergabe	/diː ˌyːbɜɡˈɑːbə/	/ˈyːbɐˌɡaːbə/	0
+OLD-1181	A1	2537	die Übernachtung	/diː ˌyːbɜnˈaxtʊŋ/	/ˌyːbɐˈnaxtʊŋ/	0
+OLD-1182	A2	2644	die Überstunde	/diː ˌyːbɜʃtˈʊndə/	/ˈyːbɐˌʃtʊndə/	0
+OLD-1183	A2	2644	die Überweisung	/diː ˌyːbɜvˈaɪzʊŋ/	/ˌyːbɐˈvaɪ̯zʊŋ/	0
+OLD-1184	A1	2537	draußen	/dɾˈaʊsən/	/ˈdʁaʊ̯sn̩/	1
+OLD-1185	A1	2537	drinnen	/dɾˈɪnən/	/ˈdʁɪnən/	0
+OLD-1186	A1	2537	drücken	/dɾˈʏkən/	/ˈdʁʏkn̩/	1
+OLD-1187	A1	2537	du	/duː/	/duː/	0
+OLD-1188	B1	2759	durcheinanderbringen	/dˈʊɐçaɪnˌandɜbɾˌɪŋən/	/dʊʁçʔaɪ̯ˈnandɐˌbʁɪŋən/	2
+OLD-1189	A2	2645	durchlüften	/dˈʊɐçlˌʏftən/	/ˈdʊʁçˌlʏftn̩/, /ˌdʊʁçˈlʏftn̩/	2
+OLD-1190	A1	2538	duschen	/dˈuːʃən/	/ˈduːʃn̩/, /ˈdʊʃn̩/	1
+OLD-1191	A1	2538	dürfen	/dˈʏɾfən/	/ˈdʏʁfn̩/	1
+OLD-1192	B1	2759	eindeutig	/ˈaɪndˌɔʏtɪç/	/ˈaɪ̯nˌdɔɪ̯tɪk/, /ˈaɪ̯nˌdɔɪ̯tɪç/	0
+OLD-1196	A1	2538	eingeben	/ˈaɪnɡˌeːbən/	/ˈaɪ̯nˌɡeːbm̩/, /ˈaɪ̯nˌɡeːbn̩/	1
+OLD-1197	B1	2760	einhalten	/ˈaɪnhˌaltən/	/ˈaɪ̯nˌhaltn̩/	1
+OLD-1198	A2	2645	einnehmen	/ˈaɪnnˌeːmən/	/ˈaɪ̯nˌneːmən/	0
+OLD-1199	A2	2645	einpacken	/ˈaɪnpˌakən/	/ˈaɪ̯nˌpakn̩/	1
+OLD-1200	A2	2645	einplanen	/ˈaɪnplˌɑːnən/	/ˈaɪ̯nˌplaːnən/	0
+OLD-1201	B1	2760	einreichen	/ˈaɪnrˌaɪçən/	/ˈaɪ̯nˌʁaɪ̯çn̩/	1
+OLD-1202	A2	2645	einrichten	/ˈaɪnrˌɪçtən/	/ˈaɪ̯nˌʁɪçtn̩/	1
+OLD-1203	A2	2645	einräumen	/ˈaɪnrˌɔʏmən/	/ˈaɪ̯nˌʁɔɪ̯mən/	0
+OLD-1204	A2	2645	einscannen	/ˈaɪnskˌanən/	/ˈaɪ̯nˌskɛnən/	1
+OLD-1205	A1	2538	einschalten	/ˈaɪnʃˌaltən/	/ˈaɪ̯nˌʃaltn̩/, /ˈaɪ̯nˌʃaːltn̩/	1
+OLD-1206	B1	2760	einschränken	/ˈaɪnʃrˌɛŋkən/	/ˈaɪ̯nˌʃʁɛŋkn̩/	1
+OLD-1207	B1	2760	einschätzen	/ˈaɪnʃˌɛtsən/	/ˈaɪ̯nˌʃɛt͡sn̩/	1
+OLD-1208	A2	2645	einspringen	/ˈaɪnʃpɾˌɪŋən/	/ˈaɪ̯nˌʃpʁɪŋən/	0
+OLD-1209	A1	2538	einsteigen	/ˈaɪnʃtˌaɪɡən/	/ˈaɪ̯nˌʃtaɪ̯ɡn̩/	1
+OLD-1210	B1	2760	einvernehmlich	/ˈaɪnfɛɾnˌeːmlɪç/	/ˈaɪ̯nfɛɐ̯ˌneːmlɪç/	1
+OLD-1211	B1	2760	einwenden	/ˈaɪnvəndən/	/ˈaɪ̯nˌvɛndn̩/	2
+OLD-1212	A2	2646	einzahlen	/ˈaɪntsˌɑːlən/	/ˈaɪ̯nˌt͡saːlən/	0
+OLD-1213	A2	2646	einziehen	/ˈaɪntsˌiːən/	/ˈaɪ̯nˌt͡siːən/	0
+OLD-1214	A1	2538	enden	/ˈɛndən/	/ˈɛndn̩/	1
+OLD-1215	A2	2646	eng	/ˈɛŋ/	/ɛŋ/	0
+OLD-1217	B1	2761	entgegenkommen	/ɛntɡeːɡənkˈɔmən/	/ɛntˈɡeːɡn̩ˌkɔmən/, /ɛntˈɡeːɡŋ̩ˌkɔmən/	1
+OLD-1218	A2	2646	enthalten	/ɛnthˈaltən/	/ɛntˈhaltn̩/	1
+OLD-1219	B1	2761	entlasten	/ɛntlˈastən/	/ɛntˈlastn̩/	1
+OLD-1220	B1	2761	entsorgen	/ɛntzˈɔɾɡən/	/ɛntˈzɔʁɡn̩/	1
+OLD-1221	B1	2761	entwerten	/ɛntvˈɛɾtən/	/ɛntˈveːɐ̯tn̩/	4
+OLD-1222	B1	2761	erforderlich	/ɛɾfˈɔɾdɜlˌɪç/	/ɛɐ̯ˈfɔʁdɐlɪç/	1
+OLD-1223	A2	2646	ergänzen	/ɛɾɡˈɛntsən/	/ɛɐ̯ˈɡɛnt͡sn̩/	2
+OLD-1224	A2	2646	erklären	/ɛɾklˈɛːrən/	/ɛɐ̯ˈklɛːʁən/	1
+OLD-1225	A2	2647	erlauben	/ɛɾlˈaʊbən/	/ɛɐ̯ˈlaʊ̯bn̩/	2
+OLD-1226	B1	2761	erledigen	/ɛɾlˈeːdɪɡən/	/ɛɐ̯ˈleːdɪɡn̩/	2
+OLD-1227	B1	2761	erläutern	/ɛɾlˈɔʏtɜn/	/ɛɐ̯ˈlɔɪ̯tɐn/	1
+OLD-1228	A2	2647	erreichbar	/ɛɾrˈaɪçbɑːɾ/	/ɛɐ̯ˈʁaɪ̯çbaːɐ̯/	2
+OLD-1229	A2	2647	erreichen	/ɛɾrˈaɪçən/	/ɛɐ̯ˈʁaɪ̯çn̩/	2
+OLD-1230	B1	2761	erstatten	/ɛɾʃtˈatən/	/ɛɐ̯ˈʃtatn̩/	2
+OLD-1231	A2	2647	erzählen	/ɛɾtsˈɛːlən/	/ɛɐ̯ˈt͡sɛːlən/	1
+OLD-1232	A1	2538	eröffnen	/ɛɾˈœfnən/	/ɛɐ̯ˈʔœfnən/	2
+OLD-1234	A1	2539	essen	/ˈɛsən/	/ˈɛsn̩/	1
+OLD-1238	A2	2647	fallen	/fˈalən/	/ˈfalən/	0
+OLD-1240	A2	2647	falten	/fˈaltən/	/ˈfaltn̩/	1
+OLD-1241	A2	2647	fegen	/fˈeːɡən/	/ˈfeːɡn̩/	1
+OLD-1242	A2	2648	fehlen	/fˈeːlən/	/ˈfeːlən/	0
+OLD-1243	A1	2539	fertig	/fˈɛɾtɪç/	/ˈfɛʁtɪk/, /ˈfɛʁtɪç/	0
+OLD-1244	B1	2762	festhalten	/fˈɛsthˌaltən/	/ˈfɛstˌhaltn̩/	1
+OLD-1245	B1	2762	festlegen	/fˈɛstlˌeːɡən/	/ˈfɛstˌleːɡn̩/, /ˈfɛstˌleːɡŋ̩/	1
+OLD-1246	B1	2762	festschrauben	/fˈɛstʃrˌaʊbən/	/ˈfɛstˌʃʁaʊ̯bn̩/	1
+OLD-1247	B1	2762	feststellen	/fˈɛstʃtˌɛlən/	/ˈfɛstˌʃtɛlən/	0
+OLD-1248	A1	2539	finden	/fˈɪndən/	/ˈfɪndn̩/	1
+OLD-1249	B1	2762	fortsetzen	/fˈɔɾtzɛtsən/	/ˈfɔʁtˌzɛt͡sn̩/	1
+OLD-1250	A1	2539	frei	/frˈaɪ/	/fʁaɪ̯/	0
+OLD-1251	B1	2763	freischalten	/frˈaɪʃaltən/	/ˈfʁaɪ̯ˌʃaltn̩/	1
+OLD-1252	B1	2763	freiwillig	/frˈaɪvɪlˌɪç/	/ˈfʁaɪ̯ˌvɪlɪk/, /ˈfʁaɪ̯ˌvɪlɪç/	0
+OLD-1254	A1	2539	frisch	/frˈɪʃ/	/fʁɪʃ/	0
+OLD-1255	B1	2763	fristgerecht	/frˈɪstɡeːrˌɛçt/	/ˈfʁɪstɡəˌʁɛçt/	2
+OLD-1256	A1	2539	frühstücken	/frˈyːʃtʏkən/	/ˈfʁyːˌʃtʏkn̩/, /ˈfʁyːˌʃtʏkŋ̩/	1
+OLD-1257	A1	2539	funktionieren	/fˌʊŋktsɪˌoːnˈiːrən/	/fʊŋkt͡si̯oˈniːʁən/	2
+OLD-1258	B1	2763	fällig	/fˈɛlɪç/	/ˈfɛlɪk/, /ˈfɛlɪç/	0
+OLD-1259	A1	2540	für	/fˈyːɾ/	/fyːɐ̯/	1
+OLD-1261	B1	2763	garantieren	/ɡˌɑrantˈiːrən/	/ɡaʁanˈtiːʁən/	0
+OLD-1262	A2	2648	geeignet	/ɡəˈaɪɡnət/	/ɡəˈʔaɪ̯ɡnət/	1
+OLD-1264	B1	2763	gegebenenfalls	/ɡəɡˈeːbənˌɛnfals/	/ɡəˈɡeːbənənfals/	1
+OLD-1265	A2	2648	gegenseitig	/ɡeːɡənzˈaɪtɪç/	/ˈɡeːɡn̩ˌzaɪ̯tɪk/, /ˈɡeːɡn̩ˌzaɪ̯tɪç/	1
+OLD-1266	A1	2540	gegenüber	/ɡˌeːɡənˈyːbɜ/	/ɡeːɡn̩ˈʔyːbɐ/, /ɡeːɡŋ̩ˈʔyːbɐ/	2
+OLD-1268	A1	2540	gelb	/ɡˈɛlp/	/ɡɛlp/	0
+OLD-1269	B1	2763	gelegentlich	/ɡəlˈeːɡəntlɪç/	/ɡəˈleːɡn̩tlɪç/	1
+OLD-1270	B1	2764	gelten	/ɡˈɛltən/	/ˈɡɛltn̩/	1
+OLD-1271	A1	2540	gemeinsam	/ɡəmˈaɪnzɑːm/	/ɡəˈmaɪ̯nzaːm/	0
+OLD-1272	A1	2540	gemütlich	/ɡəmˈyːtlɪç/	/ɡəˈmyːtlɪç/	0
+OLD-1273	A1	2540	genau	/ɡənˈaʊ/	/ɡəˈnaʊ̯/	0
+OLD-1274	A2	2648	genug	/ɡənˈuːk/	/ɡəˈnuːk/	0
+OLD-1275	A1	2541	geradeaus	/ɡərˈɑdeːˌaʊs/	/ɡəʁaːdəˈʔaʊ̯s/	3
+OLD-1276	A1	2541	gern	/ɡˈɛɾn/	/ɡɛʁn/	0
+OLD-1277	A2	2648	gesperrt	/ɡəʃpˈɛɾt/	/ɡəˈʃpɛʁt/	0
+OLD-1279	A1	2541	gesund	/ɡəzˈʊnt/	/ɡəˈzʊnt/	0
+OLD-1281	B1	2764	gezielt	/ɡətsˈiːlt/	/ɡəˈt͡siːlt/	0
+OLD-1282	A2	2648	geöffnet	/ɡəˈœfnət/	/ɡəˈʔœfnət/	1
+OLD-1284	A2	2649	gießen	/ɡˈiːsən/	/ˈɡiːsn̩/	1
+OLD-1285	A2	2649	glutenfrei	/ɡlˈuːtənfrˌaɪ/	/ɡluˈteːnˌfʁaɪ̯/	3
+OLD-1286	A1	2541	grau	/ɡɾˈaʊ/	/ɡʁaʊ̯/	0
+OLD-1287	A2	2649	größer	/ɡɾˈøːsɜ/	/ˈɡʁøːsɐ/	0
+OLD-1288	A1	2541	grün	/ɡɾˈyːn/	/ɡʁyːn/	0
+OLD-1289	A2	2649	gründlich	/ɡɾˈʏntlɪç/	/ˈɡʁʏntlɪç/	0
+OLD-1290	A1	2541	grüßen	/ɡɾˈyːsən/	/ˈɡʁyːsn̩/	1
+OLD-1291	B1	2764	gutschreiben	/ɡˈʊtʃraɪbən/	/ˈɡuːtˌʃʁaɪ̯bn̩/	3
+OLD-1292	A2	2649	gültig	/ɡˈʏltɪç/	/ˈɡʏltɪk/, /ˈɡʏltɪç/	0
+OLD-1293	A2	2649	günstig	/ɡˈʏnstɪç/	/ˈɡʏnstɪk/, /ˈɡʏnstɪç/	0
+OLD-1297	A1	2541	hallo	/hˈaloː/	/haˈloː/, /ˈhalo/	0
+OLD-1300	A1	2542	heißen	/hˈaɪsən/	/ˈhaɪ̯sn̩/	1
+OLD-1301	A2	2650	heizen	/hˈaɪtsən/	/ˈhaɪ̯t͡sn̩/	1
+OLD-1302	A1	2542	helfen	/hˈɛlfən/	/ˈhɛlfn̩/	1
+OLD-1304	A2	2650	herunterladen	/hɛrˈʊntɜlˌɑːdən/	/hɛˈʁʊntɐˌlaːdn̩/	1
+OLD-1306	A1	2542	holen	/hˈoːlən/	/ˈhoːlən/	0
+OLD-1307	A1	2542	husten	/hˈʊstən/	/ˈhuːstn̩/	3
+OLD-1308	A2	2650	höflich	/hˈøːflɪç/	/ˈhøːflɪç/	0
+OLD-1309	A1	2542	ich	/ɪç/	/ɪç/	0
+OLD-1330	B1	2765	irrtümlich	/ˈɪɾtyːmlˌɪç/	/ˈɪʁtyːmlɪç/	0
+OLD-1341	A1	2543	kaputt	/kˈɑpʊt/	/kaˈpʊt/	0
+OLD-1342	A1	2543	kennenlernen	/kˈɛnənlɜnən/	/ˈkɛnənˌlɛʁnən/	2
+OLD-1343	B1	2766	kennzeichnen	/kˈɛntsaɪçnən/	/ˈkɛnt͡saɪ̯çnən/	0
+OLD-1344	A1	2544	klein	/klˈaɪn/	/klaɪ̯n/	0
+OLD-1345	A1	2544	klingeln	/klˈɪŋəln/	/ˈklɪŋl̩n/	1
+OLD-1346	B1	2766	klären	/klˈɛːrən/	/ˈklɛːʁən/	0
+OLD-1347	A2	2651	knusprig	/knˈʊʃpɾɪç/	/ˈknʊspʁɪk/, /ˈknʊspʁɪç/	1
+OLD-1348	A1	2544	kochen	/kˈɔxən/	/ˈkɔxn̩/	1
+OLD-1349	B1	2766	korrigieren	/kˌɔrɪɡˈiːrən/	/kɔʁiˈɡiːʁən/	1
+OLD-1350	A1	2544	kosten	/kˈɔstən/	/ˈkoːstn̩/, /ˈkɔstn̩/	1
+OLD-1351	A2	2651	kostenlos	/kˈɔstənlˌoːs/	/ˈkɔstn̩loːs/	1
+OLD-1352	A2	2651	krank	/kɾˈaŋk/	/kʁaŋk/	0
+OLD-1359	A1	2544	kühl	/kˈyːl/	/kyːl/	0
+OLD-1360	B1	2766	kündigen	/kˈʏndɪɡən/	/ˈkʏndɪɡn̩/	1
+OLD-1361	A2	2652	laktosefrei	/lˈaktoːzɛfrˌaɪ/	/lakˈtoːzəˌfʁaɪ̯/	1
+OLD-1362	B1	2767	langfristig	/lˈaŋfrˌɪstɪç/	/ˈlaŋˌfʁɪstɪk/, /ˈlaŋˌfʁɪstɪç/	0
+OLD-1363	A1	2544	langsam	/lˈaŋzɑːm/	/ˈlaŋzaːm/	0
+OLD-1364	A2	2652	laut	/lˈaʊt/	/laʊ̯t/	0
+OLD-1366	A1	2544	lecker	/lˈɛkɜ/	/ˈlɛkɐ/	0
+OLD-1367	A1	2545	leer	/lˈeːɾ/	/leːɐ̯/	1
+OLD-1368	A1	2545	legen	/lˈeːɡən/	/ˈleːɡn̩/, /ˈleːɡŋ̩/	1
+OLD-1369	A1	2545	leicht	/lˈaɪçt/	/laɪ̯çt/	0
+OLD-1370	A1	2545	leider	/lˈaɪdɜ/	/ˈlaɪ̯dɐ/	0
+OLD-1371	A2	2652	leise	/lˈaɪzə/	/ˈlaɪ̯zə/	0
+OLD-1372	A1	2545	lernen	/lˈɛɾnən/	/ˈlɛʁnən/	0
+OLD-1373	A2	2652	lesbar	/lˈeːzbɑːɾ/	/ˈleːsˌbaːɐ̯/	2
+OLD-1374	A2	2652	lieber	/lˈiːbɜ/	/ˈliːbɐ/	0
+OLD-1375	A1	2545	liegen	/lˈiːɡən/	/ˈliːɡn̩/, /ˈliːɡŋ̍/	1
+OLD-1376	A1	2545	links	/lˈɪŋks/	/lɪŋks/	0
+OLD-1377	B1	2767	lückenlos	/lˈʏkənlˌoːs/	/ˈlʏkənˌloːs/	0
+OLD-1378	A2	2652	lüften	/lˈʏftən/	/ˈlʏftn̩/	1
+OLD-1381	A2	2653	melden	/mˈɛldən/	/ˈmɛldn̩/	1
+OLD-1382	A2	2653	messen	/mˈɛsən/	/ˈmɛsn̩/	1
+OLD-1383	A2	2653	mild	/mˈɪlt/	/mɪlt/	0
+OLD-1387	B1	2767	missverstehen	/mˈɪsfɜʃtˌeːən/	/ˈmɪsfɛɐ̯ˌʃteːən/	1
+OLD-1388	B1	2767	missverständlich	/mˈɪsfɜʃtˌɛntlɪç/	/ˈmɪsfɛɐ̯ˌʃtɛntlɪç/	1
+OLD-1391	A1	2546	mitbringen	/mˈɪtbɾˌɪŋən/	/ˈmɪtˌbʁɪŋən/	0
+OLD-1392	A2	2653	mitnehmen	/mˈɪtnˌeːmən/	/ˈmɪtˌneːmən/	0
+OLD-1393	A1	2546	mitspielen	/mˈɪtʃpˌiːlən/	/ˈmɪtˌʃpiːlən/	0
+OLD-1394	B1	2768	mitteilen	/mˈɪttaɪlən/	/ˈmɪtˌtaɪ̯lən/	0
+OLD-1396	A2	2653	möbliert	/mœblˈiːɾt/	/møˈbliːɐ̯t/	2
+OLD-1397	A1	2546	müde	/mˈyːdə/	/ˈmyːdə/	0
+OLD-1398	A1	2546	müssen	/mˈʏsən/	/ˈmʏsn̩/	1
+OLD-1399	B1	2768	nachbessern	/nˈaxbɛsɜn/	/ˈnaːxˌbɛsɐn/	1
+OLD-1400	A2	2653	nachbestellen	/nˈaxbɛʃtˌɛlən/	/ˈnaːxbəˌʃtɛlən/	2
+OLD-1401	A2	2653	nachfragen	/nˈaxfrɑːɡən/	/ˈnaːxˌfʁaːɡn̩/	2
+OLD-1402	A2	2654	nachfüllen	/nˈaxfʏlən/	/ˈnaːxˌfʏlən/	1
+OLD-1403	B1	2768	nachgeben	/nˈaxɡeːbən/	/ˈnaːxˌɡeːbn̩/	2
+OLD-1404	A2	2654	nachholen	/naxhˈoːlən/	/ˈnaːxˌhoːlən/	1
+OLD-1405	A2	2654	nachrechnen	/nˈaxrɛçnən/	/ˈnaːxˌʁɛçnən/	1
+OLD-1406	B1	2768	nachreichen	/nˈaxraɪçən/	/ˈnaːxˌʁaɪ̯çn̩/	2
+OLD-1407	A2	2654	nachschlagen	/nˈaxʃlɑːɡən/	/ˈnaːxˌʃlaːɡn̩/, /ˈnaːxˌʃlaːɡŋ̩/	2
+OLD-1408	B1	2768	nachsehen	/nˈaxzeːən/	/ˈnaːxˌzeːən/	1
+OLD-1409	B1	2768	nachtragen	/nˈaxtɾɑːɡən/	/ˈnaːxˌtʁaːɡn̩/	2
+OLD-1410	B1	2768	nachträglich	/nˈaxtɾɛːklˌɪç/	/ˈnaːxˌtʁɛːklɪç/	1
+OLD-1411	B1	2769	nachvollziehbar	/nˈaxfɔltsˌiːbɑːɾ/	/ˈnaːxfɔlt͡siːbaːɐ̯/	2
+OLD-1413	B1	2769	nachvollziehen	/nˈaxfɔltsˌiːən/	/ˈnaːxfɔlˌt͡siːən/	1
+OLD-1414	B1	2769	nachweisen	/nˈaxvaɪzən/	/ˈnaːxˌvaɪ̯zn̩/	2
+OLD-1415	A1	2547	nah	/nˈɑː/	/naː/	0
+OLD-1416	A1	2547	nass	/nˈas/	/nas/	0
+OLD-1417	A1	2547	neben	/nˈeːbən/	/ˈneːbm̩/, /ˈneːbn̩/	1
+OLD-1418	A2	2654	nennen	/nˈɛnən/	/ˈnɛnən/	0
+OLD-1419	A2	2654	niesen	/nˈiːzən/	/ˈniːzn̩/	1
+OLD-1420	B1	2769	notieren	/noːtˈiːrən/	/noˈtiːʁən/	1
+OLD-1421	B1	2769	obwohl	/ɔpvˈoːl/	/ɔpˈvoːl/	0
+OLD-1422	A1	2547	ohne	/ˈoːnə/	/ˈoːnə/	0
+OLD-1423	A1	2547	orange	/ˈoːraŋə/	/oˈʁanʃ/, /oˈʁanʒə/, /oˈʁaŋʃ/, /oˈʁaŋʒə/, /oˈʁɑ̃ːʃ/, /oˈʁɑ̃ːʒə/	2
+OLD-1424	A1	2547	passen	/pˈasən/	/ˈpasn̩/	1
+OLD-1425	A2	2654	passieren	/pasˈiːrən/	/paˈsiːʁən/	0
+OLD-1427	A2	2655	plötzlich	/plˈœtslɪç/	/ˈplœt͡slɪç/	0
+OLD-1428	B1	2769	priorisieren	/pɾˌɪoːriːzˈiːrən/	/pʁioʁiˈziːʁən/	3
+OLD-1429	A2	2655	prüfen	/pɾˈyːfən/	/ˈpʁyːfn̩/	1
+OLD-1430	A1	2547	putzen	/pˈʊtsən/	/ˈpʊt͡sn̩/	1
+OLD-1431	A2	2655	pünktlich	/pˈʏŋktlɪç/	/ˈpʏŋktlɪç/	0
+OLD-1432	B1	2770	realistisch	/rˌeːalˈɪstɪʃ/	/ʁeaˈlɪstɪʃ/	1
+OLD-1433	A1	2547	rechts	/rˈɛçts/	/ʁɛçt͡s/	0
+OLD-1434	A2	2655	rechtzeitig	/rˈɛçtsaɪtˌɪç/	/ˈʁɛçtˌt͡saɪ̯tɪk/, /ˈʁɛçtˌt͡saɪ̯tɪç/	1
+OLD-1435	B1	2770	regelmäßig	/rˈeːɡəlmˌɛːsɪç/	/ˈʁeːɡl̩ˌmɛːsɪk/, /ˈʁeːɡl̩ˌmɛːsɪç/	1
+OLD-1436	A1	2548	regnen	/rˈɛɡnən/	/ˈʁeːɡnən/	2
+OLD-1437	A1	2548	reparieren	/rˌeːparˈiːrən/	/ʁepaˈʁiːʁən/	1
+OLD-1438	A2	2655	reservieren	/rˌeːzɛɾvˈiːrən/	/ʁezɛʁˈviːʁən/	1
+OLD-1439	A1	2548	rot	/rˈoːt/	/ʁoːt/	0
+OLD-1440	A1	2548	ruhig	/rˈuːɪç/	/ˈʁuːɪk/, /ˈʁuːɪç/	0
+OLD-1441	B1	2770	sachlich	/zˈaxlɪç/	/ˈzaxlɪç/	0
+OLD-1442	A2	2655	saftig	/zˈaftɪç/	/ˈzaftɪk/, /ˈzaftɪç/	0
+OLD-1443	A1	2548	salzig	/zˈaltsɪç/	/ˈzalt͡sɪk/, /ˈzalt͡sɪç/	0
+OLD-1444	A1	2548	sauber	/zˈaʊbɜ/	/ˈzaʊ̯bɐ/	0
+OLD-1445	A1	2548	sauer	/zˈaʊɜ/	/ˈzaʊ̯ɐ/	0
+OLD-1446	A1	2548	schicken	/ʃˈɪkən/	/ˈʃɪkn̩/	1
+OLD-1447	B1	2770	schildern	/ʃˈɪldɜn/	/ˈʃɪldɐn/	0
+OLD-1448	A1	2549	schlafen	/ʃlˈɑːfən/	/ˈʃlaːfn̩/	1
+OLD-1449	A1	2549	schließen	/ʃlˈiːsən/	/ˈʃliːsn̩/	1
+OLD-1450	B1	2770	schriftlich	/ʃrˈɪftlɪç/	/ˈʃʁɪftlɪç/	0
+OLD-1453	B1	2770	schrittweise	/ʃrˈɪtvaɪzə/	/ˈʃʁɪtˌvaɪ̯zə/	0
+OLD-1454	A1	2549	schwach	/ʃvˈax/	/ʃvax/	0
+OLD-1455	A1	2549	schwarz	/ʃvˈaɾts/	/ʃvaʁt͡s/	0
+OLD-1456	A1	2549	schwer	/ʃvˈeːɾ/	/ʃveːɐ̯/	1
+OLD-1457	A2	2655	seit	/zaɪt/	/zaɪ̯t/	0
+OLD-1459	A2	2655	seitdem	/zˈaɪtdəm/	/zaɪ̯tˈdeːm/	2
+OLD-1461	B1	2771	selbstständig	/zˈɛlpstʃtˌɛndɪç/	/ˈzɛlpstʃtɛndɪk/, /ˈzɛlpstʃtɛndɪç/	0
+OLD-1462	A2	2656	servieren	/zɛɾvˈiːrən/	/zɛʁˈviːʁən/	0
+OLD-1490	A1	2550	sicher	/zˈɪçɜ/	/ˈzɪçɐ/	0
+OLD-1492	A1	2550	sitzen	/zˈɪtsən/	/ˈzɪt͡sn̩/	1
+OLD-1493	A2	2657	sparen	/ʃpˈɑːrən/	/ˈʃpaːʁən/	0
+OLD-1494	A2	2657	speichern	/ʃpˈaɪçɜn/	/ˈʃpaɪ̯çɐn/	0
+OLD-1496	A1	2550	spielen	/ʃpˈiːlən/	/ˈʃpiːlən/	0
+OLD-1497	A1	2550	sprechen	/ʃpɾˈɛçən/	/ˈʃpʁɛçn̩/	1
+OLD-1498	A1	2550	spät	/ʃpˈɛːt/	/ʃpɛːt/	0
+OLD-1499	A1	2551	später	/ʃpˈɛːtɜ/	/ˈʃpɛːtɐ/	0
+OLD-1500	A2	2657	stattdessen	/ʃtˈatdɛsən/	/ʃtatˈdɛsn̩/	1
+OLD-1501	A2	2657	stattfinden	/ʃtˈatfɪndən/	/ˈʃtatˌfɪndn̩/	1
+OLD-1502	A2	2658	stehen	/ʃtˈeːən/	/ˈʃteːən/	0
+OLD-1503	A2	2658	stellen	/ʃtˈɛlən/	/ˈʃtɛlən/	0
+OLD-1504	A2	2658	stornieren	/ʃtɔɾnˈiːrən/	/ʃtɔʁˈniːʁən/	0
+OLD-1505	B1	2773	streichen	/ʃtɾˈaɪçən/	/ˈʃtʁaɪ̯çn̩/	1
+OLD-1506	A2	2658	ständig	/ʃtˈɛndɪç/	/ˈʃtɛndɪk/, /ˈʃtɛndɪç/	0
+OLD-1507	A2	2658	stören	/ʃtˈøːrən/	/ˈʃtøːʁən/	0
+OLD-1508	A1	2551	suchen	/zˈuːxən/	/ˈzuːxn̩/	1
+OLD-1509	A1	2551	süß	/zˈyːs/	/zyːs/	0
+OLD-1510	B1	2773	tatsächlich	/tˈatzɛçlˌɪç/	/ˈtaːtˌzɛçlɪç/, /ˌtaːtˈzɛçlɪç/	1
+OLD-1511	A2	2658	teilnehmen	/tˈaɪlneːmən/	/ˈtaɪ̯lˌneːmən/	0
+OLD-1512	A2	2658	teuer	/tˈɔʏɜ/	/ˈtɔɪ̯ɐ/	0
+OLD-1514	A1	2551	tragen	/tɾˈɑːɡən/	/ˈtʁaːɡn̩/, /ˈtʁaːɡŋ̍/	1
+OLD-1515	A1	2551	treffen	/tɾˈɛfən/	/ˈtʁɛfn̩/	1
+OLD-1516	A1	2551	trennen	/tɾˈɛnən/	/ˈtʁɛnən/	0
+OLD-1517	A1	2551	trinken	/tɾˈɪŋkən/	/ˈtʁɪŋkn̩/, /ˈtʁɪŋkŋ̩/	1
+OLD-1518	A1	2552	trocken	/tɾˈɔkən/	/ˈtʁɔkn̩/, /ˈtʁɔkŋ̩/	1
+OLD-1519	A2	2659	tropfen	/tɾˈɔpfən/	/ˈtʁɔp͡fn̩/	1
+OLD-1520	B1	2774	umschreiben	/ʊmʃrˈaɪbən/	/ʊmˈʃʁaɪ̯bn̩/, /ˈʊmˌʃʁaɪ̯bn̩/	1
+OLD-1521	A2	2659	umsteigen	/ˈʊmʃtˌaɪɡən/	/ˈʊmˌʃtaɪ̯ɡn̩/	1
+OLD-1522	A2	2659	umtauschen	/ʊmtˈaʊʃən/	/ˈʊmˌtaʊ̯ʃn̩/	1
+OLD-1523	B1	2774	unauffällig	/ˈʊnaʊffˌɛlɪç/	/ˈʊnˌʔaʊ̯fɛlɪk/, /ˈʊnˌʔaʊ̯fɛlɪç/	2
+OLD-1524	B1	2774	unbedenklich	/ˈʊnbədˌɛŋklɪç/	/ˈʊnbəˌdɛŋklɪç/	0
+OLD-1525	B1	2774	unberechtigt	/ˈʊnbərˌɛçtɪçt/	/ˈʊnbəˌʁɛçtɪkt/, /ˈʊnbəˌʁɛçtɪçt/	0
+OLD-1526	A2	2659	undicht	/ˈʊndˌɪçt/	/ˈʊndɪçt/	0
+OLD-1527	B1	2774	unerwartet	/ˈʊnɛɾvˌaɾtət/	/ˈʊnɛɐ̯ˌvaʁtət/	1
+OLD-1528	A2	2659	ungesüßt	/ˈʊnɡəzˌʏst/	/ˈʊnɡəˌzyːst/	2
+OLD-1529	B1	2774	ungültig	/ˈʊnɡˌʏltɪç/	/ˈʊnˌɡʏltɪk/, /ˈʊnˌɡʏltɪç/	0
+OLD-1530	A2	2659	unhöflich	/ˈʊnhˌøːflɪç/	/ˈʊnˌhøːflɪç/	0
+OLD-1531	A2	2659	unklar	/ˈʊnklˌɑːɾ/	/ˈʊnˌklaːɐ̯/	1
+OLD-1533	B1	2774	unregelmäßig	/ˈʊnrˌeːɡəlmˌɛːsɪç/	/ˈʊnʁeːɡl̩ˌmɛːsɪk/, /ˈʊnʁeːɡl̩ˌmɛːsɪç/	1
+OLD-1536	A2	2659	unternehmen	/ˌʊntɜnˈeːmən/	/ˈʊntɐˌneːmən/, /ˌʊntɐˈneːmən/	0
+OLD-1537	B1	2775	unterscheiden	/ˌʊntɜʃˈaɪdən/	/ˌʊntɐˈʃaɪ̯dn̩/	1
+OLD-1538	A1	2552	unterschreiben	/ˌʊntɜʃrˈaɪbən/	/ˌʊntɐˈʃʁaɪ̯bm̩/, /ˌʊntɐˈʃʁaɪ̯bn̩/	1
+OLD-1539	A2	2660	untersuchen	/ˌʊntɜzˈuːxən/	/ˌʊntɐˈzuːxn̩/	1
+OLD-1540	A2	2660	unterwegs	/ˌʊntɜvˈeːks/	/ʊntɐˈveːks/	0
+OLD-1542	B1	2775	unverbindlich	/ˈʊnfɛɾbˌɪntlɪç/	/ˈʊnfɛɐ̯bɪntlɪç/	1
+OLD-1543	B1	2775	unverzüglich	/ˈʊnfɛɾtsˌyːklɪç/	/ˈʊnfɛɐ̯ˈt͡syːklɪç/	1
+OLD-1544	B1	2775	unverändert	/ˈʊnfɛɾˌɛndɜt/	/ˈʊnfɛɐ̯ˌʔɛndɐt/, /ˌʊnfɛɐ̯ˈʔɛndɐt/	2
+OLD-1545	B1	2775	unzustellbar	/ˈʊntsuːʃtˌɛlbɑːɾ/	/ˈʊnˌt͡suːʃtɛlbaːɐ̯/	1
+OLD-1546	B1	2776	ursprünglich	/ˈʊɐʃpɾʏŋlˌɪç/	/uːɐ̯ˈʃpʁʏŋlɪç/, /ˈuːɐ̯ˌʃpʁʏŋlɪç/	2
+OLD-1547	A2	2660	vegan	/veːɡˈɑːn/	/veˈɡaːn/	1
+OLD-1548	A2	2660	vegetarisch	/vˌeːɡeːtˈɑrɪʃ/	/veɡeˈtaːʁɪʃ/	3
+OLD-1549	B1	2776	veranlassen	/fɛrˈanlˌasən/	/fɛɐ̯ˈʔanˌlasn̩/	3
+OLD-1550	B1	2776	verbindlich	/fɛɾbˈɪntlɪç/	/fɛɐ̯ˈbɪntlɪç/	1
+OLD-1551	B1	2776	verbrauchen	/fɛɾbɾˈaʊxən/	/fɛɐ̯ˈbʁaʊ̯xn̩/	2
+OLD-1552	A2	2660	vereinbaren	/fɛrˈaɪnbɑːrən/	/fɛɐ̯ˈʔaɪ̯nbaːʁən/	2
+OLD-1553	B1	2776	verfügbar	/fɛɾfˈyːɡbɑːɾ/	/fɛɐ̯ˈfyːkbaːɐ̯/	3
+OLD-1554	A2	2660	vergleichen	/fɛɾɡlˈaɪçən/	/fɛɐ̯ˈɡlaɪ̯çn̩/	2
+OLD-1555	B1	2776	verlegen	/fɛɾlˈeːɡən/	/fɛɐ̯ˈleːɡn̩/	2
+OLD-1556	A2	2660	verlängern	/fɛɾlˈɛŋɜn/	/fɛɐ̯ˈlɛŋɐn/	1
+OLD-1557	B1	2776	vermeiden	/fɛɾmˈaɪdən/	/fɛɐ̯ˈmaɪ̯dn̩/	2
+OLD-1558	B1	2776	vermitteln	/fɛɾmˈɪtəln/	/fɛɐ̯ˈmɪtl̩n/	2
+OLD-1559	B1	2777	vermutlich	/fɛɾmˈuːtlɪç/	/fɛɐ̯ˈmuːtlɪç/	1
+OLD-1560	A2	2661	verpassen	/fɛɾpˈasən/	/fɛɐ̯ˈpasn̩/	2
+OLD-1561	A2	2661	verschicken	/fɛɾʃˈɪkən/	/fɛɐ̯ˈʃɪkn̩/	2
+OLD-1562	A2	2661	verschieben	/fɛɾʃˈiːbən/	/fɛɐ̯ˈʃiːbn̩/	2
+OLD-1563	A2	2661	verschlafen	/fɛɾʃlˈɑːfən/	/fɛɐ̯ˈʃlaːfn̩/	2
+OLD-1564	B1	2777	verschonen	/fɛɾʃˈoːnən/	/fɛɐ̯ˈʃoːnən/	1
+OLD-1565	B1	2777	versehentlich	/fɛɾzˈeːəntlɪç/	/fɛɐ̯ˈzeːəntlɪç/	1
+OLD-1566	A1	2552	verstehen	/fɛɾʃtˈeːən/	/fɛɐ̯ˈʃteːən/	1
+OLD-1567	A2	2661	verstopft	/fɛɾʃtˈɔpft/	/fɛɐ̯ˈʃtɔp͡ft/	1
+OLD-1568	B1	2777	verständlich	/fɛɾʃtˈɛntlɪç/	/fɛɐ̯ˈʃtɛntlɪç/	1
+OLD-1569	A2	2661	vertragen	/fɛɾtɾˈɑːɡən/	/fɛɐ̯ˈtʁaːɡn̩/	2
+OLD-1570	B1	2777	vertraulich	/fɛɾtɾˈaʊlɪç/	/fɛɐ̯ˈtʁaʊ̯lɪç/	1
+OLD-1571	B1	2777	verträglich	/fɛɾtɾˈɛːklɪç/	/fɛɐ̯ˈtʁɛːklɪç/	1
+OLD-1572	B1	2777	verwechseln	/fɛɾvˈɛksəln/	/fɛɐ̯ˈvɛksl̩n/	2
+OLD-1573	B1	2777	veröffentlichen	/fɛɾˈœfəntlɪçən/	/fɛɐ̯ˈʔœfn̩tlɪçn̩/	4
+OLD-1574	A1	2552	voll	/fˈɔl/	/fɔl/	0
+OLD-1575	B1	2778	vollständig	/fˈɔlʃtˌɛndɪç/	/ˈfɔlˌʃtɛndɪk/, /ˈfɔlˌʃtɛndɪç/	0
+OLD-1578	B1	2778	voraussichtlich	/foːrˈaʊszˌɪçtlɪç/	/foˈʁaʊ̯szɪçtlɪç/	1
+OLD-1579	A1	2552	vorbeikommen	/foːɾbˈaɪkˌɔmən/	/foːɐ̯ˈbaɪ̯ˌkɔmən/	1
+OLD-1580	A2	2661	vorbereiten	/fˈoːɾbərˌaɪtən/	/ˈfoːɐ̯bəˌʁaɪ̯tn̩/	2
+OLD-1581	B1	2778	vorbeugen	/fˈoːɾbˌɔʏɡən/	/ˈfoːɐ̯ˌbɔɪ̯ɡn̩/	2
+OLD-1582	B1	2778	voreilig	/fˈoːɾˌaɪlɪç/	/ˈfoːɐ̯ˌʔaɪ̯lɪk/, /ˈfoːɐ̯ˌʔaɪ̯lɪç/	2
+OLD-1583	B1	2778	vorlegen	/fˈoːɾlˌeːɡən/	/ˈfoːɐ̯ˌleːɡn̩/	2
+OLD-1584	B1	2778	vorläufig	/fˈoːɾlˌɔʏfɪç/	/ˈfoːɐ̯lɔɪ̯fɪk/, /ˈfoːɐ̯lɔɪ̯fɪç/	1
+OLD-1586	A2	2661	vorschlagen	/fˈoːɾʃlˌɑːɡən/	/ˈfoːɐ̯ˌʃlaːɡn̩/	2
+OLD-1587	B1	2779	vorübergehend	/foːrˈʏbɜɡˌeːənt/	/foˈʁyːbɐˌɡeːənt/	3
+OLD-1588	A2	2662	wahrscheinlich	/vˈɑːɾʃaɪnlˌɪç/	/vaːɐ̯ˈʃaɪ̯nlɪç/	1
+OLD-1590	A1	2552	warm	/vˈaɾm/	/vaʁm/	0
+OLD-1591	A1	2552	warten	/vˈaɾtən/	/ˈvaʁtn̩/	1
+OLD-1594	A1	2553	waschen	/vˈaʃən/	/ˈvaʃn̩/	1
+OLD-1595	A1	2553	wechseln	/vˈɛksəln/	/ˈvɛksl̩n/	1
+OLD-1596	A1	2553	wehtun	/vˈeːtuːn/	/ˈveːˌtuːn/	0
+OLD-1597	A1	2553	weiß	/vˈaɪs/	/vaɪ̯s/	0
+OLD-1598	A1	2553	weit	/vˈaɪt/	/vaɪ̯t/	0
+OLD-1599	B1	2779	weiterleiten	/vˈaɪtɜlˌaɪtən/	/ˈvaɪ̯tɐˌlaɪ̯tn̩/	1
+OLD-1602	A1	2553	werfen	/vˈɛɾfən/	/ˈvɛʁfn̩/	1
+OLD-1603	B1	2779	wesentlich	/vˈeːzəntlɪç/	/ˈveːzn̩tlɪç/	1
+OLD-1604	B1	2779	widerrufen	/vˈiːdɜrˌuːfən/	/viːdɐˈʁuːfn̩/	1
+OLD-1605	B1	2779	widersprechen	/vˈiːdɜʃpɾˌɛçən/	/ˌviːdɐˈʃpʁɛçn̩/	1
+OLD-1611	B1	2779	wiederherstellen	/viːdɜhˈɛɾʃtɛlən/	/viːdɐˈheːɐ̯ˌʃtɛlən/	3
+OLD-1612	A1	2554	wiederholen	/viːdɜhˈoːlən/	/ˈviːdɐˌhoːlən/, /ˌviːdɐˈhoːlən/	0
+OLD-1613	A2	2662	wiegen	/vˈiːɡən/	/ˈviːɡn̩/, /ˈviːɡŋ̍/	1
+OLD-1614	A1	2554	wir	/viːɾ/	/viːɐ̯/	1
+OLD-1620	A2	2663	wirklich	/vˈɪɾklɪç/	/ˈvɪʁklɪç/	0
+OLD-1626	A1	2554	wohnen	/vˈoːnən/	/ˈvoːnən/	0
+OLD-1628	A1	2554	zeigen	/tsˈaɪɡən/	/ˈt͡saɪ̯ɡn̩/, /ˈt͡saɪ̯ɡŋ̩/	1
+OLD-1629	B1	2780	zubereiten	/tsuːbərˈaɪtən/	/ˈt͡suːbəˌʁaɪ̯tn̩/	1
+OLD-1630	A2	2663	zukleben	/tsuːklˈeːbən/	/ˈt͡suːˌkleːbn̩/	1
+OLD-1631	B1	2780	zumutbar	/tsuːmˈuːtbɑːɾ/	/ˈt͡suːmuːtbaːɐ̯/	1
+OLD-1632	B1	2780	zuordnen	/tsˈuːɔɾdnən/	/ˈt͡suːˌʔɔʁdnən/	1
+OLD-1634	A2	2663	zurückbringen	/tsuːrˈʏkbɾˌɪŋən/	/t͡suˈʁʏkˌbʁɪŋən/	1
+OLD-1635	A2	2663	zurückgeben	/tsuːrˈʏkɡˌeːbən/	/t͡suˈʁʏkˌɡeːbn̩/	2
+OLD-1637	A2	2663	zusagen	/tsuːzˈɑːɡən/	/ˈt͡suːˌzaːɡn̩/	1
+OLD-1638	A1	2555	zusammen	/tsuːzˈamən/	/t͡suˈzamən/	1
+OLD-1640	B1	2781	zusammenfassen	/tsuːzˈamənfˌasən/	/t͡suˈzamənˌfasn̩/	2
+OLD-1641	B1	2781	zustellen	/tsuːʃtˈɛlən/	/ˈt͡suːˌʃtɛlən/	0
+OLD-1642	A2	2664	zuständig	/tsuːʃtˈɛndɪç/	/ˈt͡suːˌʃtɛndɪk/, /ˈt͡suːˌʃtɛndɪç/	0
+OLD-1643	A2	2664	zuverlässig	/tsuːfɛɾlˈɛsɪç/	/ˈt͡suːfɛɐ̯ˌlɛsɪk/, /ˈt͡suːfɛɐ̯ˌlɛsɪç/	1
+OLD-1644	A1	2555	zählen	/tsˈɛːlən/	/ˈt͡sɛːlən/	0
+OLD-1645	A2	2664	ändern	/ˈɛndɜn/	/ˈɛndɐn/	0
+OLD-1646	A1	2555	öffnen	/ˈœfnən/	/ˈœfnən/	0
+OLD-1647	A2	2664	üben	/ˈyːbən/	/ˈyːbn̩/	1
+OLD-1648	B1	2781	überdenken	/ˌyːbɜdˈɛŋkən/	/yːbɐˈdɛŋkn̩/	1
+OLD-1649	B1	2781	übereinstimmen	/ˌyːbɜˈaɪnʃtˌɪmən/	/yːbɐˈʔaɪ̯nˌʃtɪmən/	1
+OLD-1650	B1	2781	übernehmen	/ˌyːbɜnˈeːmən/	/yːbɐˈneːmən/	0
+OLD-1652	A2	2664	überprüfen		/yːbɐˈpʁyːfn̩/	10
+OLD-1654	A2	2664	überweisen	/ˌyːbɜvˈaɪzən/	/ˌyːbɐˈvaɪ̯zn̩/	1
+OLD-1655	A1	2555	der Deckel	/dɛɾ dˈɛkəl/	/ˈdɛkl̩/	1
+OLD-1657	A1	2555	der Mülleimer	/dɛɾ mˈʏlaɪmɜ/	/ˈmʏlˌʔaɪ̯mɐ/	1
+OLD-1658	A2	2664	der Rollladen	/dɛɾ rˈɔlɑːdən/	/ˈʁɔlˌlaːdn̩/	2
+OLD-1659	A2	2665	der Schwamm	/dɛɾ ʃvˈam/	/ʃvam/	0
+OLD-1660	A2	2665	der Stecker	/dɛɾ ʃtˈɛkɜ/	/ˈʃtɛkɐ/	0
+OLD-1661	A2	2665	der Terminplan	/dɛɾ tˌɛɾmɪnplˈɑːn/	/tɛʁˈmiːnˌplaːn/	2
+OLD-1662	A2	2665	die Abstellkammer	/diː ˈapʃtˌɛlkamɜ/	/ˈapʃtɛlˌkamɐ/	0
+OLD-1663	A1	2555	die Bürste	/diː bˈyːɾstə/	/ˈbʏʁstə/	2
+OLD-1664	B1	2782	die Dokumentation	/diː dˌoːkuːmˌɛntatsɪˈoːn/	/dokumɛntaˈt͡si̯oːn/	3
+OLD-1666	B1	2782	die Gebrauchsanweisung	/diː ɡəbɾˈaʊxzanvˌaɪzʊŋ/	/ɡəˈbʁaʊ̯xsʔanˌvaɪ̯zʊŋ/	2
+OLD-1667	A2	2665	die Lüftung	/diː lˈʏftʊŋ/	/ˈlʏftʊŋ/	0
+OLD-1668	B1	2782	eigenständig	/ˈaɪɡənʃtˌɛndɪç/	/ˈaɪ̯ɡn̩ˌʃtɛndɪk/, /ˈaɪ̯ɡn̩ˌʃtɛndɪç/	1
+OLD-1669	B1	2782	verhältnismäßig	/fɛɾhˈɛltnɪsmˌɛːsɪç/	/fɛɐ̯ˈhɛltnɪsˌmɛːsɪk/, /fɛɐ̯ˈhɛltnɪsˌmɛːsɪç/	1
+OLD-1670	A1	2555	antworten	/ˈantvɔɾtən/	/ˈantˌvɔʁtn̩/	1
+OLD-1671	A1	2556	fragen	/frˈɑːɡən/	/ˈfʁaːɡn̩/, /ˈfʁaːɡŋ̩/	1
+OLD-1672	A1	2556	sagen	/zˈɑːɡən/	/ˈzaːɡn̩/, /ˈzaːɡŋ̩/	1
+OLD-1673	A1	2556	machen	/mˈaxən/	/ˈmaxn̩/	1
+OLD-1674	A1	2556	gehen	/ɡˈeːən/	/ˈɡeːən/	0
+OLD-1675	A1	2556	kommen	/kˈɔmən/	/ˈkɔmən/	0
+OLD-1676	A1	2556	fahren	/fˈɑːrən/	/ˈfaːʁən/	0
+OLD-1677	A1	2556	laufen	/lˈaʊfən/	/ˈlaʊ̯fm̩/, /ˈlaʊ̯fn̩/	1
+OLD-1678	A1	2557	lesen	/lˈeːzən/	/ˈleːzn̩/	1
+OLD-1679	A1	2557	schreiben	/ʃrˈaɪbən/	/ˈʃʁaɪ̯bm̩/, /ˈʃʁaɪ̯bn̩/	1
+OLD-1680	A1	2557	hören	/hˈøːrən/	/ˈhøːʁən/, /ˈhøːɐ̯n/	0
+OLD-1681	A1	2557	sehen	/zˈeːən/	/ˈzeːən/, /zeːn/	0
+OLD-1682	A1	2557	geben	/ɡˈeːbən/	/ˈɡeːbm̩/, /ˈɡeːbn̩/	1
+OLD-1683	A1	2557	nehmen	/nˈeːmən/	/ˈneːmən/	0
+OLD-1684	A1	2557	kaufen	/kˈaʊfən/	/ˈkaʊ̯fm̩/, /ˈkaʊ̯fn̩/	1
+OLD-1685	A1	2557	verkaufen	/fɛɾkˈaʊfən/	/fɛɐ̯ˈkaʊ̯fn̩/	2
+OLD-1686	A1	2558	kennen	/kˈɛnən/	/ˈkɛnən/	0
+OLD-1687	A1	2558	wissen	/vˈɪsən/	/ˈvɪsn̩/	1
+OLD-1688	A1	2558	denken	/dˈɛŋkən/	/ˈdɛŋkn̩/	1
+OLD-1689	A1	2558	mögen	/mˈøːɡən/	/ˈmøːɡn̩/, /ˈmøːɡŋ̍/, /ˈmøːɡən/	0
+OLD-1690	A1	2558	groß	/ɡɾˈoːs/	/ɡʁoːs/	0
+OLD-1691	A1	2558	alt	/ˈalt/	/alt/	0
+OLD-1692	A1	2558	neu	/nˈɔʏ/	/nɔɪ̯/	0
+OLD-1693	A1	2559	jung	/jˈʊŋ/	/jʊŋ/	0
+OLD-1694	A1	2559	kurz	/kˈʊɐts/	/kʊʁt͡s/	1
+OLD-1695	A1	2559	lang	/lˈaŋ/	/laŋ/	0
+OLD-1696	A1	2559	schnell	/ʃnˈɛl/	/ʃnɛl/	0
+OLD-1697	A1	2559	schön	/ʃˈøːn/	/ʃøːn/	0
+OLD-1698	A1	2559	kalt	/kˈalt/	/kalt/	0
+OLD-1699	A1	2559	heiß	/hˈaɪs/	/haɪ̯s/	0
+OLD-1700	A1	2559	hell	/hˈɛl/	/hɛl/	0
+OLD-1701	A1	2560	dunkel	/dˈʊnkəl/	/ˈdʊŋkl̩/	2
+OLD-1702	A1	2560	hungrig	/hˈʊŋɡɾɪç/	/ˈhʊŋʁɪç/	1
+OLD-1703	A1	2560	durstig	/dˈʊɐstɪç/	/ˈdʊʁstɪk/, /ˈdʊʁstɪç/	1
+OLD-1704	A1	2560	glücklich	/ɡlˈʏklɪç/	/ˈɡlʏklɪç/	0
+OLD-1705	A1	2560	traurig	/tɾˈaʊrɪç/	/ˈtʁaʊ̯ʁɪk/, /ˈtʁaʊ̯ʁɪç/	0
+OLD-1706	A1	2560	das Jahr	/das jˈɑːɾ/	/jaːɐ̯/	1
+OLD-1707	A1	2560	der Monat	/dɛʁ ˈmoːnat/	/ˈmoːnat/	0
+OLD-1708	A1	2560	die Woche	/diː vˈɔxə/	/ˈvɔxə/	0
+OLD-1709	A1	2561	der Tag	/dɛɾ tˈɑːk/	/taːk/, /tæɡ/, /tɛk/	0
+OLD-1710	A1	2561	das Wochenende	/das vˈɔxənəndə/	/ˈvɔxn̩ˌʔɛndə/	3
+OLD-1711	A1	2561	der Film	/dɛɾ fˈɪlm/	/fɪlm/	0
+OLD-1712	A1	2561	das Foto	/das fˈoːtoː/	/ˈfoːto/	1
+OLD-1713	A1	2561	die Brille	/diː bɾˈɪlə/	/ˈbʁɪlə/	0
+OLD-1714	A1	2561	die Uhr	/diː ˈuːɾ/	/uːɐ̯/	1
+OLD-1715	A1	2561	das Radio	/das rˈɑdɪˌoː/	/ˈʁaːdi̯o/	3
+OLD-1716	A1	2561	die Blume	/diː blˈʊmə/	/ˈbluːmə/	2
+OLD-1717	A1	2562	der Baum	/dɛɾ bˈaʊm/	/baʊ̯m/	0
+OLD-1718	A1	2562	der Berg	/dɛɾ bˈɛɾk/	/bɛʁk/	0
+OLD-1719	A1	2562	der See	/dɛɾ zˈeː/	/zeː/	0
+OLD-1720	A1	2562	das Meer	/das mˈeːɾ/	/meːɐ̯/	1
+OLD-1721	A1	2562	der Wald	/dɛɾ vˈalt/	/valt/	0
+OLD-1722	A1	2562	das Dorf	/das dˈɔɾf/	/dɔʁf/	0
+OLD-1723	A1	2562	der Sommer	/dɛɾ zˈɔmɜ/	/ˈzɔmɐ/	0
+OLD-1724	A1	2562	der Winter	/dɛɾ vˈɪntɜ/	/ˈvɪntɐ/	0
+OLD-1725	A1	2563	der Frühling	/dɛɾ frˈyːlɪŋ/	/ˈfʁyːlɪŋ/	0
+OLD-1726	A1	2563	der Herbst	/dɛɾ hˈɛɾpst/	/hɛʁpst/	0
+OLD-1728	A2	2665	vergessen	/fɛɾɡˈɛsən/	/fɛɐ̯ˈɡɛsn̩/	2
+OLD-1729	A2	2665	erkennen	/ɛɾkˈɛnən/	/ɛɐ̯ˈkɛnən/	1
+OLD-1730	A2	2666	erwarten	/ɛɾvˈaɾtən/	/ɛɐ̯ˈvaʁtn̩/	2
+OLD-1731	A2	2666	verbieten	/fɛɾbˈiːtən/	/fɛɐ̯ˈbiːtn̩/	2
+OLD-1732	A2	2666	empfehlen	/ɛmpfˈeːlən/	/ɛmˈp͡feːlən/	0
+OLD-1733	A2	2666	entscheiden	/ɛntʃˈaɪdən/	/ɛntˈʃaɪ̯dn̩/	1
+OLD-1740	A2	2667	das Geschenk	/das ɡəʃˈɛŋk/	/ɡəˈʃɛŋk/	0
+OLD-1741	A2	2667	die Veranstaltung	/diː fɛrˈanʃtˌaltʊŋ/	/fɛɐ̯ˈʔanʃtaltʊŋ/	2
+OLD-1742	A2	2667	die Eintrittskarte	/diː ˈaɪntɾˌɪtskaɾtə/	/ˈaɪ̯ntʁɪt͡sˌkaʁtə/	0
+OLD-1743	A2	2667	die Erlaubnis	/diː ɛɾlˈaʊbnɪs/	/ɛɐ̯ˈlaʊ̯pnɪs/	2
+OLD-1744	A2	2668	die Entscheidung	/diː ɛntʃˈaɪdʊŋ/	/ɛntˈʃaɪ̯dʊŋ/	0
+OLD-1745	A2	2668	die Meinung	/diː mˈaɪnʊŋ/	/ˈmaɪ̯nʊŋ/	0
+OLD-1746	A2	2668	die Umgebung	/diː ʊmɡˈeːbʊŋ/	/ʊmˈɡeːbʊŋ/	0
+OLD-1747	A2	2668	der Verkehr	/dɛɾ fɛɾkˈeːɾ/	/fɛɐ̯ˈkeːɐ̯/	2
+OLD-1748	A2	2668	der Stau	/dɛɾ ʃtˈaʊ/	/ʃtaʊ̯/	0
+OLD-1749	A2	2668	die Autobahn	/diː ˈaʊtoːbˌɑːn/	/ˈaʊ̯toˌbaːn/	1
+OLD-1750	A2	2668	die Geschwindigkeit	/diː ɡəʃvˈɪndɪçkˌaɪt/	/ɡəˈʃvɪndɪkkaɪ̯t/, /ɡəˈʃvɪndɪçkaɪ̯t/	0
+OLD-1751	A2	2668	die Tankstelle	/diː tˈaŋkʃtɛlə/	/ˈtaŋkˌʃtɛlə/	0
+OLD-1752	A2	2669	die Aussicht	/diː ˈaʊszˌɪçt/	/ˈaʊ̯sˌz̥ɪçt/	0
+OLD-1753	A2	2669	der Spaziergang	/dɛɾ ʃpˈɑtsiːɾɡˌaŋ/	/ʃpaˈt͡siːɐ̯ˌɡaŋ/	1
+OLD-1754	A2	2669	der Stadtplan	/dɛɾ ʃtatplˈɑːn/	/ˈʃtatˌplaːn/	0
+OLD-1755	A2	2669	der Rucksack	/dɛɾ rˈʊkzak/	/ˈʁʊkˌzak/	0
+OLD-1756	A2	2669	der Fahrstuhl	/dɛɾ fˈɑːɾʃtuːl/	/ˈfaːɐ̯ˌʃtuːl/	1
+OLD-1757	A2	2669	die Sehenswürdigkeit	/diː zˈeːənsvˌʏɾdɪçkˌaɪt/	/ˈzeːənsˌvʏʁdɪkkaɪ̯t/, /ˈzeːənsˌvʏʁdɪçkaɪ̯t/	0
+OLD-1758	A2	2669	vorsichtig	/fˈoːɾzˌɪçtɪç/	/ˈfoːɐ̯ˌzɪçtɪk/, /ˈfoːɐ̯ˌzɪçtɪç/	1
+OLD-1759	A2	2669	zufrieden	/tsuːfrˈiːdən/	/t͡suˈfʁiːdn̩/	2
+OLD-1760	A2	2670	unzufrieden	/ˈʊntsuːfrˌiːdən/	/ˈʊnt͡suˌfʁiːdn̩/	2
+OLD-1761	B1	2782	die Herausforderung	/diː hɛrˈaʊsfˌɔɾdərˌʊŋ/	/hɛˈʁaʊ̯sˌfɔʁdəʁʊŋ/	0
+OLD-1762	B1	2782	die Gelegenheit	/diː ɡəlˈeːɡənhˌaɪt/	/ɡəˈleːɡn̩haɪ̯t/	1
+OLD-1763	B1	2782	die Absicht	/diː ˈapzˌɪçt/	/ˈapzɪçt/	0
+OLD-1764	B1	2783	die Bedingung	/diː bədˈɪŋʊŋ/	/bəˈdɪŋʊŋ/	0
+OLD-1765	B1	2783	die Ausnahme	/diː ˈaʊsnˌɑːmə/	/ˈaʊ̯sˌnaːmə/	0
+OLD-1766	B1	2783	die Entwicklung	/diː ɛntvˈɪklʊŋ/	/ɛntˈvɪklʊŋ/	0
+OLD-1767	B1	2783	die Veränderung	/diː fɛɾˈɛndərˌʊŋ/	/fɛɐ̯ˈʔɛndəʁʊŋ/	2
+OLD-1768	B1	2783	die Zusammenarbeit	/diː tsuːzˈamənˌaɾbaɪt/	/t͡suˈzamənˌʔaʁbaɪ̯t/	2
+OLD-1769	B1	2783	der Unterschied	/dɛɾ ˌʊntɜʃˈiːt/	/ˈʊntɐˌʃiːt/	0
+OLD-1770	B1	2783	der Vergleich	/dɛɾ fɛɾɡlˈaɪç/	/fɛɐ̯ˈɡlaɪ̯ç/	1
+OLD-1771	B1	2783	der Grund	/dɛɾ ɡɾˈʊnt/	/ɡʁʊnt/	0
+OLD-1772	B1	2784	der Zweck	/dɛɾ tsvˈɛk/	/t͡svɛk/	0
+OLD-1773	B1	2784	der Versuch	/dɛɾ fɛɾzˈuːx/	/fɛɐ̯ˈzuːx/	1
+OLD-1774	B1	2784	der Umgang	/dɛɾ ʊmɡˈaŋ/	/ˈʊmˌɡaŋ/	0
+OLD-1775	B1	2784	das Verhalten	/das fɛɾhˈaltən/	/fɛɐ̯ˈhaltn̩/	2
+OLD-1776	B1	2784	das Ziel	/das tsˈiːl/	/t͡siːl/	0
+OLD-1777	B1	2784	das Hindernis	/das hˈɪndɜnˌɪs/	/ˈhɪndɐnɪs/	0
+OLD-1778	B1	2784	das Risiko	/das rˈiːziːkˌoː/	/ˈʁiːziko/	2
+OLD-1779	B1	2784	das Vertrauen	/das fɛɾtɾˈaʊən/	/fɛɐ̯ˈtʁaʊ̯ən/	1
+OLD-1780	B1	2785	das Argument	/das ˌaɾɡuːmˈɛnt/	/aʁɡuˈmɛnt/	1
+OLD-1781	B1	2785	erfordern	/ɛɾfˈɔɾdɜn/	/ɛɐ̯ˈfɔʁdɐn/	1
+OLD-1782	B1	2785	ermöglichen	/ɛɾmˈøːklɪçən/	/ɛɐ̯ˈmøːklɪçn̩/	2
+OLD-1783	B1	2785	verhindern	/fɛɾhˈɪndɜn/	/fɛɐ̯ˈhɪndɐn/	1
+OLD-1784	B1	2785	verursachen	/fɛɾˈʊɐzaxən/	/fɛɐ̯ˈʔuːɐ̯ˌzaxn̩/	5
+OLD-1785	B1	2785	entstehen	/ɛntʃtˈeːən/	/ɛntˈʃteːən/	0
+OLD-1788	B1	2786	überzeugen	/ˌyːbɜtsˈɔʏɡən/	/yːbɐˈt͡sɔɪ̯ɡn̩/, /yːbɐˈt͡sɔɪ̯ɡŋ̍/	1
+OLD-1789	B1	2786	voraussetzen	/foːrˈaʊszˌɛtsən/	/foˈʁaʊ̯sˌzɛt͡sn̩/	2
+OLD-1790	B1	2786	bewerten	/bəvˈɛɾtən/	/bəˈveːɐ̯tn̩/	4
+OLD-1791	B1	2786	beurteilen	/bəˈʊɐtaɪlən/	/bəˈʔʊʁtaɪ̯lən/	2
+OLD-1792	B1	2786	widerlegen	/vˌiːdɜlˈeːɡən/	/ˌviːdɐˈleːɡn̩/	1
+OLD-1793	B1	2786	ausführlich	/ˈaʊsfˌyːɾlɪç/	/aʊ̯sˈfyːɐ̯lɪç/, /ˈaʊ̯sfyːɐ̯lɪç/	1
+OLD-1794	B1	2787	allmählich	/ˈalmɛːlˌɪç/	/alˈmɛːlɪç/	0
+OLD-1795	B1	2787	mittlerweile	/mˈɪtlɜvˌaɪlə/	/mɪtlɐˈvaɪ̯lə/	0
+OLD-1796	B1	2787	dennoch	/dˈɛnɔx/	/ˈdɛnɔx/	0
+OLD-1797	B1	2787	außerdem	/ˈaʊsɜdˌeːm/	/aʊ̯sɐˈdeːm/, /ˈaʊ̯sɐdeːm/	0
+OLD-1798	B1	2787	daher	/dɑːhˈɛɾ/	/daˈheːɐ̯/, /ˈdaːheːɐ̯/	3
+OLD-1799	B1	2787	währenddessen	/vˈɛːrəndˌɛsən/	/vɛːʁəntˈdɛsn̩/	2
+OLD-1800	B1	2787	inzwischen	/ˈɪntsvɪʃən/	/ɪnˈt͡svɪʃn̩/	1
+OLD-1801	B1	2787	einerseits	/ˈaɪnɜzˌaɪts/	/ˈaɪ̯nɐzaɪ̯t͡s/	0
+OLD-1802	B1	2788	andererseits	/ˈandeːrɜzˌaɪts/	/ˈandəʁɐzaɪ̯t͡s/	2
+OLD-1803	A2	2670	der Radiergummi	/dɛɾ rˌɑdiːɾɡˈʊmiː/	/ʁaˈdiːɐ̯ˌɡʊmi/	2
+OLD-1804	A2	2670	der Spitzer	/dɛɾ ʃpˈɪtsɜ/	/ˈʃpɪt͡sɐ/	0
+OLD-1805	A2	2670	der Klebstoff	/dɛɾ klˈɛpstɔf/	/ˈkleːpˌʃtɔf/	3
+OLD-1806	A2	2670	der Filzstift	/dɛɾ fˈɪltsstɪft/	/ˈfɪlt͡sˌʃtɪft/	1
+OLD-1807	A1	2563	das Blatt	/das blˈat/	/blat/	0
+OLD-1808	A1	2563	die Tafel	/diː tˈɑfəl/	/ˈtaːfl̩/	2
+OLD-1809	A2	2670	die Kreide	/diː kɾˈaɪdə/	/ˈkʁaɪ̯də/	0
+OLD-1810	A1	2563	die Zeile	/diː tsˈaɪlə/	/ˈt͡saɪ̯lə/	0
+OLD-1811	A1	2563	die Seite	/diː zˈaɪtə/	/ˈzaɪ̯tə/	0
+OLD-1812	A2	2670	die Silbe	/diː zˈɪlbə/	/ˈzɪlbə/	0
+OLD-1813	A1	2563	der Buchstabe	/dɛɾ bˈʊxstɑːbə/	/ˈbuːxˌʃtaːbə/	3
+OLD-1814	A1	2564	die Zahl	/diː tsˈɑːl/	/t͡saːl/	0
+OLD-1815	A2	2670	abschreiben	/ˈapʃrˌaɪbən/	/ˈapˌʃʁaɪ̯bm̩/, /ˈapˌʃʁaɪ̯bn̩/	1
+OLD-1816	A2	2671	unterstreichen	/ˌʊntɜʃtɾˈaɪçən/	/ˌʊntɐˈʃtʁaɪ̯çn̩/	1
+OLD-1817	A1	2564	malen	/mˈɑːlən/	/ˈmaːlən/	0
+OLD-1818	A2	2671	kleben	/klˈeːbən/	/ˈkleːbn̩/	1
+OLD-1819	A1	2564	schneiden	/ʃnˈaɪdən/	/ˈʃnaɪ̯dn̩/	1
+OLD-1820	A1	2564	der Stundenplan	/dɛɾ ʃtˌʊndənplˈɑːn/	/ˈʃtʊndn̩ˌplaːn/	1
+OLD-1821	A2	2671	die Aussprache	/diː ˈaʊsʃpɾˌɑːxə/	/ˈaʊ̯sˌʃpʁaːxə/	0
+OLD-1822	A2	2671	die Betonung	/diː bətˈoːnʊŋ/	/bəˈtoːnʊŋ/	0
+OLD-1823	A2	2671	der Wortschatz	/dɛɾ vˈɔɾtʃats/	/ˈvɔʁtˌʃat͡s/	0
+OLD-1824	A2	2671	die Rechtschreibung	/diː rˈɛçtʃraɪbˌʊŋ/	/ˈʁɛçtˌʃʁaɪ̯bʊŋ/	0
+OLD-1825	A2	2671	das Lernziel	/das lˈɛɾntsiːl/	/ˈlɛʁnˌt͡siːl/	0
+OLD-1826	A2	2671	der Lernfortschritt	/dɛɾ lˈɛɾnfˌɔɾtʃrɪt/	/ˈlɛʁnfɔʁtˌʃʁɪt/	0
+OLD-1827	A2	2672	die Hausaufgabe	/diː hˈaʊsˌaʊfɡˌɑːbə/	/ˈhaʊ̯sʔaʊ̯fˌɡaːbə/	1
+OLD-1828	A2	2672	das Arbeitsblatt	/das ˈaɾbaɪtsblˌat/	/ˈaʁbaɪ̯t͡sˌblat/	0
+OLD-1831	A2	2672	die Überschrift	/diː ˌyːbɜʃrˈɪft/	/ˈyːbɐˌʃʁɪft/	0
+OLD-1832	A2	2672	der Absatz	/dɛɾ ˈapzˌats/	/ˈapˌzat͡s/	0
+OLD-1833	A2	2672	die Wiederholung	/diː viːdɜhˈoːlʊŋ/	/ˌviːdɐˈhoːlʊŋ/	0
+OLD-1834	A2	2672	aussprechen	/ˈaʊsʃpɾˌɛçən/	/ˈaʊ̯sˌʃpʁɛçn̩/	1
+OLD-1835	A2	2673	nachsprechen	/nˈaxʃpɾɛçən/	/ˈnaːxˌʃpʁɛçn̩/	2
+OLD-1837	A2	2673	erraten	/ɛɾrˈɑːtən/	/ɛɐ̯ˈʁaːtn̩/	2
+OLD-1838	A2	2673	markieren	/maɾkˈiːrən/	/maʁˈkiːʁən/	0
+OLD-1840	A2	2673	sorgfältig	/zˈɔɾkfɛltˌɪç/	/ˈzɔʁkfɛltɪk/, /ˈzɔʁkfɛltɪç/	0
+OLD-1841	A2	2673	deutlich	/dˈɔʏtlɪç/	/ˈdɔɪ̯tlɪç/	0
+OLD-1842	A2	2674	fließend	/flˈiːsənt/	/ˈfliːsn̩t/	1
+OLD-1843	A2	2674	mündlich	/mˈʏntlɪç/	/ˈmʏntˌlɪç/	0
+OLD-1844	B1	2788	die Sprachkenntnisse	/diː ʃpɾˈɑːxkəntnˌɪsə/	/ˈʃpʁaːxˌkɛntnɪsə/	1
+OLD-1845	B1	2788	die Ausdrucksweise	/diː ˈaʊsdɾˌʊksvaɪzə/	/ˈaʊ̯sdʁʊksˌvaɪ̯zə/	0
+OLD-1846	B1	2788	die Wortstellung	/diː vˈɔɾtʃtɛlˌʊŋ/	/ˈvɔʁtˌʃtɛlʊŋ/	0
+OLD-1847	B1	2788	der Nebensatz	/dɛɾ nˈeːbənzˌats/	/ˈneːbn̩ˌzat͡s/	1
+OLD-1850	B1	2788	das Selbstvertrauen	/das zˈɛlpstfɛɾtɾˌaʊən/	/ˈzɛlpstfɛɐ̯ˌtʁaʊ̯ən/	1
+OLD-1851	B1	2789	die Schlussfolgerung	/diː ʃlʊsfˈɔlɡərˌʊŋ/	/ˈʃlʊsˌfɔlɡəʁʊŋ/	0
+OLD-1852	B1	2789	die Herangehensweise	/diː hɛrˈanɡˌeːənsvˌaɪzə/	/hɛˈʁanɡeːənsˌvaɪ̯zə/	0
+OLD-1854	B1	2789	veranschaulichen	/fɛrˈanʃˌaʊlɪçən/	/fɛɐ̯ˈʔanʃaʊ̯lɪçn̩/	3
+OLD-1855	B1	2789	einprägen	/ˈaɪnpɾˌɛːɡən/	/ˈaɪ̯nˌpʁɛːɡn̩/	1
+OLD-1856	B1	2789	vertiefen	/fɛɾtˈiːfən/	/fɛɐ̯ˈtiːfn̩/	2
+OLD-1857	B1	2789	ableiten	/ˈaplˌaɪtən/	/ˈapˌlaɪ̯tn̩/	1
+OLD-1859	B1	2790	nachhaltig	/nˈaxhaltˌɪç/	/ˈnaːxhaltɪk/, /ˈnaːxhaltɪç/	1
+OLD-1860	B1	2790	abwechslungsreich	/ˈapvˌɛkslʊŋsrˌaɪç/	/ˈapvɛkslʊŋsˌʁaɪ̯ç/	0
+OLD-1861	B1	2790	sinngemäß	/zˈɪnŋeːmˌɛːs/	/ˈzɪnɡəˌmɛːs/	3
+OLD-1862	B1	2790	wortwörtlich	/vˈɔɾtvœɾtlˌɪç/	/ˈvɔʁtˈvœʁtlɪç/	0
+OLD-1863	A1	2564	er	/ɛɾ/	/eːɐ̯/	3
+OLD-1864	A1	2564	sie	/ziː/	/ziː/	0
+OLD-1865	A1	2564	es	/ɛs/	/ɛs/	0
+OLD-1866	A1	2564	ihr	/iːɾ/	/iːɐ̯/	1
+OLD-1867	A1	2565	Sie	/ziː/	/ziː/	0
+OLD-1868	A1	2565	mich	/mɪç/	/mɪç/	0
+OLD-1869	A1	2565	dich	/dˈɪç/	/dɪç/	0
+OLD-1870	A1	2565	ihn	/ˈiːn/	/iːn/	0
+OLD-1871	A1	2565	uns	/ˈʊns/	/ʊns/	0
+OLD-1872	A1	2565	euch	/ˈɔʏç/	/ɔɪ̯ç/	0
+OLD-1873	A1	2565	mir	/mˈiːɾ/	/miːɐ̯/	1
+OLD-1874	A1	2565	dir	/dˈiːɾ/	/diːɐ̯/	1
+OLD-1875	A1	2566	ihm	/ˈiːm/	/iːm/	0
+OLD-1876	A1	2566	ihnen	/ˈiːnən/	/ˈiːnən/	0
+OLD-1877	A1	2566	Ihnen	/ˈiːnən/	/ˈiːnən/	0
+OLD-1878	A1	2566	heute	/hˈɔʏtə/	/ˈhɔɪ̯tə/	0
+OLD-1879	A1	2566	morgen	/mˈɔɾɡən/	/ˈmɔʁɡn̩/, /ˈmɔʁɡŋ̍/	1
+OLD-1880	A1	2566	gestern	/ɡˈɛstɜn/	/ˈɡɛstɐn/	0
+OLD-1881	A2	2674	vorgestern	/fˈoːɾɡˌɛstɜn/	/ˈfoːɐ̯ɡɛstɐn/	1
+OLD-1882	A1	2566	übermorgen	/ˌyːbɜmˈɔɾɡən/	/ˈyːbɐˌmɔʁɡn̩/	1
+OLD-1883	A1	2566	jetzt	/jˈɛtst/	/jɛt͡st/	0
+OLD-1884	A1	2567	immer	/ˈɪmɜ/	/ˈɪmɐ/	0
+OLD-1885	A1	2567	nie	/nˈiː/	/niː/	0
+OLD-1886	A1	2567	manchmal	/mˈançmɑːl/	/ˈmançmaːl/	0
+OLD-1887	A1	2567	oft	/ˈɔft/	/ɔft/	0
+OLD-1888	A1	2567	hier	/hˈiːɾ/	/hiːɐ̯/	1
+OLD-1889	A1	2567	dort	/dˈɔɾt/	/dɔʁt/	0
+OLD-1890	A1	2567	oben	/ˈoːbən/	/ˈoːbm̩/, /ˈoːbn̩/	1
+OLD-1891	A1	2567	unten	/ˈʊntən/	/ˈʊntn̩/	1
+OLD-1892	A1	2568	hinten	/hˈɪntən/	/ˈhɪntn̩/	1
+OLD-1893	A1	2568	vorn	/fˈɔɾn/	/foːɐ̯n/, /fɔʁn/	0
+OLD-1894	A1	2568	wer	/vˈeːɾ/	/veːɐ̯/	1
+OLD-1895	A1	2568	wen	/vˈeːn/	/veːn/	0
+OLD-1896	A1	2568	wem	/vˈeːm/	/veːm/	0
+OLD-1897	A1	2568	was	/vˈas/	/vas/	0
+OLD-1898	A1	2568	wann	/vˈan/	/van/	0
+OLD-1899	A1	2568	wo	/vˌoː/	/voː/	0
+OLD-1900	A1	2569	woher	/voːhˈeːɾ/	/voˈheːɐ̯/	2
+OLD-1901	A1	2569	wohin	/voːhˈiːn/	/voˈhɪn/	3
+OLD-1902	A1	2569	wie	/viː/	/viː/	0
+OLD-1903	A1	2569	warum	/vɑːrˈʊm/	/vaˈʁʊm/, /ˈvaːʁʊm/	0
+OLD-1906	A1	2569	kein	/kˈaɪn/	/kaɪ̯n/	0
+OLD-1907	A1	2569	nicht	/nˈɪçt/	/nɪçt/	0
+OLD-1908	A1	2570	auch	/ˌaʊx/	/aʊ̯x/	0
+OLD-1909	A1	2570	nur	/nˈuːɾ/	/nuːɐ̯/	1
+OLD-1910	A1	2570	schon	/ʃˈoːn/	/ʃoːn/	0
+OLD-1911	A1	2570	noch	/nˈɔx/	/nɔx/	0
+OLD-1912	A1	2570	etwas	/ˈɛtvɑːs/	/ˈɛtvas/	1
+OLD-1913	A1	2570	nichts	/nˈɪçts/	/nɪçt͡s/	0
+OLD-1914	A1	2570	jemand	/jˈeːmant/	/ˈjeːmant/	0
+OLD-1915	A1	2570	niemand	/nˈiːmant/	/ˈniːmant/	0
+OLD-1916	A1	2571	und	/ˈʊnt/	/ʊnt/	0
+OLD-1917	A1	2571	oder	/ˈoːdɜ/	/ˈoːdɐ/	0
+OLD-1918	A1	2571	aber	/ˈɑːbɜ/	/ˈaːbɐ/	0
+OLD-1919	A1	2571	denn	/dˈɛn/	/dɛn/	0
+OLD-1920	A1	2571	bitte	/bˈɪtə/	/ˈbɪtə/	0
+OLD-1921	A1	2571	danke	/dˈaŋkə/	/ˈdaŋkə/	0
+OLD-1923	A1	2571	der Montag	/dɛɾ mˈoːntɑːk/	/ˈmoːntaːk/, /ˈmoːnˌtaːk/	0
+OLD-1924	A1	2572	der Dienstag	/dɛɾ dˈiːnstɑːk/	/ˈdiːnsˌtaːk/	0
+OLD-1925	A1	2572	der Mittwoch	/dɛɾ mˈɪtvɔx/	/ˈmɪtˌvɔx/	0
+OLD-1926	A1	2572	der Donnerstag	/dɛɾ dˈɔnɜstˌɑːk/	/ˈdɔnɐsˌtaːk/	0
+OLD-1927	A1	2572	der Freitag	/dɛɾ frˈaɪtɑːk/	/ˈfʁaɪ̯taːk/	0
+OLD-1928	A1	2572	der Samstag	/dɛɾ zˈamstɑːk/	/ˈzamstaːk/	0
+OLD-1929	A1	2572	der Sonntag	/dɛɾ zˈɔntɑːk/	/ˈzɔntaːk/, /ˈzɔnˌtaːk/	0
+OLD-1930	A1	2572	das Geld	/das ɡˈɛlt/	/ɡɛlt/	0
+OLD-1931	A1	2572	das Handy	/das hˈɛndiː/	/ˈhɛndi/	1
+OLD-1932	A1	2573	das Auto	/das ˈaʊtoː/	/ˈaʊ̯to/	1
+OLD-1933	A1	2573	das Haus	/das hˈaʊs/	/haʊ̯s/	0
+OLD-1934	A1	2573	das Restaurant	/das rˌɛstaʊrˈant/	/ʁɛstoˈʁɑ̃ː/, /ˌʁɛstoˈʁant/, /ˌʁɛstoˈʁaŋ/	2
+OLD-1935	A1	2573	das Hotel	/das hˈoːtəl/	/hoˈtɛl/	2
+OLD-1936	A1	2573	das Geschäft	/das ɡəʃˈɛft/	/ɡəˈʃɛft/	0
+OLD-1937	A1	2573	der Supermarkt	/dɛɾ zˈuːpɜmˌaɾkt/	/ˈzuːpɐˌmaʁkt/	0
+OLD-1938	A1	2573	der Markt	/dɛɾ mˈaɾkt/	/maʁkt/	0
+OLD-1939	A1	2573	der Brief	/dɛɾ bɾˈiːf/	/bʁiːf/	0
+OLD-1940	A1	2574	der Beruf	/dɛɾ bərˈuːf/	/bəˈʁuːf/	0
+OLD-1941	A1	2574	der Lehrer	/dɛɾ lˈeːrɜ/	/ˈleːʁɐ/	0
+OLD-1942	A1	2574	die Lehrerin	/diː lˈeːrərˌɪn/	/ˈleːʁəʁɪn/	0
+OLD-1943	A1	2574	die Schule	/diː ʃˈuːlə/	/ˈʃuːlə/	0
+OLD-1944	A1	2574	die E-Mail	/diː ˈiːmeɪl/	/ˈiːmeɪ̯l/, /ˈiːmeːl/	0
+OLD-1945	A1	2574	die Nummer	/diː nˈʊmɜ/	/ˈnʊmɐ/	0
+OLD-1946	A1	2574	die Telefonnummer	/diː tˌeːleːfˈɔnʊmɜ/	/teləˈfoːnˌnʊmɐ/	6
+OLD-1947	A1	2574	die Sprache	/diː ʃpɾˈɑːxə/	/ˈʃpʁaːxə/	0
+OLD-1948	A1	2575	die Antwort	/diː ˈantvɔɾt/	/ˈantvɔʁt/	0
+OLD-1951	A1	2575	können	/kˈœnən/	/ˈkœnən/	0
+OLD-1952	A1	2575	wollen	/vɔlən/	/ˈvɔlən/	0
+OLD-1953	A1	2575	sollen	/zˌɔlən/	/ˈzɔlən/	0
+OLD-1954	A1	2575	sein	/zaɪn/	/zaɪ̯n/	0
+OLD-1955	A1	2576	haben	/hˈɑːbən/	/ˈhaːbm̩/, /ˈhaːbn̩/	1
+OLD-1956	A1	2576	werden	/vˈɛɾdən/	/ˈveːɐ̯dn̩/	4
+OLD-1957	A1	2576	tun	/tˈuːn/	/tjuːn/, /tuːn/	0
+OLD-1958	A1	2576	bringen	/bɾˈɪŋən/	/ˈbʁɪŋən/	0
+OLD-1959	A1	2576	bekommen	/bəkˈɔmən/	/bəˈkɔmən/	0
+OLD-1960	A1	2576	benutzen	/bənˈʊtsən/	/bəˈnʊt͡sn̩/	1
+OLD-1961	A1	2576	reisen	/rˈaɪzən/	/ˈʁaɪ̯zn̩/	1
+OLD-1962	A1	2577	schwimmen	/ʃvˈɪmən/	/ˈʃvɪmən/	0
+OLD-1963	A1	2577	tanzen	/tˈantsən/	/ˈtant͡sn̩/	1
+OLD-1964	A1	2577	singen	/zˈɪŋən/	/ˈzɪŋən/	0
+OLD-1965	A2	2674	die Halbpension	/diː hˌalppɛnzjˈoːn/	/ˈhalppaŋˌzi̯oːn/	3
+OLD-1966	A2	2674	die Vollpension	/diː fˈɔlpɛnzjˌoːn/	/ˈfɔlpaŋˌzi̯oːn/	3
+OLD-1968	A2	2674	die Jugendherberge	/diː jˈuːɡənthɜbɜɡə/	/ˈjuːɡn̩tˌhɛʁbɛʁɡə/	5
+OLD-1969	A2	2674	das Reisebüro	/das rˈaɪzeːbˌyːroː/	/ˈʁaɪ̯zəbyˌʁoː/	3
+OLD-1970	A2	2675	der Reiseführer	/dɛɾ rˈaɪzeːfˌyːrɜ/	/ˈʁaɪ̯zəˌfyːʁɐ/	2
+OLD-1971	A2	2675	die Stadtführung	/diː ʃtˈatfyːrˌʊŋ/	/ˈʃtatˌfyːʁʊŋ/	0
+OLD-1972	A2	2675	das Museum	/das muːzˈeːʊm/	/muˈzeːʊm/	1
+OLD-1973	A2	2675	das Theater	/das teːˈɑːtɜ/	/teˈaːtɐ/, /teˈʔaːtɐ/	1
+OLD-1974	A2	2675	das Konzert	/das kɔnˈtsɛʁt/	/kɔnˈt͡sɛʁt/	0
+OLD-1975	A2	2675	der Zuschauer	/dɛɾ tsuːʃˈaʊɜ/	/ˈt͡suːˌʃaʊ̯ɐ/	0
+OLD-1976	A2	2675	die Bühne	/diː bˈyːnə/	/ˈbyːnə/	0
+OLD-1977	A2	2675	der Vorverkauf	/dɛɾ fˈoːɾfɛɾkˌaʊf/	/ˈfoːɐ̯fɛɐ̯ˌkaʊ̯f/	2
+OLD-1978	A2	2676	das Reiseziel	/das rˈaɪzeːtsˌiːl/	/ˈʁaɪ̯zəˌt͡siːl/	2
+OLD-1979	A2	2676	das Ausland	/das ˈaʊslˌant/	/ˈaʊ̯slant/	0
+OLD-1980	A2	2676	die Grenze	/diː ɡɾˈɛntsə/	/ˈɡʁɛnt͡sə/	0
+OLD-1981	A2	2676	der Parkplatz	/dɛɾ pˈaɾkplats/	/ˈpaʁkˌplat͡s/	0
+OLD-1982	A2	2676	das Parkhaus	/das pˈaɾkhaʊs/	/ˈpaʁkˌhaʊ̯s/	0
+OLD-1983	A2	2676	der Führerschein	/dɛɾ fˈyːrɜʃˌaɪn/	/ˈfyːʁɐˌʃaɪ̯n/	0
+OLD-1984	A2	2676	die Fahrbahn	/diː fˈɑːɾbɑːn/	/ˈfaːɐ̯ˌbaːn/	1
+OLD-1987	A2	2677	einchecken	/ˈaɪnçˌɛkən/	/ˈaɪ̯nˌt͡ʃɛkn̩/	3
+OLD-1988	A2	2677	auschecken	/ˈaʊsçˌɛkən/	/ˈaʊ̯sˌt͡ʃɛkn̩/	3
+OLD-1989	A2	2677	besichtigen	/bəzˈɪçtɪɡən/	/bəˈzɪçtɪɡn̩/	1
+OLD-1992	A2	2677	tanken	/tˈaŋkən/	/ˈtaŋkn̩/	1
+OLD-1993	A2	2677	bremsen	/bɾˈɛmsən/	/ˈbʁɛmzn̩/	2
+OLD-1994	A2	2677	überholen	/ˌyːbɜhˈoːlən/	/ˈyːbɐˌhoːlən/, /ˌyːbɐˈhoːlən/	0
+OLD-1995	A2	2678	parken	/pˈaɾkən/	/ˈpaʁkn̩/, /ˈpaʁkŋ̍/	1
+OLD-1996	A2	2678	sperren	/ʃpˈɛrən/	/ˈʃpɛʁən/	0
+OLD-1997	A2	2678	entlanggehen	/ɛntlˈaŋɡˌeːən/	/ɛntˈlaŋˌɡeːən/	0
+OLD-1998	A2	2678	entfernt	/ɛntfˈɛɾnt/	/ɛntˈfɛʁnt/	0
+OLD-1999	B1	2790	gebührenpflichtig	/ɡəbˈyːrənpflˌɪçtɪç/	/ɡəˈbyːʁənˌp͡flɪçtɪk/, /ɡəˈbyːʁənˌp͡flɪçtɪç/	0
+OLD-2000	B1	2790	barrierefrei	/bˌarɪˈeːrɛfrˌaɪ/	/baˈʁi̯eːʁəˌfʁaɪ̯/	2
+OLD-2001	A2	2678	sehenswert	/zˈeːənsvˌeːɾt/	/ˈzeːənsˌveːɐ̯t/	1
+OLD-2002	B1	2791	die Mobilität	/diː moːbˈiːliːtˈɛːt/	/mobiliˈtɛːt/	3
+OLD-2003	B1	2791	der Nahverkehr	/dɛɾ nˈɑːfɜkˌeːɾ/	/ˈnaːfɛɐ̯ˌkeːɐ̯/	2
+OLD-2004	B1	2791	der Fernverkehr	/dɛɾ fˈɛɾnfɜkˌeːɾ/	/ˈfɛʁnfɛɐ̯ˌkeːɐ̯/	2
+OLD-2005	B1	2791	die Verkehrsdichte	/diː fɛɾkˈeːɾsdɪçtə/	/fɛɐ̯ˈkeːɐ̯sˌdɪçtə/	2
+OLD-2006	B1	2791	die Infrastruktur	/diː ˈɪnfrastɾˌʊktuːɾ/	/ˈɪnfʁastʁʊkˌtuːɐ̯/	1
+OLD-2007	B1	2791	die Verkehrsregel	/diː fɛɾkˈeːɾsreːɡəl/	/fɛɐ̯ˈkeːɐ̯sˌʁeːɡl̩/	3
+OLD-2008	B1	2791	die Verkehrssicherheit	/diː fɛɾkˈeːɾsɪçɜhˌaɪt/	/fɛɐ̯ˈkeːɐ̯sˌzɪçɐhaɪ̯t/	3
+OLD-2009	B1	2791	die Fahrgemeinschaft	/diː fˈɑːɾɡeːmˌaɪnʃaft/	/ˈfaːɐ̯ɡəˌmaɪ̯nʃaft/	3
+OLD-2010	B1	2792	die Erreichbarkeit	/diː ɛɾrˈaɪçbaɾkˌaɪt/	/ɛɐ̯ˈʁaɪ̯çbaːɐ̯kaɪ̯t/	3
+OLD-2011	B1	2792	die Reisekosten	/diː rˈaɪzeːkˌɔstən/	/ˈʁaɪ̯zəˌkɔstn̩/	3
+OLD-2013	B1	2792	die Umweltbelastung	/diː ʊmvˈɛltbəlˌastʊŋ/	/ˈʊmvɛltbəˌlastʊŋ/	0
+OLD-2014	B1	2792	die Abgasemission	/diː ˈapɡˌɑzeːmɪsjˌoːn/	/ˈapɡaːsʔemɪˌsi̯oːn/	5
+OLD-2015	B1	2792	der Kraftstoffverbrauch	/dɛɾ kɾˈaftstɔffɜbɾˌaʊx/	/ˈkʁaftʃtɔffɛɐ̯ˌbʁaʊ̯x/	2
+OLD-2016	B1	2792	der Schadstoff	/dɛɾ ʃˈatstɔf/	/ˈʃaːtˌʃtɔf/	2
+OLD-2017	B1	2792	die Lärmbelästigung	/diː lˈɛɾmbəlˌɛstɪɡˌʊŋ/	/ˈlɛʁmbəˌlɛstɪɡʊŋ/	0
+OLD-2020	B1	2793	die Belastungsgrenze	/diː bəlˌastʊŋsɡɾˈɛntsə/	/bəˈlastʊŋsˌɡʁɛnt͡sə/	0
+OLD-2021	B1	2793	die Zuordnung	/diː tsˈuːɔɾdnˌʊŋ/	/ˈt͡suːˌʔɔʁdnʊŋ/	1
+OLD-2024	B1	2793	die Inanspruchnahme	/diː ˈiːnanʃpɾˌʊxnɑːmə/	/ɪnˌʔanʃpʁʊxˌnaːmə/	3
+OLD-2026	B1	2794	die Entschädigung	/diː ɛntʃˈɛːdɪɡˌʊŋ/	/ɛntˈʃɛːdɪɡʊŋ/	0
+OLD-2028	B1	2794	die Verkehrsbehinderung	/diː fɛɾkˌeːɾsbeːˈɪndərˌʊŋ/	/fɛɐ̯ˈkeːɐ̯sbəˌhɪndəʁʊŋ/	4
+OLD-2030	B1	2794	der Engpass	/dɛɾ ˈɛŋpas/	/ˈɛŋˌpas/	0
+OLD-2031	B1	2794	die Ausweichroute	/diː ˈaʊsvˌaɪkɾoːˌuːtə/	/ˈaʊ̯svaɪ̯çˌʁuːtə/	3
+OLD-2032	B1	2794	die Verkehrsprognose	/diː fɛɾkˈeːɾʃpɾɔɡnˌoːzə/	/fɛɐ̯ˈkeːɐ̯spʁoˌɡnoːzə/	4
+OLD-2033	B1	2794	die Erschließung	/diː ɛɾʃlˈiːsʊŋ/	/ɛɐ̯ˈʃliːsʊŋ/	1
+OLD-2034	B1	2795	der Pendler	/dɛɾ pˈɛndlɜ/	/ˈpɛndlɐ/	0
+OLD-2035	B1	2795	die Pendlerin	/diː pˈɛndlərˌɪn/	/ˈpɛndləʁɪn/	0
+OLD-2038	B1	2795	das Abonnement	/das ˌɑbɔneːmˈɛnt/	/abɔnəˈmɑ̃ː/	5
+OLD-2039	B1	2795	die Kündigung	/diː kˈʏndɪɡˌʊŋ/	/ˈkʏndɪɡʊŋ/	0
+OLD-2040	B1	2795	abwägen	/ˈapvˌɛːɡən/	/ˈapˌvɛːɡn̩/	1
+OLD-2041	B1	2795	ausgleichen	/ˈaʊsɡlˌaɪçən/	/ˈaʊ̯sˌɡlaɪ̯çn̩/	1
+OLD-2042	B1	2796	einsparen	/ˈaɪnʃpˌɑːrən/	/ˈaɪ̯nˌʃpaːʁən/	0
+OLD-2043	B1	2796	umleiten	/ʊmlˈaɪtən/	/ˈʊmˌlaɪ̯tn̩/	1
+OLD-2044	B1	2796	überbrücken	/ˌyːbɜbɾˈʏkən/	/yːbɐˈbʁʏkn̩/	1
+OLD-2045	B1	2796	beanspruchen	/bəˈanʃpɾˌʊxən/	/bəˈʔanʃpʁʊxn̩/	2
+OLD-2046	B1	2796	beeinträchtigen	/bəˈaɪntɾˌɛçtɪɡən/	/bəˈʔaɪ̯nˌtʁɛçtɪɡn̩/	2
+OLD-2047	B1	2796	gewährleisten	/ɡəvˈɛːɾlaɪstən/	/ɡəˈvɛːɐ̯ˌlaɪ̯stn̩/	2
+OLD-2048	B1	2796	optimieren	/ˌɔptiːmˈiːrən/	/ɔptiˈmiːʁən/	1
+OLD-2049	B1	2796	ausbauen	/ˈaʊsbˌaʊən/	/ˈaʊ̯sˌbaʊ̯ən/	0
+OLD-2054	B1	2797	angesichts	/ˈanɡəzˌɪçts/	/ˈanɡəˌzɪçt͡s/	0
+OLD-2055	B1	2797	infolge	/ˈɪnfɔlɡə/	/ɪnˈfɔlɡə/	0
+OLD-2056	B1	2797	zugunsten	/tsˈuːɡuːnstən/	/t͡suˈɡʊnstn̩/	4
+OLD-2057	B1	2797	anstatt	/ˈanʃtˌat/	/anˈʃtat/	0
+OLD-2061	B1	2798	zumal	/tsuːmˈɑːl/	/t͡suˈmaːl/	1
+OLD-2062	B1	2798	sofern	/zˈoːfɜn/	/zoˈfɛʁn/	3
+OLD-2063	B1	2798	andernfalls	/ˈandɛɾnfˌals/	/ˈandɐnfals/	2
+OLD-2064	B1	2798	folglich	/fˈɔlklɪç/	/ˈfɔlklɪç/	0
+OLD-2065	B1	2798	hingegen	/hɪnɡˈeːɡən/	/hɪnˈɡeːɡn̩/	1
+OLD-2066	B1	2799	dementsprechend	/dˈeːmɛntʃpɾˌɛçənt/	/ˈdeːmʔɛntˌʃpʁɛçn̩t/	2
+OLD-2067	B1	2799	vorwiegend	/fˈoːɾvˌiːɡənt/	/ˈfoːɐ̯ˌviːɡn̩t/	2
+OLD-2068	B1	2799	grundsätzlich	/ɡɾˈʊndzɛtslˌɪç/	/ˈɡʁʊntzɛt͡slɪç/	1
+OLD-2070	A2	2678	das Sieb	/das zˈiːp/	/ziːp/	0
+OLD-2071	A1	2577	der Gürtel	/dɛɾ ɡˈʏɾtəl/	/ˈɡʏʁtl̩/	1
+OLD-2072	A1	2577	der Schal	/dɛɾ ʃˈɑːl/	/ʃaːl/	0
+OLD-2073	A1	2577	die Bluse	/diː blˈʊsə/	/ˈbluːzə/	3
+OLD-2074	A1	2577	der Rock	/dɛɾ rˈɔk/	/ʁɔk/, /ɹɔk/	0
+OLD-2075	A1	2577	die Jeans	/diː dʒiːns/	/d͡ʒiːns/	0
+OLD-2076	A1	2578	der Stiefel	/dɛɾ ʃtˈiːfəl/	/ˈʃtiːfl̩/	1
+OLD-2077	A1	2578	die Sonnenbrille	/diː zˈɔnənbɾˌɪlə/	/ˈzɔnənˌbʁɪlə/	0
+OLD-2078	A2	2678	der Kofferraum	/dɛɾ kˈɔfɜrˌaʊm/	/ˈkɔfɐˌʁaʊ̯m/	0
+OLD-2079	A2	2678	das Lenkrad	/das lˈɛŋkɾɑːt/	/ˈlɛŋkˌʁaːt/	0
+OLD-2080	A2	2679	der Zebrastreifen	/dɛɾ tsˈɛbɾastɾˌaɪfən/	/ˈt͡seːbʁaˌʃtʁaɪ̯fn̩/	4
+OLD-2081	A2	2679	der Brunnen	/dɛɾ bɾˈʊnən/	/ˈbʁʊnən/	0
+OLD-2082	A1	2578	der Spielplatz	/dɛɾ ʃpˈiːlplats/	/ˈʃpiːlˌplat͡s/	0
+OLD-2083	A2	2679	der Teich	/dɛɾ tˈaɪç/	/taɪ̯ç/	0
+OLD-2084	A1	2578	die Ente	/diː ˈɛntə/	/ˈɛntə/	0
+OLD-2085	A1	2578	das Kaninchen	/das kˈɑnɪnçən/	/kaˈniːnçən/	2
+OLD-2086	A1	2578	die Biene	/diː bˈiːnə/	/ˈbiːnə/	0
+OLD-2087	A2	2679	der Schmetterling	/dɛɾ ʃmˈɛtɜlˌɪŋ/	/ˈʃmɛtɐlɪŋ/	0
+OLD-2088	A1	2578	die Wiese	/diː vˈiːzə/	/ˈviːzə/	0
+OLD-2089	A2	2679	der Hügel	/dɛɾ hˈyːɡəl/	/ˈhyːɡl̩/	1
+OLD-2090	A2	2679	das Ufer	/das ˈuːfɜ/	/ˈuːfɐ/	0
+OLD-2091	A1	2578	der Schatten	/dɛɾ ʃˈatən/	/ˈʃatn̩/	1
+OLD-2092	A2	2679	der Nebel	/dɛɾ nˈeːbəl/	/ˈneːbl̩/, /ˈneːbəl/, /ˈneːbʏl/	0
+OLD-2093	A2	2679	der Frost	/dɛɾ frˈɔst/	/fʁɔst/	0
+OLD-2094	A1	2579	der Blitz	/dɛɾ blˈɪts/	/blɪt͡s/	0
+OLD-2095	A1	2579	der Donner	/dɛɾ dˈɔnɜ/	/ˈdɔnɐ/	0
+OLD-2096	B1	2799	die Aufbewahrung	/diː ˈaʊfbəvˌɑːrʊŋ/	/ˈaʊ̯fbəˈvaːʁʊŋ/	0
+OLD-2097	B1	2799	der Inhaltsstoff	/dɛɾ ˈɪnhaltsʃtˌɔf/	/ˈɪnhalt͡sˌʃtɔf/	0
+OLD-2098	A2	2680	das Gewürz	/das ɡəvˈʏɾts/	/ɡəˈvʏʁt͡s/	0
+OLD-2099	A2	2680	die Nachspeise	/diː nˈaxspaɪzə/	/ˈnaːxˌʃpaɪ̯zə/	2
+OLD-2100	A2	2680	der Wäscheständer	/dɛɾ vˈɛʃɛʃtˌɛndɜ/	/ˈvɛʃəˌʃtɛndɐ/	1
+OLD-2101	A2	2680	der Luftzug	/dɛɾ lˈʊfttsˌuːk/	/ˈlʊftˌt͡suːk/	0
+OLD-2109	A2	2680	die Fahrtrichtung	/diː fˈɑːɾtɾɪçtˌʊŋ/	/ˈfaːɐ̯tˌʁɪçtʊŋ/	1
+OLD-2110	B1	2800	die Vollständigkeit	/diː fˈɔlʃtˌɛndɪçkˌaɪt/	/ˈfɔlˌʃtɛndɪkkaɪ̯t/, /ˈfɔlˌʃtɛndɪçkaɪ̯t/	0
+OLD-2111	B1	2800	die Ausnahmeregelung	/diː ˈaʊsnˌɑːmeːrˌeːɡəlˌʊŋ/	/ˈaʊ̯snaːməˌʁeːɡəlʊŋ/	2
+OLD-2113	B1	2800	die Kostenerstattung	/diː kˈɔstənɜstˌatʊŋ/	/ˈkɔstn̩ʔɛɐ̯ˌʃtatʊŋ/	4
+OLD-2114	B1	2801	die Mängelbeseitigung	/diː mˈɛŋəlbˌeːzaɪtˌɪɡʊŋ/	/ˈmɛŋl̩bəˌzaɪ̯tɪɡʊŋ/	3
+OLD-2115	B1	2801	die Verhältnismäßigkeit	/diː fɛɾhˈɛltnɪsmˌɛːsɪçkˌaɪt/	/fɛɐ̯ˈhɛltnɪsˌmɛːsɪkkaɪ̯t/, /fɛɐ̯ˈhɛltnɪsˌmɛːsɪçkaɪ̯t/	1
+OLD-2116	B1	2801	die Durchführbarkeit	/diː dʊɐçfˈyːɾbaɾkˌaɪt/	/ˈdʊʁçˌfyːɐ̯baːɐ̯kaɪ̯t/	4
+OLD-2118	B1	2801	der Arbeitsablauf	/dɛɾ ˈaɾbaɪtzˌablaʊf/	/ˈaʁbaɪ̯t͡sˌʔaplaʊ̯f/	3
+OLD-2119	B1	2801	die Überlastung	/diː ˌyːbɜlˈastʊŋ/	/yːbɐˈlastʊŋ/	0
+OLD-2120	B1	2801	die Zielsetzung	/diː tsˈiːlzˌɛtsʊŋ/	/ˈt͡siːlˌzɛt͡sʊŋ/	0
+OLD-2121	B1	2801	die Eigeninitiative	/diː ˌaɪɡeːnˌiːniːtˌiːatˈiːvə/	/ˈaɪ̯ɡn̩ʔinit͡si̯aˌtiːvə/	7
+OLD-2122	B1	2802	die Eigenverantwortung	/diː ˈaɪɡənfˌeːrantvˌɔɾtʊŋ/	/ˈaɪ̯ɡn̩fɛɐ̯ˌʔantvɔʁtʊŋ/	4
+OLD-2123	B1	2802	die Genauigkeit	/diː ɡənˈaʊɪçkˌaɪt/	/ɡəˈnaʊ̯ɪkkaɪ̯t/, /ɡəˈnaʊ̯ɪçkaɪ̯t/	0
+OLD-2124	B1	2802	die Abwägung	/diː ˈapvˌɛːɡʊŋ/	/ˈapˌvɛːɡʊŋ/	0
+OLD-2125	B1	2802	die Konsequenz	/diː kɔnzeːkvˈɛnts/	/kɔnzeˈkvɛnt͡s/	1
+OLD-2126	B1	2802	die Nachhaltigkeit	/diː nˈaxhaltˌɪçkaɪt/	/ˈnaːxhaltɪkkaɪ̯t/, /ˈnaːxhaltɪçkaɪ̯t/	1
+OLD-2127	B1	2802	die Wiederverwendung	/diː viːdɜfɛɾvˈɛndʊŋ/	/ˈviːdɐfɛɐ̯ˌvɛndʊŋ/	1
+OLD-2128	B1	2802	die Verschwendung	/diː fɛɾʃvˈɛndʊŋ/	/fɛɐ̯ˈʃvɛndʊŋ/	1
+OLD-2129	B1	2802	die Entsorgung	/diː ɛntzˈɔɾɡʊŋ/	/ɛntˈzɔʁɡʊŋ/	0
+OLD-2130	A1	2579	die Aprikose	/diː ˈapɾiːkˌoːzə/	/ˌapʁiˈkoːzə/	1
+OLD-2131	A1	2579	die Melone	/diː meːlˈoːnə/	/meˈloːnə/	1
+OLD-2132	A2	2680	die Himbeere	/diː hˈɪmbeːrə/	/ˈhɪmˌbeːʁə/	0
+OLD-2133	A2	2680	die Blaubeere	/diː blˈaʊbeːrə/	/ˈblaʊ̯ˌbeːʁə/	0
+OLD-2134	A2	2681	der Blumenkohl	/dɛɾ blˈuːmənkˌoːl/	/ˈbluːmənkoːl/	0
+OLD-2135	A2	2681	der Brokkoli	/dɛɾ bɾˈɔkoːlˌiː/	/ˈbʁɔkoli/, /ˈbʁoːkoli/	2
+OLD-2136	A2	2681	der Lauch	/dɛɾ lˈaʊx/	/laʊ̯x/	0
+OLD-2137	A1	2579	der Knoblauch	/dɛɾ knˈɔblaʊx/	/ˈknoːpˌlaʊ̯x/, /ˈknoːˌblaʊ̯x/, /ˈknɔpˌlaʊ̯x/	1
+OLD-2138	A2	2681	die Aubergine	/diː ˈaʊbɜɡˌɪnə/	/ˌobɛʁˈʒiːnə/	7
+OLD-2139	A1	2579	die Zucchini	/diː tsuːkçˈiːniː/	/t͡sʊˈkiːni/, /t͡sʊˈxiːni/	4
+OLD-2140	A1	2579	der Kürbis	/dɛɾ kˈʏɾbɪs/	/ˈkʏʁbɪs/	0
+OLD-2141	A1	2579	der Spinat	/dɛɾ ʃpiːnˈɑːt/	/ʃpiˈnaːt/	1
+OLD-2142	A2	2681	die Linse	/diː lˈɪnzə/	/ˈlɪnzə/	0
+OLD-2143	A2	2681	die Kichererbse	/diː kˈɪçeːrɜpzə/	/ˈkɪçɐˌʔɛʁpsə/	5
+OLD-2144	A2	2681	die Erbse	/diː ɛɾbzˈeː/	/ˈɛʁpsə/	4
+OLD-2145	A1	2580	der Essig	/dɛɾ ˈɛsɪç/	/ˈɛsɪk/, /ˈɛsɪç/	0
+OLD-2146	A2	2681	der Quark	/dɛɾ kvˈaɾk/	/kvaʁk/, /kvoːɐ̯k/, /kvɔʁk/	0
+OLD-2147	A2	2682	die Rosine	/diː roːzˈiːnə/	/ʁoˈziːnə/	1
+OLD-2148	A1	2580	die Walnuss	/diː vˈalnʊs/	/ˈvalˌnʊs/, /ˈvaːlˌnʊs/	0
+OLD-2149	A2	2682	die Mandel	/diː mˈandəl/	/ˈmandl̩/	1
+OLD-2150	A2	2682	die Rolltreppe	/diː rˈɔltɾɛpə/	/ˈʁɔlˌtʁɛpə/	0
+OLD-2151	A2	2682	die Pflastersteine	/diː pflˈastɜstˌaɪnə/	/ˈp͡flastɐˌʃtaɪ̯nə/	1
+OLD-2152	A2	2682	einweichen	/ˈaɪnvˌaɪçən/	/ˈaɪ̯nˌvaɪ̯çn̩/	1
+OLD-2153	B1	2803	abgießen	/ˈapɡˌiːsən/	/ˈapˌɡiːsn̩/	1
+OLD-2154	A2	2682	umrühren	/ʊmrˈyːrən/	/ˈʊmˌʁyːʁən/	0
+OLD-2155	A2	2682	aufkochen	/ˈaʊfkˌɔxən/	/ˈaʊ̯fˌkɔxn̩/	1
+OLD-2156	A2	2683	abschalten	/ˈapʃˌaltən/	/ˈapˌʃaltn̩/	1
+OLD-2157	A2	2683	auftauen	/ˈaʊftˌaʊən/	/ˈaʊ̯fˌtaʊ̯ən/	0
+OLD-2158	A2	2683	einfrieren	/ˈaɪnfrˌiːrən/	/ˈaɪ̯nˌfʁiːʁən/	0
+OLD-2159	A2	2683	abkühlen	/ˈapkˌyːlən/	/ˈapˌkyːlən/	0
+OLD-2160	A2	2683	anbraten	/ˈanbɾˌɑːtən/	/ˈanˌbʁaːtn̩/	1
+OLD-2161	A2	2683	schälen	/ʃˈɛːlən/	/ˈʃɛːlən/	0
+OLD-2162	A2	2683	raspeln	/rˈaspəln/	/ˈʁaspl̩n/	1
+OLD-2163	A2	2684	würzen	/vˈʏɾtsən/	/ˈvʏʁt͡sn̩/	1
+OLD-2164	A2	2684	kneten	/knˈeːtən/	/ˈkneːtn̩/	1
+OLD-2165	A2	2684	aufschneiden	/ˈaʊfʃnˌaɪdən/	/ˈaʊ̯fˌʃnaɪ̯dn̩/	1
+OLD-2166	A2	2684	ausspülen	/ˈaʊsʃpˌyːlən/	/ˈaʊ̯sˌʃpyːlən/	0
+OLD-2167	B1	2803	auswringen	/ˈaʊsvrˌɪŋən/	/ˈaʊ̯sˌvʁɪŋən/	0
+OLD-2168	B1	2803	entkalken	/ɛntkˈalkən/	/ɛntˈkalkn̩/	1
+OLD-2170	B1	2803	ausbessern	/ˈaʊsbˌɛsɜn/	/ˈaʊ̯sˌbɛsɐn/	0
+OLD-2172	A2	2684	lockern	/lˈɔkɜn/	/ˈlɔkɐn/	0
+OLD-2173	B1	2803	abmessen	/ˈapmˌɛsən/	/ˈapˌmɛsn̩/	1
+OLD-2174	A2	2684	auslaufen	/ˈaʊslˌaʊfən/	/ˈaʊ̯sˌlaʊ̯fn̩/	1
+OLD-2175	A2	2684	zusammenklappen	/tsuːzˈamənklˌapən/	/t͡suˈzamənˌklapn̩/	2
+OLD-2176	A2	2685	aufklappen	/ˈaʊfklˌapən/	/ˈaʊ̯fˌklapn̩/	1
+OLD-2177	A2	2685	aufrollen	/ˈaʊfrˌɔlən/	/ˈaʊ̯fˌʁɔlən/	0
+OLD-2178	B1	2803	anfeuchten	/ˈanfˌɔʏçtən/	/ˈanˌfɔɪ̯çtn̩/	1
+OLD-2179	A2	2685	abstellen	/ˈapʃtˌɛlən/	/ˈapˌʃtɛlən/	0
+OLD-2181	A2	2685	herausnehmen	/hɛrˈaʊsnˌeːmən/	/hɛˈʁaʊ̯sˌneːmən/	0
+OLD-2182	B1	2803	einholen	/ˈaɪnhˌoːlən/	/ˈaɪ̯nˌhoːlən/	0
+OLD-2183	B1	2804	hervorheben	/hɛɾfˈoːɾhˌeːbən/	/hɛɐ̯ˈfoːɐ̯ˌheːbn̩/	3
+OLD-2184	B1	2804	offenlegen	/ˌɔfənlˈeːɡən/	/ˈɔfn̩ˌleːɡn̩/	2
+OLD-2185	B1	2804	einbeziehen	/ˈaɪnbətsˌiːən/	/ˈaɪ̯nbəˌt͡siːən/	0
+OLD-2186	B1	2804	überschreiten	/ˌyːbɜʃrˈaɪtən/	/ˌyːbɐˈʃʁaɪ̯tn̩/	1
+OLD-2187	B1	2804	unterschätzen	/ˌʊntɜʃˈɛtsən/	/ˌʊntɐˈʃɛt͡sn̩/	1
+OLD-2188	B1	2804	vorwegnehmen	/fˈoːɾvˌeːknˌeːmən/	/foːɐ̯ˈvɛkˌneːmən/	3
+OLD-2189	B1	2804	zurückweisen	/tsuːrˈʏkvˌaɪzən/	/t͡suˈʁʏkˌvaɪ̯zn̩/	2
+OLD-2190	B1	2804	überlasten	/ˌyːbɜlˈastən/	/ˌyːbɐˈlastn̩/	1
+OLD-2191	B1	2805	präzisieren	/pɾˌɛːtsiːzˈiːrən/	/pʁɛt͡siˈziːʁən/	2
+OLD-2192	B1	2805	begrenzen	/bəɡɾˈɛntsən/	/bəˈɡʁɛnt͡sn̩/	1
+OLD-2193	B1	2805	auslösen	/ˈaʊslˌøːzən/	/ˈaʊ̯sˌløːzn̩/	1
+OLD-2194	B1	2805	aufgreifen	/ˈaʊfɡɾˌaɪfən/	/ˈaʊ̯fˌɡʁaɪ̯fn̩/	1
+OLD-2195	B1	2805	aufzeigen	/ˈaʊftsˌaɪɡən/	/ˈaʊ̯fˌt͡saɪ̯ɡn̩/, /ˈaʊ̯fˌt͡saɪ̯ɡŋ̩/	1
+OLD-2196	B1	2805	anzweifeln	/ˈantsvˌaɪfəln/	/ˈanˌt͡svaɪ̯fl̩n/	1
+OLD-2197	B1	2805	befürworten	/bəfˈʏɾvɔɾtən/	/bəˈfyːɐ̯ˌvɔʁtn̩/	4
+OLD-2200	A1	2580	das Bad	/das bˈɑːt/	/baːt/	0
+OLD-2201	A1	2580	das Dach	/das dˈax/	/dax/	0
+OLD-2202	A1	2580	die Garage	/diː ɡˈɑrɑːɡə/	/ɡaˈʁaːʒə/	1
+OLD-2203	A1	2580	der Hof	/dɛɾ hˈoːf/	/hoːf/	0
+OLD-2204	A2	2685	der Zaun	/dɛɾ tsˈaʊn/	/t͡saʊ̯n/	0
+OLD-2205	A1	2580	das Gras	/das ɡɾˈɑːs/	/ɡʁaːs/	0
+OLD-2206	A2	2685	das Insekt	/das ɪnzˈɛkt/	/ɪnˈzɛkt/	0
+OLD-2207	A1	2580	der Vogel	/dɛɾ fˈoːɡəl/	/ˈfoːɡl̩/	1
+OLD-2208	A1	2581	die Fliege	/diː flˈiːɡə/	/ˈfliːɡə/	0
+OLD-2209	A2	2685	die Schnecke	/diː ʃnˈɛkə/	/ˈʃnɛkə/	0
+OLD-2210	A1	2581	der Frosch	/dɛɾ frˈɔʃ/	/fʁɔʃ/	0
+OLD-2211	A1	2581	das Pferd	/das pfˈeːɾt/	/p͡feːɐ̯t/	1
+OLD-2212	A1	2581	die Kuh	/diː kˈuː/	/kuː/	0
+OLD-2213	A1	2581	das Schaf	/das ʃˈɑːf/	/ʃaːf/	0
+OLD-2214	A1	2581	das Schwein	/das ʃvˈaɪn/	/ʃvaɪ̯n/	0
+OLD-2215	A1	2581	das Huhn	/das hˈuːn/	/huːn/	0
+OLD-2216	A1	2581	der Hahn	/dɛɾ hˈɑːn/	/haːn/	0
+OLD-2217	A1	2582	die Ziege	/diː tsˈiːɡə/	/ˈt͡siːɡə/	0
+OLD-2218	A1	2582	der Fuchs	/dɛɾ fˈʊxs/	/fʊks/	1
+OLD-2219	A1	2582	der Wolf	/dɛɾ vˈɔlf/	/vɔlf/	0
+OLD-2220	A1	2582	der Bär	/dɛɾ bˈɛːɾ/	/bɛːɐ̯/	1
+OLD-2221	A1	2582	der Elefant	/dɛɾ ˌeːleːfˈant/	/eleˈfant/, /eləˈfant/	2
+OLD-2222	A1	2582	der Affe	/dɛɾ ˈafə/	/ˈafə/	0
+OLD-2223	A1	2582	der Zoo	/dɛɾ tsˈoː/	/t͡soː/, /ˈt͡soːo/	0
+OLD-2224	A2	2686	der Stall	/dɛɾ ʃtˈal/	/ʃtal/	0
+OLD-2225	A1	2583	das Tier	/das tˈiːɾ/	/tiːɐ̯/	1
+OLD-2226	A1	2583	die Natur	/diː nˈɑtuːɾ/	/naˈtuːɐ̯/	1
+OLD-2227	A1	2583	die Insel	/diː ˈɪnzəl/	/ˈɪnzl̩/	1
+OLD-2228	A1	2583	der Strand	/dɛɾ ʃtɾˈant/	/ʃtʁant/	0
+OLD-2229	A1	2583	der Sand	/dɛɾ zˈant/	/zant/	0
+OLD-2230	A1	2583	der Stein	/dɛɾ ʃtˈaɪn/	/ʃtaɪ̯n/	0
+OLD-2231	A1	2583	der Fluss	/dɛɾ flˈʊs/	/flʊs/	0
+OLD-2232	A1	2583	der Bach	/dɛɾ bˈax/	/bax/	0
+OLD-2233	A2	2686	das Tal	/das tˈɑːl/	/taːl/	0
+OLD-2234	A1	2584	der Himmel	/dɛɾ hˈɪməl/	/ˈhɪml̩/	1
+OLD-2235	A1	2584	der Mond	/dɛɾ mˈɔnt/	/moːnt/	2
+OLD-2236	A1	2584	der Stern	/dɛɾ ʃtˈɛɾn/	/ʃtɛʁn/	0
+OLD-2237	A1	2584	das Eis	/das ˈaɪs/	/aɪ̯s/, /ˈeːɪs/	0
+OLD-2238	A2	2686	das Gewitter	/das ɡəvˈɪtɜ/	/ɡəˈvɪtɐ/	0
+OLD-2239	A1	2584	der Grad	/dɛɾ ɡɾˈɑːt/	/ɡʁaːt/	0
+OLD-2240	A1	2584	die Luft	/diː lˈʊft/	/lʊft/	0
+OLD-2241	A2	2686	der Topflappen	/dɛɾ tˈɔpflapən/	/ˈtɔp͡fˌlapn̩/	1
+OLD-2242	A2	2686	das Küchentuch	/das kˈʏçəntˌʊx/	/ˈkʏçn̩ˌtuːx/	3
+OLD-2243	A2	2686	die Teekanne	/diː tˈeːkanə/	/ˈteːˌkanə/	0
+OLD-2244	A2	2686	die Zuckerdose	/diː tsˈʊkɜdˌoːzə/	/ˈt͡sʊkɐˌdoːzə/	0
+OLD-2245	A1	2584	die Unterhose	/diː ˌʊntɜhˈoːzə/	/ˈʊntɐˌhoːzə/	0
+OLD-2246	A1	2584	das T-Shirt	/das ˈtiːʃœʁt/	/ˈtiːˌʃœːɐ̯t/	2
+OLD-2247	A1	2585	der Turnschuh	/dɛɾ tˈʊɐnʃuː/	/ˈtʊʁnˌʃuː/	1
+OLD-2248	A1	2585	der Mantel	/dɛɾ mˈantəl/	/ˈmantl̩/	1
+OLD-2249	A1	2585	die Sporttasche	/diː ʃpˈɔɾtaʃə/	/ˈʃpɔʁtˌtaʃə/	1
+OLD-2250	A1	2585	die Armbanduhr	/diː ˈaɾmbandˌuːɾ/	/ˈaʁmbantˌʔuːɐ̯/	3
+OLD-2251	A1	2585	das Armband	/das ˈaɾmbant/	/ˈaʁmˌbant/	0
+OLD-2252	A1	2585	der Ring	/dɛɾ rˈɪŋ/	/ʁɪŋ/	0
+OLD-2253	A1	2585	die Kette	/diː kˈɛtə/	/ˈkɛtə/	0
+OLD-2254	A1	2585	der Geburtstag	/dɛɾ ɡəbˈʊɐtstɑːk/	/ɡəˈbuːɐ̯t͡sˌtaːk/, /ɡəˈbʊʁt͡sˌtaːk/	1
+OLD-2255	A1	2586	das Fest	/das fˈɛst/	/fɛst/	0
+OLD-2256	A1	2586	das Lied	/das lˈiːt/	/liːt/	0
+OLD-2257	A1	2586	die Gitarre	/diː ɡˈiːtarə/	/ɡiˈtaʁə/	1
+OLD-2258	A1	2586	das Klavier	/das klavˈiːɾ/	/klaˈviːɐ̯/	1
+OLD-2259	A1	2586	fangen	/fˈaŋən/	/ˈfaŋən/	0
+OLD-2260	A1	2586	springen	/ʃpɾˈɪŋən/	/ˈʃpʁɪŋən/	0
+OLD-2261	A2	2686	klettern	/klˈɛtɜn/	/ˈklɛtɐn/	0
+OLD-2262	A1	2586	rennen	/rˈɛnən/	/ˈʁɛnən/	0
+OLD-2263	A1	2586	lachen	/lˈaxən/	/ˈlaxn̩/	1
+OLD-2264	A1	2587	weinen	/vˈaɪnən/	/ˈvaɪ̯nən/	0
+OLD-2265	A1	2587	weich	/vˈaɪç/	/vaɪ̯ç/	0
+OLD-2266	A1	2587	hart	/hˈaɾt/	/haʁt/	0
+OLD-2267	A1	2587	rund	/rˈʊnt/	/ʁʊnt/	0
+OLD-2268	A2	2687	eckig	/ˈɛkɪç/	/ˈɛkɪk/, /ˈɛkɪç/	0
+OLD-2269	A1	2587	dick	/dˈɪk/	/dɪk/	0
+OLD-2270	A1	2587	dünn	/dˈʏn/	/dʏn/	0
+OLD-2271	A1	2587	breit	/bɾˈaɪt/	/bʁaɪ̯t/	0
+OLD-2272	A2	2687	schmal	/ʃmˈɑːl/	/ʃmaːl/	0
+OLD-2273	A1	2587	tief	/tˈiːf/	/tiːf/	0
+OLD-2274	A2	2687	flach	/flˈax/	/flax/	0
+OLD-2275	A1	2588	scharf	/ʃˈaɾf/	/ʃaʁf/	0
+OLD-2276	A2	2687	reif	/rˈaɪf/	/ʁaɪ̯f/	0
+OLD-2277	A2	2687	roh	/rˈoː/	/ʁoː/	0
+OLD-2278	A2	2687	der Waldrand	/dɛɾ vˈaldɾant/	/ˈvaltˌʁant/	1
+OLD-2279	A2	2687	der Wanderweg	/dɛɾ vˈandɜvˌeːk/	/ˈvandɐˌveːk/	0
+OLD-2280	A2	2687	die Wanderung	/diː vˈandərˌʊŋ/	/ˈvandəʁʊŋ/	0
+OLD-2281	A2	2688	das Zelt	/das tsˈɛlt/	/t͡sɛlt/	0
+OLD-2282	A2	2688	der Schlafsack	/dɛɾ ʃlˈafzak/	/ˈʃlaːfˌzak/	1
+OLD-2283	A2	2688	der Campingplatz	/dɛɾ kˈampɪŋplˌats/	/ˈkɛmpɪŋˌplat͡s/	1
+OLD-2284	A2	2688	der Kompass	/dɛɾ kɔmpˈas/	/ˈkɔmpas/	0
+OLD-2285	A2	2688	das Fernglas	/das fˈɛɾŋlɑːs/	/ˈfɛʁnˌɡlaːs/	2
+OLD-2286	A2	2688	der Sonnenaufgang	/dɛɾ zˈɔnənˌaʊfɡaŋ/	/ˈzɔnənˌʔaʊ̯fɡaŋ/	1
+OLD-2287	A2	2688	der Sonnenuntergang	/dɛɾ zˈɔnənˌʊntɜɡˌaŋ/	/ˈzɔnənˌʔʊntɐɡaŋ/	1
+OLD-2288	A2	2688	die Küste	/diː kˈʏstə/	/ˈkʏstə/	0
+OLD-2289	A2	2689	die Welle	/diː vˈɛlə/	/ˈvɛlə/	0
+OLD-2290	B1	2806	die Strömung	/diː ʃtɾˈøːmʊŋ/	/ˈʃtʁøːmʊŋ/	0
+OLD-2291	A2	2689	die Ebbe	/diː ˈɛbə/	/ˈɛbə/	0
+OLD-2292	A2	2689	die Flut	/diː flˈuːt/	/fluːt/	0
+OLD-2293	A2	2689	die Hütte	/diː hˈʏtə/	/ˈhʏtə/	0
+OLD-2294	A2	2689	der Pfad	/dɛɾ pfˈɑːt/	/p͡faːt/	0
+OLD-2295	A2	2689	der Abhang	/dɛɾ ˈaphˌaŋ/	/ˈapˌhaŋ/	0
+OLD-2296	A2	2689	der Aussichtspunkt	/dɛɾ ˈaʊszˌɪçtspʊŋkt/	/ˈaʊ̯szɪçt͡sˌpʊŋkt/	0
+OLD-2297	A2	2689	die Ausrüstung	/diː ˈaʊsrˌʏstʊŋ/	/ˈaʊ̯sˌʁʏstʊŋ/	0
+OLD-2298	A2	2690	die Taschenlampe	/diː tˈaʃənlˌampə/	/ˈtaʃn̩ˌlampə/	1
+OLD-2299	A2	2690	die Batterie	/diː bˌateːrˈiː/	/batəˈʁiː/	2
+OLD-2300	A2	2690	das Ladegerät	/das lˈɑdeːɡərˌɛːt/	/ˈlaːdəɡəˌʁɛːt/	3
+OLD-2301	A2	2690	der Adapter	/dɛɾ ˈɑdaptɜ/	/aˈdaptɐ/	0
+OLD-2302	A2	2690	der Dateiname	/dɛɾ dˈɑtaɪnˌɑːmə/	/daˈtaɪ̯ˌnaːmə/	0
+OLD-2303	B1	2806	die Festplatte	/diː fˈɛstplˌatə/	/ˈfɛstplatə/	0
+OLD-2304	B1	2806	der Speicherplatz	/dɛɾ ʃpˈaɪçɜplˌats/	/ˈʃpaɪ̯çɐˌplat͡s/	0
+OLD-2305	A2	2690	die Suchmaschine	/diː zˈuːxmaʃˌɪnə/	/ˈzuːxmaˌʃiːnə/	2
+OLD-2306	A2	2690	der Link	/dɛɾ lˈɪŋk/	/lɪŋk/	0
+OLD-2307	A2	2691	das Postfach	/das pˈɔstfax/	/ˈpɔstˌfax/	0
+OLD-2308	A2	2691	die Sprachnachricht	/diː ʃpɾˈɑːxnaxrˌɪçt/	/ˈʃpʁaːxnaːxˌʁɪçt/	1
+OLD-2309	A2	2691	der Kopfhörer	/dɛɾ kˈɔpfhøːrɜ/	/ˈkɔp͡fˌhøːʁɐ/	0
+OLD-2310	A2	2691	das Mikrofon	/das mˌiːkɾoːfˈoːn/	/mikʁoˈfoːn/	2
+OLD-2311	A2	2691	der Lautsprecher	/dɛɾ lˈaʊtʃpɾɛçɜ/	/ˈlaʊ̯tˌʃpʁɛçɐ/	0
+OLD-2312	A2	2691	die Fernsehserie	/diː fˌɛɾnzeːzeːrˈiː/	/ˈfɛʁnzeːˌzeːʁiə/	1
+OLD-2313	A2	2691	die Untertitel	/diː ˌʊntɜtˈiːtəl/	/ˈʊntɐˌtiːtl̩/, /ˈʊntɐˌtɪtl̩/	1
+OLD-2314	A2	2691	der Sender	/dɛɾ zˈɛndɜ/	/ˈzɛndɐ/	0
+OLD-2315	A2	2692	das Interview	/das ˈɪntɜvˌiːf/	/ˈɪntɐvjuː/	3
+OLD-2316	A2	2692	der Inhalt	/dɛɾ ˈɪnhalt/	/ˈɪnˌhalt/	0
+OLD-2317	A2	2692	der Verlag	/dɛɾ fɛɾlˈɑːk/	/fɛɐ̯ˈlaːk/	1
+OLD-2318	A2	2692	die Buchhandlung	/diː bˈʊxhandlˌʊŋ/	/ˈbuːxˌhandlʊŋ/	2
+OLD-2319	A2	2692	der Buchumschlag	/dɛɾ bˈʊxʊmʃlˌɑːk/	/ˈbuːxʔʊmˌʃlaːk/	3
+OLD-2320	A2	2692	das Lesezeichen	/das lˈeːzeːtsˌaɪçən/	/ˈleːzəˌt͡saɪ̯çn̩/	3
+OLD-2321	A2	2692	der Roman	/dɛɾ roːmˈɑːn/	/ʁoˈmaːn/, /ˈʁoːman/	1
+OLD-2322	A2	2692	das Gedicht	/das ɡədˈɪçt/	/ɡəˈdɪçt/	0
+OLD-2323	A2	2693	die Figur	/diː fˈiːɡuːɾ/	/fiˈɡuːɐ̯/	2
+OLD-2324	A2	2693	die Handlung	/diː hˈandlʊŋ/	/ˈhandlʊŋ/	0
+OLD-2325	A2	2693	das Kapitel	/das kˈɑpiːtəl/	/kaˈpɪtl̩/	3
+OLD-2326	B1	2806	die Fortsetzung	/diː fˈɔɾtzɛtsˌʊŋ/	/ˈfɔʁtˌzɛt͡sʊŋ/	0
+OLD-2327	A2	2693	wandern	/vˈandɜn/	/ˈvandɐn/	0
+OLD-2328	A2	2693	zelten	/tsˈɛltən/	/ˈt͡sɛltn̩/	1
+OLD-2329	A2	2693	paddeln	/pˈadəln/	/ˈpadl̩n/	1
+OLD-2330	A2	2693	rudern	/rˈuːdɜn/	/ˈʁuːdɐn/	0
+OLD-2331	A2	2694	segeln	/zˈeːɡəln/	/ˈzeːɡl̩n/	1
+OLD-2332	A2	2694	beobachten	/bˌəoːbˈaxtən/	/bəˈʔoːbaxtn̩/	2
+OLD-2334	A2	2694	anpassen	/ˈanpˌasən/	/ˈanˌpasn̩/	1
+OLD-2335	A2	2694	umdrehen	/ʊmdɾˈeːən/	/ˈʊmˌdʁeːən/	0
+OLD-2336	A2	2694	umkehren	/ʊmkˈeːrən/	/ˈʊmˌkeːʁən/	0
+OLD-2337	A2	2694	hinaufgehen	/hɪnˈaʊfɡˌeːən/	/hɪˈnaʊ̯fˌɡeːən/	0
+OLD-2339	A2	2695	vorbeigehen	/foːɾbˈaɪɡˌeːən/	/foːɐ̯ˈbaɪ̯ˌɡeːən/	1
+OLD-2340	A2	2695	zusammenbauen	/tsuːzˈamənbˌaʊən/	/t͡suˈzamənˌbaʊ̯ən/	1
+OLD-2341	B1	2806	auseinandernehmen	/ˌaʊzaɪnˈandɜnˌeːmən/	/aʊ̯sʔaɪ̯ˈnandɐˌneːmən/	2
+OLD-2342	A2	2695	aufladen	/ˈaʊflˌɑːdən/	/ˈaʊ̯fˌlaːdn̩/	1
+OLD-2343	A2	2695	herunterfahren	/hɛrˈʊntɜfˌɑːrən/	/hɛˈʁʊntɐˌfaːʁən/	0
+OLD-2344	A2	2695	hochfahren	/hˈoːxfˌɑːrən/	/ˈhoːxˌfaːʁən/	0
+OLD-2347	A2	2696	anklicken	/ˈanklˌɪkən/	/ˈanˌklɪkn̩/	1
+OLD-2348	A2	2696	löschen	/lˈœʃən/	/ˈlœʃn̩/	1
+OLD-2351	B1	2807	die Glaubwürdigkeit	/diː ɡlˈaʊbvʏɾdˌɪçkaɪt/	/ˈɡlaʊ̯pˌvʏʁdɪkkaɪ̯t/, /ˈɡlaʊ̯pˌvʏʁdɪçkaɪ̯t/	1
+OLD-2352	B1	2807	die Falschmeldung	/diː fˈalʃməldˌʊŋ/	/ˈfalʃˌmɛldʊŋ/	1
+OLD-2353	B1	2807	das Gerücht	/das ɡərˈʏçt/	/ɡəˈʁʏçt/	0
+OLD-2354	B1	2807	die Schlagzeile	/diː ʃlˈaktsaɪlə/	/ˈʃlaːkˌt͡saɪ̯lə/	1
+OLD-2355	B1	2807	der Leitartikel	/dɛɾ lˈaɪtaɾtˌiːkəl/	/ˈlaɪ̯tʔaʁˌtiːkl̩/, /ˈlaɪ̯tʔaʁˌtɪkl̩/	2
+OLD-2356	B1	2807	die Meinungsfreiheit	/diː mˈaɪnʊŋsfrˌaɪhaɪt/	/ˈmaɪ̯nʊŋsˌfʁaɪ̯haɪ̯t/	0
+OLD-2357	B1	2807	die Öffentlichkeit	/diː ˈœfəntlɪçkˌaɪt/	/ˈœfn̩tlɪçˌkaɪ̯t/	1
+OLD-2358	B1	2808	die Presse	/diː pɾˈɛsə/	/ˈpʁɛsə/	0
+OLD-2359	B1	2808	die Berichterstattung	/diː bərˈɪçtɜstˌatʊŋ/	/bəˈʁɪçtʔɛɐ̯ˌʃtatʊŋ/	3
+OLD-2360	B1	2808	die Recherche	/diː rˈɛçɜçə/	/ʁeˈʃɛʁʃə/	5
+OLD-2362	B1	2808	die Einschaltquote	/diː ˈaɪnʃˌaltkvoːtə/	/ˈaɪ̯nʃaltˌkvoːtə/	0
+OLD-2363	B1	2808	der Datenschutz	/dɛɾ dˈatənʃˌʊts/	/ˈdaːtn̩ˌʃʊt͡s/	2
+OLD-2364	B1	2808	die Privatsphäre	/diː pɾiːvˈɑːtsfˌɛːrə/	/pʁiˈvaːtˌsfɛːʁə/	1
+OLD-2365	B1	2808	das Benutzerkonto	/das bənˌʊtsɜkˈɔntoː/	/bəˈnʊt͡sɐˌkɔnto/	1
+OLD-2366	B1	2809	die Zugangsdaten	/diː tsˌuːɡaŋsdˈɑːtən/	/ˈt͡suːɡaŋsˌdaːtn̩/	1
+OLD-2367	B1	2809	die Sicherheitslücke	/diː zˈɪçɜhˌaɪtslʏkə/	/ˈzɪçɐhaɪ̯t͡sˌlʏkə/	0
+OLD-2368	B1	2809	die Verschlüsselung	/diː fɛɾʃlˈʏsəlˌʊŋ/	/fɛɐ̯ˈʃlʏsəlʊŋ/	1
+OLD-2369	B1	2809	die Schadsoftware	/diː ˈʃaːtˌzɔftvɛːɐ̯/	/ˈʃaːtˌzɔftvɛːɐ̯/	0
+OLD-2372	B1	2809	die Einverständniserklärung	/diː ˈaɪnfɛɾʃtˌɛndniːzɜklˌɛːrʊŋ/	/ˈaɪ̯nfɛɐ̯ʃtɛntnɪsʔɛɐ̯ˌklɛːʁʊŋ/	6
+OLD-2373	B1	2810	die Stichhaltigkeit	/diː ʃtˈɪçhaltˌɪçkaɪt/	/ˈʃtɪçhaltɪkkaɪ̯t/, /ˈʃtɪçhaltɪçkaɪ̯t/	0
+OLD-2374	B1	2810	das Gegenargument	/das ɡeːɡənˌaɾɡuːmˈɛnt/	/ˈɡeːɡn̩ʔaʁɡuˌmɛnt/	3
+OLD-2375	B1	2810	der Gesichtspunkt	/dɛɾ ɡəzˈɪçtspʊŋkt/	/ɡəˈzɪçt͡sˌpʊŋkt/	0
+OLD-2376	B1	2810	der Beweggrund	/dɛɾ bəvˈeːkɡɾˌʊnt/	/bəˈveːkˌɡʁʊnt/	0
+OLD-2377	B1	2810	die Wertschätzung	/diː vˈɛɾtʃɛtsˌʊŋ/	/ˈveːɐ̯tˌʃɛt͡sʊŋ/	3
+OLD-2378	B1	2810	der Interessenkonflikt	/dɛɾ ˈɪntərˌɛsənkˌɔnflɪkt/	/ɪntəˈʁɛsn̩kɔnˌflɪkt/	1
+OLD-2379	B1	2810	die Kompromissbereitschaft	/diː kɔmpɾˈoːmɪsbˌeːraɪtʃˌaft/	/kɔmpʁoˈmɪsbəˌʁaɪ̯t͡ʃaft/	3
+OLD-2380	B1	2810	die Vermittlung	/diː fɛɾmˈɪtlʊŋ/	/fɛɐ̯ˈmɪtlʊŋ/	1
+OLD-2381	B1	2811	die Entgegnung	/diː ɛntɡˈeːɡnʊŋ/	/ɛntˈɡeːɡnʊŋ/	0
+OLD-2382	B1	2811	die Missachtung	/diː mˈɪsaxtˌʊŋ/	/ˈmɪsˌʔaxtʊŋ/, /ˌmɪsˈʔaxtʊŋ/	1
+OLD-2383	B1	2811	die Anerkennung	/diː ˈanɛɾkˌɛnʊŋ/	/ˈanʔɛɐ̯ˌkɛnʊŋ/	2
+OLD-2384	B1	2811	die Selbstreflexion	/diː zˈɛlpstɾˌɛflɛksjˌoːn/	/ˈzɛlpstʁeflɛˌksi̯oːn/	2
+OLD-2385	B1	2811	die Eigenständigkeit	/diː ˈaɪɡənʃtˌɛndɪçkˌaɪt/	/ˈaɪ̯ɡn̩ˌʃtɛndɪkkaɪ̯t/, /ˈaɪ̯ɡn̩ˌʃtɛndɪçkaɪ̯t/	1
+OLD-2387	B1	2811	die Überzeugung	/diː ˌyːbɜtsˈɔʏɡʊŋ/	/yːbɐˈt͡sɔɪ̯ɡʊŋ/	0
+OLD-2388	B1	2811	die Hemmung	/diː hˈɛmʊŋ/	/ˈhɛmʊŋ/	0
+OLD-2389	B1	2812	die Überwindung	/diː ˌyːbɜvˈɪndʊŋ/	/yːbɐˈvɪndʊŋ/	0
+OLD-2390	B1	2812	die Gewöhnung	/diː ɡəvˈøːnʊŋ/	/ɡəˈvøːnʊŋ/	0
+OLD-2391	B1	2812	die Aufnahmefähigkeit	/diː ˈaʊfnˌɑːmeːfˌɛːɪçkˌaɪt/	/ˈaʊ̯fnaːməˌfɛːɪkkaɪ̯t/, /ˈaʊ̯fnaːməˌfɛːɪçkaɪ̯t/	2
+OLD-2394	B1	2812	die Zwischenbilanz	/diː tsvˈɪʃənbˌiːlants/	/ˈt͡svɪʃn̩biˌlant͡s/	2
+OLD-2395	B1	2812	die Überprüfung	/diː ˌyːbɜpɾˈyːfʊŋ/	/yːbɐˈpʁyːfʊŋ/	0
+OLD-2396	B1	2812	hinterfragen	/hˌɪntɜfrˈɑːɡən/	/hɪntɐˈfʁaːɡn̩/	1
+OLD-2397	B1	2813	einordnen	/ˈaɪnˌɔɾdnən/	/ˈaɪ̯nˌʔɔʁdnən/	1
+OLD-2398	B1	2813	begründen	/bəɡɾˈʏndən/	/bəˈɡʁʏndn̩/	1
+OLD-2399	B1	2813	behaupten	/bəhˈaʊptən/	/bəˈhaʊ̯ptn̩/	1
+OLD-2400	B1	2813	vermuten	/fɛɾmˈuːtən/	/fɛɐ̯ˈmuːtn̩/	2
+OLD-2401	B1	2813	bezweifeln	/bətsvˈaɪfəln/	/bəˈt͡svaɪ̯fl̩n/	1
+OLD-2402	B1	2813	zustimmen	/tsuːʃtˈɪmən/	/ˈt͡suːˌʃtɪmən/	0
+OLD-2403	B1	2813	entkräften	/ɛntkɾˈɛftən/	/ɛntˈkʁɛftn̩/	1
+OLD-2404	B1	2813	konkretisieren	/kɔŋkɾˌeːtiːzˈiːrən/	/kɔnkʁetiˈziːʁən/, /kɔŋkʁetiˈziːʁən/	2
+OLD-2405	B1	2814	ansprechen	/ˈanʃpɾˌɛçən/	/ˈanˌʃpʁɛçn̩/	1
+OLD-2406	B1	2814	abgleichen	/ˈapɡlˌaɪçən/	/ˈapˌɡlaɪ̯çn̩/	1
+OLD-2407	B1	2814	einsehen	/ˈaɪnzˌeːən/	/ˈaɪ̯nˌzeːən/	0
+OLD-2424	B1	2816	glaubwürdig	/ɡlˈaʊbvʏɾdˌɪç/	/ˈɡlaʊ̯pˌvʏʁdɪk/, /ˈɡlaʊ̯pˌvʏʁdɪç/	1
+OLD-2425	B1	2816	fragwürdig	/frˈaɡvʏɾdˌɪç/	/ˈfʁaːkˌvyʁdɪk/, /ˈfʁaːkˌvʏʁdɪç/	2
+OLD-2426	B1	2817	umstritten	/ʊmʃtɾˈɪtən/	/ʊmˈʃtʁɪtn̩/	1
+OLD-2427	B1	2817	ausgewogen	/ˈaʊsɡəvˌoːɡən/	/ˈaʊ̯sɡəˌvoːɡn̩/	1
+OLD-2428	B1	2817	voreingenommen	/fˈoːɾˌaɪnɡənˌɔmən/	/ˈfoːɐ̯ʔaɪ̯nɡəˌnɔmən/	2
+OLD-2429	B1	2817	neutral	/nɔʏtɾˈɑːl/	/nɔɪ̯ˈtʁaːl/	0
+OLD-2430	B1	2817	objektiv	/ɔpjɛktˈiːf/	/ˈɔpjɛkˌtiːf/, /ˌɔpjɛkˈtiːf/	0
+OLD-2431	B1	2817	subjektiv	/zˌʊbjɛktˈiːf/	/zʊpjɛkˈtiːf/	1
+OLD-2432	B1	2817	differenziert	/dˌɪfeːrəntsˈiːɾt/	/ˌdɪfəʁɛnˈt͡siːɐ̯t/	4
+OLD-2433	B1	2817	pauschal	/pˈaʊʃɑːl/	/paʊ̯ˈʃaːl/	0
+OLD-2434	B1	2818	konstruktiv	/kɔnstɾʊktˈiːf/	/kɔnstʁʊkˈtiːf/	0
+OLD-2435	B1	2818	respektvoll	/rˈɛspɛktfˌɔl/	/ʁeˈspɛktˌfɔl/, /ʁɛsˈpɛktˌfɔl/	0
+OLD-2436	B1	2818	kompromissbereit	/kɔmpɾˈoːmɪsbˌeːraɪt/	/kɔmpʁoˈmɪsbəˌʁaɪ̯t/	3
+OLD-2437	B1	2818	offenherzig	/ˈɔfənhɜtsˌɪç/	/ˈɔfn̩ˌhɛʁt͡sɪk/, /ˈɔfn̩ˌhɛʁt͡sɪç/	3
+OLD-2438	B1	2818	konsequent	/kɔnzeːkvˈɛnt/	/ˌkɔnzeˈkvɛnt/	1
+OLD-2439	B1	2818	inkonsequent	/ɪnkˌɔnzeːkvˈɛnt/	/ˈɪnkɔnzeˌkvɛnt/	1
+OLD-2440	B1	2818	plausibel	/plaʊzˈiːbəl/	/plaʊ̯ˈziːbl̩/	1
+OLD-2441	B1	2818	widersprüchlich	/vˈiːdɜʃpɾˌʏçlɪç/	/ˈviːdɐˌʃpʁʏçlɪç/	0
+OLD-2442	B1	2819	verlässlich	/fɛɾlˈɛslɪç/	/ˌfɛɐ̯ˈlɛslɪç/	1
+OLD-2443	B1	2819	aussagekräftig	/ˈaʊszˌɑːɡɛkɾˌɛftɪç/	/ˈaʊ̯szaːɡəˌkʁɛftɪk/, /ˈaʊ̯szaːɡəˌkʁɛftɪç/	1
+OLD-2444	B1	2819	repräsentativ	/rˌɛpɾɛːzˌɛntatˈiːf/	/ʁepʁɛzɛntaˈtiːf/	2
+OLD-2445	B1	2819	zunächst	/tsuːnˈɛçst/	/t͡suˈnɛːçst/	2
+OLD-2446	B1	2819	anschließend	/ˈanʃlˌiːsənt/	/ˈanˌʃliːsn̩t/	1
+OLD-2447	B1	2819	abschließend	/ˈapʃlˌiːsənt/	/ˈapˌʃliːsn̩t/	1
+OLD-2448	B1	2819	insofern	/ˈɪnzoːfɜn/	/ɪnzoˈfɛʁn/, /ɪnˈzoːfɛʁn/	2
+OLD-2449	B1	2819	unterdessen	/ˌʊntɜdˈɛsən/	/ʊntɐˈdɛsn̩/	1
+OLD-2450	B1	2820	demzufolge	/dˈɛmtsuːfˌɔlɡə/	/ˈdeːmt͡suˌfɔlɡə/	3
+OLD-2452	B1	2820	beispielsweise	/bˈaɪʃpiːlsvˌaɪzə/	/ˈbaɪ̯ʃpiːlsˌvaɪ̯zə/	0
+OLD-2453	B1	2820	insbesondere	/ˌɪnsbeːzˈɔndərə/	/ɪnsbəˈzɔndəʁə/	2
+OLD-2481	A1	2588	das Alphabet	/das ˈalfɑːbət/	/alfaˈbeːt/	3
+OLD-2482	A1	2588	der Punkt	/dɛɾ pˈʊŋkt/	/pʊŋkt/	0
+OLD-2483	A1	2588	das Komma	/das kˈɔmɑː/	/ˈkɔma/	1
+OLD-2484	A1	2588	das Fragezeichen	/das frˈɑɡeːtsˌaɪçən/	/ˈfʁaːɡəˌt͡saɪ̯çn̩/	4
+OLD-2485	A2	2696	das Ausrufezeichen	/das ˈaʊsrˌuːfeːtsˌaɪçən/	/ˈaʊ̯sʁuːfəˌt͡saɪ̯çn̩/	3
+OLD-2486	A1	2588	der Bleistift	/dɛɾ blˈaɪstɪft/	/ˈblaɪ̯ˌʃtɪft/	1
+OLD-2487	A2	2696	der Pinsel	/dɛɾ pˈɪnzəl/	/ˈpɪnzl̩/	1
+OLD-2488	A2	2696	die Wasserfarbe	/diː vˈasɜfˌaɾbə/	/ˈvasɐˌfaʁbə/	0
+OLD-2489	A2	2696	der Buntstift	/dɛɾ bˈʊntstɪft/	/ˈbʊntˌʃtɪft/	1
+OLD-2490	A1	2588	der Block	/dɛɾ blˈɔk/	/blɔk/	0
+OLD-2491	A1	2588	die Schultasche	/diː ʃˈuːltˌaʃə/	/ˈʃuːlˌtaʃə/	0
+OLD-2492	A2	2696	der Schulhof	/dɛɾ ʃˈuːlhˌoːf/	/ˈʃuːlˌhoːf/	0
+OLD-2493	A1	2589	das Klassenzimmer	/das klˈasəntsˌɪmɜ/	/ˈklasn̩ˌt͡sɪmɐ/	1
+OLD-2494	A2	2696	das Zeugnis	/das tsˈɔʏɡnɪs/	/ˈt͡sɔɪ̯knɪs/	1
+OLD-2495	A2	2697	das Kreuzworträtsel	/das kɾˈɔʏtsvɔɾtɾˌɛtzəl/	/ˈkʁɔɪ̯t͡svɔʁtˌʁɛːt͡sl̩/	3
+OLD-2496	A2	2697	der Würfel	/dɛɾ vˈʏɾfəl/	/ˈvʏʁfl̩/	1
+OLD-2497	A1	2589	die Puppe	/diː pˈʊpə/	/ˈpʊpə/	0
+OLD-2498	A1	2589	das Spielzeug	/das ʃpˈiːltsɔʏk/	/ˈʃpiːlˌt͡sɔɪ̯k/	0
+OLD-2499	A1	2589	das Puzzle	/das pˈʊtslə/	/ˈpʊsl̩/, /ˈpʊt͡sl̩/, /ˈpʊzl̩/	1
+OLD-2500	A2	2697	die Trommel	/diː tɾˈɔməl/	/ˈtʁɔml̩/	1
+OLD-2501	A1	2589	die Geige	/diː ɡˈaɪɡə/	/ˈɡaɪ̯ɡə/	0
+OLD-2502	A1	2589	das Kino	/das kˈiːnoː/	/ˈkiːno/	1
+OLD-2503	A2	2697	der Schauspieler	/dɛɾ ʃˈaʊʃpiːlɜ/	/ˈʃaʊ̯ˌʃpiːlɐ/	0
+OLD-2504	A2	2697	die Schauspielerin	/diː ʃˈaʊʃpiːlərˌɪn/	/ˈʃaʊ̯ˌʃpiːləʁɪn/	0
+OLD-2505	A1	2589	das Schwimmbad	/das ʃvˈɪmbɑːt/	/ˈʃvɪmbaːt/	0
+OLD-2506	A1	2589	die Badehose	/diː bˈɑdeːˌoːzə/	/ˈbaːdəˌhoːzə/	3
+OLD-2507	A1	2590	der Badeanzug	/dɛɾ bˈɑdeːˌantsuːk/	/ˈbaːdəˌʔant͡suːk/	3
+OLD-2508	A1	2590	das Handballspiel	/das hˈantbalʃpˌiːl/	/ˈhantbalˌʃpiːl/	0
+OLD-2509	A1	2590	der Basketball	/dɛɾ bˈaskɛtbˌal/	/ˈbaskətˌbal/, /ˈbaːskətˌbal/	1
+OLD-2510	A2	2697	der Tennisschläger	/dɛɾ tˈɛnɪsçlˌɛːɡɜ/	/ˈtɛnɪsˌʃlɛːɡɐ/	1
+OLD-2511	A1	2590	das Netz	/das nˈɛts/	/nɛt͡s/	0
+OLD-2512	A1	2590	der Helm	/dɛɾ hˈɛlm/	/hɛlm/	0
+OLD-2513	A2	2697	das Pedal	/das pˈeːdɑːl/	/peˈdaːl/	1
+OLD-2514	A2	2697	die Bremse	/diː bɾˈɛmsə/	/ˈbʁɛmzə/	1
+OLD-2516	A2	2698	die Fahrradklingel	/diː fˈɑːratklˌɪŋəl/	/ˈfaːɐ̯ʁaːtˌklɪŋl̩/	3
+OLD-2517	A1	2590	das Schloss	/das ʃlˈɔs/	/ʃlɔs/	0
+OLD-2518	A2	2698	die Schaukel	/diː ʃˈaʊkəl/	/ˈʃaʊ̯kl̩/	1
+OLD-2519	A2	2698	die Rutsche	/diː rˈʊtʃə/	/ˈʁʊt͡ʃə/	0
+OLD-2520	A2	2698	der Sandkasten	/dɛɾ zˈantkastən/	/ˈzantˌkastn̩/	1
+OLD-2521	A2	2698	die Burg	/diː bˈʊɐk/	/bʊʁk/	1
+OLD-2522	A1	2590	der Turm	/dɛɾ tˈʊɐm/	/tʊʁm/	1
+OLD-2523	A1	2590	die Mauer	/diː mˈaʊɜ/	/ˈmaʊ̯ɐ/	0
+OLD-2524	A1	2591	das Rathaus	/das rˈathaʊs/	/ˈʁaːtˌhaʊ̯s/	1
+OLD-2525	A1	2591	die Kirche	/diː kˈɪɾçə/	/ˈkɪʁçə/	0
+OLD-2526	A1	2591	die Moschee	/diː mɔʃˈeː/	/mɔˈʃeː/	0
+OLD-2527	A2	2698	die Pforte	/diː pfˈɔɾtə/	/ˈp͡fɔʁtə/	0
+OLD-2528	A1	2591	das Eiscafé	/das ˌaɪskafˈeː/	/ˈaɪ̯skaˌfeː/	0
+OLD-2529	A1	2591	die Waffel	/diː vˈafəl/	/ˈvafl̩/	1
+OLD-2530	A1	2591	die Schokolade	/diː ʃˈoːkoːlˌɑːdə/	/ʃokoˈlaːdə/	2
+OLD-2531	A1	2591	das Bonbon	/das bˈɔnboːn/	/bɔmˈbɔŋ/, /bɔ̃ˈbɔ̃ː/, /bɔŋˈbɔŋ/, /ˈbɔmˌbɔŋ/, /ˈbɔnbɔn/, /ˈbɔŋˌbɔŋ/	2
+OLD-2532	A1	2591	der Keks	/dɛɾ kˈeːks/	/keːks/	0
+OLD-2533	A1	2592	die Brezel	/diː bɾˈeːtsəl/	/ˈbʁeːt͡sl̩/	1
+OLD-2534	A1	2592	das Croissant	/das kɾˌoːɪsˈant/	/kʁo̯aˈsɑ̃ː/	4
+OLD-2535	A2	2698	die Haselnuss	/diː hˈɑzəlnˌʊs/	/ˈhaːzl̩ˌnʊs/	2
+OLD-2536	A1	2592	der Pilz	/dɛɾ pˈɪlts/	/pɪlt͡s/	0
+OLD-2537	A1	2592	die Paprika	/diː pˈapɾiːkˌɑː/	/ˈpapʁika/	2
+OLD-2538	A1	2592	die Olive	/diː ˈoːliːvə/	/oˈliːvə/	1
+OLD-2539	A1	2592	die Ananas	/diː anˈɑnɑːs/	/ˈananas/	1
+OLD-2540	A1	2592	die Mango	/diː mˈaŋoː/	/ˈmaŋɡo/	2
+OLD-2541	A1	2592	die Kiwi	/diː kˈiːviː/	/ˈkiːvi/	1
+OLD-2542	A1	2593	der Speck	/dɛɾ ʃpˈɛk/	/ʃpɛk/	0
+OLD-2543	A1	2593	die Wurst	/diː vˈuːɾst/	/vʊʁst/	2
+OLD-2544	A1	2593	der Pfeffer	/dɛɾ pfˈɛfɜ/	/ˈp͡fɛfɐ/	0
+OLD-2545	A2	2699	der Zimt	/dɛɾ tsˈɪmt/	/t͡sɪmt/	0
+OLD-2546	A2	2699	die Vanille	/diː vˈɑnɪlə/	/vaˈnɪljə/, /vaˈnɪlə/	0
+OLD-2547	A2	2699	das Mineral	/das mˌiːneːrˈɑːl/	/mɪneˈʁaːl/	3
+OLD-2548	A1	2593	die Limonade	/diː lˈiːmoːnˌɑːdə/	/limoˈnaːdə/	2
+OLD-2549	A2	2699	der Trinkhalm	/dɛɾ tɾˈɪŋkhalm/	/ˈtʁɪŋkˌhalm/	0
+OLD-2550	A2	2699	die Speise	/diː ʃpˈaɪzə/	/ˈʃpaɪ̯zə/	0
+OLD-2551	A2	2699	die Postkarte	/diː pˈɔstkaɾtə/	/ˈpɔstˌkaʁtə/	0
+OLD-2554	A2	2699	der Paketbote	/dɛɾ pakˈeːtboːtə/	/paˈkeːtˌboːtə/	0
+OLD-2556	A2	2700	die Paketnummer	/diː pakˈeːtnʊmɜ/	/paˈkeːtˌnʊmɐ/	0
+OLD-2559	B1	2824	die Abmessungen	/diː ˈapmˌɛsʊŋən/	/ˈapmɛsʊŋən/	0
+OLD-2560	B1	2824	die Obergrenze	/diː ˌoːbɜɡɾˈɛntsə/	/ˈoːbɐˌɡʁɛnt͡sə/	0
+OLD-2563	A2	2700	das Sternchen	/das ʃtˈɛɾnçən/	/ˈʃtɛʁnçən/	0
+OLD-2564	A2	2700	die Handschrift	/diː hˈantʃrˌɪft/	/ˈhantˌʃʁɪft/	0
+OLD-2565	B1	2825	die Druckschrift	/diː dɾˈʊkʃrɪft/	/ˈdʁʊkˌʃʁɪft/	0
+OLD-2566	B1	2825	die Geburtsurkunde	/diː ɡəbˈʊɐtzʊɐkˌʊndə/	/ɡəˈbuːɐ̯t͡sˌʔuːɐ̯kʊndə/, /ɡəˈbʊʁt͡sˌʔuːɐ̯kʊndə/	5
+OLD-2567	B1	2825	die Heiratsurkunde	/diː hˈaɪratzˌʊɐkʊndə/	/ˈhaɪ̯ʁaːt͡sˌʔuːɐ̯kʊndə/	5
+OLD-2568	B1	2825	der Familienstand	/dɛɾ famˈiːlɪənstˌant/	/faˈmiːliənʃtant/	2
+OLD-2569	A2	2700	ledig	/lˈeːdɪç/	/ˈleːdɪk/, /ˈleːdɪç/	0
+OLD-2570	A2	2700	verheiratet	/fɛɾhaɪrˈɑːtət/	/fɛɐ̯ˈhaɪ̯ʁaːtət/	1
+OLD-2571	A2	2700	geschieden	/ɡəʃˈiːdən/	/ɡəˈʃiːdn̩/	1
+OLD-2572	A2	2700	verwitwet	/fɛɾvˈɪtvət/	/fɛɐ̯ˈvɪtvət/	1
+OLD-2573	B1	2825	der Wohnsitz	/dɛɾ vˈoːnzɪts/	/ˈvoːnˌzɪt͡s/	0
+OLD-2575	A2	2700	die Anschrift	/diː ˈanʃrˌɪft/	/ˈanʃʁɪft/	0
+OLD-2576	B1	2825	der Sachbearbeiter	/dɛɾ zˈaxbeːˌaɾbaɪtɜ/	/ˈzaxbəˌʔaʁbaɪ̯tɐ/	2
+OLD-2581	A2	2701	kopieren	/koːpˈiːrən/	/koˈpiːʁən/	1
+OLD-2582	B1	2826	entgegennehmen	/ɛntɡeːɡənnˈeːmən/	/ɛntˈɡeːɡn̩ˌneːmən/	1
+OLD-2584	A2	2701	der Wasserstand	/dɛɾ vˈasɜʃtˌant/	/ˈvasɐˌʃtant/	0
+OLD-2585	A2	2701	die Windrichtung	/diː vˈɪndɾɪçtˌʊŋ/	/ˈvɪntˌʁɪçtʊŋ/	1
+OLD-2586	A2	2701	die Windstärke	/diː vˈɪntʃtɛɾkə/	/ˈvɪntˌʃtɛʁkə/	0
+OLD-2587	A2	2701	der Regenschauer	/dɛɾ rˈeːɡənʃˌaʊɜ/	/ˈʁeːɡn̩ˌʃaʊ̯ɐ/	1
+OLD-2588	A2	2701	die Schneeflocke	/diː ʃnˈeːflɔkə/	/ˈʃneːˌflɔkə/	0
+OLD-2589	A2	2701	der Schneemann	/dɛɾ ʃnˈeːman/	/ˈʃneːˌman/	0
+OLD-2590	A2	2702	der Schneeball	/dɛɾ ʃnˈeːbal/	/ˈʃneːˌbal/	0
+OLD-2591	A2	2702	das Glatteis	/das ɡlˈataɪs/	/ˈɡlatˌʔaɪ̯s/	1
+OLD-2592	A2	2702	rutschig	/rˈʊtʃɪç/	/ˈʁʊt͡ʃɪk/, /ˈʁʊt͡ʃɪç/	0
+OLD-2593	A2	2702	bewölkt	/bəvˈœlkt/	/bəˈvœlkt/	0
+OLD-2594	A2	2702	windig	/vˈɪndɪç/	/ˈvɪndɪk/, /ˈvɪndɪç/	0
+OLD-2595	A2	2702	stürmisch	/ʃtˈʏɾmɪʃ/	/ˈʃtʏʁmɪʃ/	0
+OLD-2596	A2	2702	schmelzen	/ʃmˈɛltsən/	/ˈʃmɛlt͡sn̩/	1
+OLD-2597	A2	2702	gefrieren	/ɡəfrˈiːrən/	/ɡəˈfʁiːʁən/	0
+OLD-2598	A2	2703	steigen	/ʃtˈaɪɡən/	/ˈʃtaɪ̯ɡn̩/, /ˈʃtaɪ̯ɡŋ̍/	1
+OLD-2599	A2	2703	sinken	/zˈɪŋkən/	/ˈzɪŋkn̩/	1
+Eşleşmeyen tek başlıklar: OLD-0092, OLD-0127, OLD-0142, OLD-0187, OLD-0234, OLD-0247, OLD-0254, OLD-0255, OLD-0257, OLD-0273, OLD-0277, OLD-0291, OLD-0314, OLD-0334, OLD-0341, OLD-0342, OLD-0352, OLD-0357, OLD-0359, OLD-0367, OLD-0385, OLD-0405, OLD-0407, OLD-0413, OLD-0414, OLD-0428, OLD-0446, OLD-0468, OLD-0483, OLD-0517, OLD-0562, OLD-0563, OLD-0575, OLD-0579, OLD-0581, OLD-0589, OLD-0595, OLD-0596, OLD-0597, OLD-0603, OLD-0620, OLD-0625, OLD-0629, OLD-0638, OLD-0682, OLD-0692, OLD-0693, OLD-0704, OLD-0707, OLD-0711, OLD-0727, OLD-0740, OLD-0741, OLD-0748, OLD-0753, OLD-0760, OLD-0784, OLD-0787, OLD-0788, OLD-0789, OLD-0794, OLD-0834, OLD-0846, OLD-0852, OLD-0853, OLD-0854, OLD-0856, OLD-0861, OLD-0866, OLD-0871, OLD-0876, OLD-0887, OLD-0891, OLD-0898, OLD-0910, OLD-0911, OLD-0912, OLD-0917, OLD-0918, OLD-0939, OLD-0941, OLD-0950, OLD-0953, OLD-0955, OLD-0962, OLD-0978, OLD-0979, OLD-0980, OLD-1002, OLD-1004, OLD-1008, OLD-1023, OLD-1026, OLD-1053, OLD-1064, OLD-1066, OLD-1075, OLD-1087, OLD-1091, OLD-1093, OLD-1098, OLD-1100, OLD-1102, OLD-1110, OLD-1115, OLD-1119, OLD-1123, OLD-1133, OLD-1136, OLD-1140, OLD-1141, OLD-1152, OLD-1158, OLD-1162, OLD-1167, OLD-1180, OLD-1532, OLD-1651, OLD-1656, OLD-1665, OLD-1829, OLD-1830, OLD-1848, OLD-1849, OLD-1949, OLD-1967, OLD-1985, OLD-1986, OLD-2012, OLD-2018, OLD-2019, OLD-2022, OLD-2023, OLD-2027, OLD-2029, OLD-2036, OLD-2037, OLD-2102, OLD-2103, OLD-2104, OLD-2105, OLD-2106, OLD-2107, OLD-2108, OLD-2112, OLD-2117, OLD-2169, OLD-2171, OLD-2180, OLD-2338, OLD-2349, OLD-2350, OLD-2361, OLD-2370, OLD-2371, OLD-2386, OLD-2392, OLD-2393, OLD-2451, OLD-2515, OLD-2552, OLD-2553, OLD-2555, OLD-2557, OLD-2558, OLD-2561, OLD-2562, OLD-2574
+Çok sözcüklü: OLD-0038, OLD-0039, OLD-0040, OLD-0041, OLD-0043, OLD-0063, OLD-0075, OLD-0085, OLD-0086, OLD-0097, OLD-0098, OLD-0106, OLD-0110, OLD-0111, OLD-0119, OLD-0120, OLD-0176, OLD-0259, OLD-0274, OLD-0324, OLD-0443, OLD-0478, OLD-0549, OLD-0608, OLD-0673, OLD-0703, OLD-1034, OLD-1060, OLD-1086, OLD-1172, OLD-1193, OLD-1194, OLD-1195, OLD-1216, OLD-1233, OLD-1235, OLD-1236, OLD-1237, OLD-1239, OLD-1253, OLD-1260, OLD-1263, OLD-1267, OLD-1278, OLD-1280, OLD-1283, OLD-1294, OLD-1295, OLD-1296, OLD-1298, OLD-1299, OLD-1303, OLD-1305, OLD-1310, OLD-1311, OLD-1312, OLD-1313, OLD-1314, OLD-1315, OLD-1316, OLD-1317, OLD-1318, OLD-1319, OLD-1320, OLD-1321, OLD-1322, OLD-1323, OLD-1324, OLD-1325, OLD-1326, OLD-1327, OLD-1328, OLD-1329, OLD-1331, OLD-1332, OLD-1333, OLD-1334, OLD-1335, OLD-1336, OLD-1337, OLD-1338, OLD-1339, OLD-1340, OLD-1353, OLD-1354, OLD-1355, OLD-1356, OLD-1357, OLD-1358, OLD-1365, OLD-1379, OLD-1380, OLD-1384, OLD-1385, OLD-1386, OLD-1389, OLD-1390, OLD-1395, OLD-1412, OLD-1426, OLD-1451, OLD-1452, OLD-1458, OLD-1460, OLD-1463, OLD-1464, OLD-1465, OLD-1466, OLD-1467, OLD-1468, OLD-1469, OLD-1470, OLD-1471, OLD-1472, OLD-1473, OLD-1474, OLD-1475, OLD-1476, OLD-1477, OLD-1478, OLD-1479, OLD-1480, OLD-1481, OLD-1482, OLD-1483, OLD-1484, OLD-1485, OLD-1486, OLD-1487, OLD-1488, OLD-1489, OLD-1491, OLD-1495, OLD-1513, OLD-1534, OLD-1535, OLD-1541, OLD-1576, OLD-1577, OLD-1585, OLD-1589, OLD-1592, OLD-1593, OLD-1600, OLD-1601, OLD-1606, OLD-1607, OLD-1608, OLD-1609, OLD-1610, OLD-1615, OLD-1616, OLD-1617, OLD-1618, OLD-1619, OLD-1621, OLD-1622, OLD-1623, OLD-1624, OLD-1625, OLD-1627, OLD-1633, OLD-1636, OLD-1639, OLD-1653, OLD-1727, OLD-1734, OLD-1735, OLD-1736, OLD-1737, OLD-1738, OLD-1739, OLD-1786, OLD-1787, OLD-1836, OLD-1839, OLD-1853, OLD-1858, OLD-1904, OLD-1905, OLD-1922, OLD-1950, OLD-1990, OLD-1991, OLD-2025, OLD-2050, OLD-2051, OLD-2052, OLD-2053, OLD-2058, OLD-2059, OLD-2060, OLD-2069, OLD-2198, OLD-2199, OLD-2333, OLD-2345, OLD-2346, OLD-2408, OLD-2409, OLD-2410, OLD-2411, OLD-2412, OLD-2413, OLD-2414, OLD-2415, OLD-2416, OLD-2417, OLD-2418, OLD-2419, OLD-2420, OLD-2421, OLD-2422, OLD-2423, OLD-2454, OLD-2455, OLD-2456, OLD-2457, OLD-2458, OLD-2459, OLD-2460, OLD-2461, OLD-2462, OLD-2463, OLD-2464, OLD-2465, OLD-2466, OLD-2467, OLD-2468, OLD-2469, OLD-2470, OLD-2471, OLD-2472, OLD-2473, OLD-2474, OLD-2475, OLD-2476, OLD-2477, OLD-2478, OLD-2479, OLD-2480, OLD-2577, OLD-2578, OLD-2579, OLD-2580, OLD-2583, OLD-2600, V59-B1-001, V59-B1-002, V59-B1-003, V59-B1-004, V59-B1-005, V59-B1-006, V59-B1-007, V59-B1-008, V59-B1-009, V59-B1-010, V59-B1-011, V59-B1-012, V59-B1-013, V59-B1-014, V59-B1-015, V59-B1-016, V59-B1-017, V59-B1-018, V59-B1-019, V59-B1-020, V59-B1-021, V59-B1-022, V59-B1-023, V59-B1-024, V59-B1-025, V59-B1-026, V59-B1-027, V59-B1-028, V59-B1-029, V59-B1-030, V59-B1-031, V59-B1-032, V59-B1-033, V59-B1-034, V59-B1-035, V59-B1-036, V59-B1-037, V59-B1-038, V59-B1-039, V59-B1-040, V59-B1-041, V59-B1-042, V59-B1-043, V59-B1-044, V59-B1-045, V59-B1-046, V59-B1-047, V59-B1-048, V59-B1-049, V59-B1-050, V59-B1-051, V59-B1-052, V59-B1-053, V59-B1-054, V59-B1-055, V59-B1-056, V59-B1-057, V59-B1-058, V59-B1-059, V59-B1-060, V59-B1-061, V59-B1-062, V59-B1-063, V59-B1-064, V59-B1-065, V59-B1-066, V59-B1-067, V59-B1-068, V59-B1-069, V59-B1-070, V59-B1-071, V59-B1-072, V59-B1-073, V59-B1-074, V59-B1-075, V59-B1-076, V59-B1-077, V59-B1-078, V59-B1-079, V59-B1-080, V59-B1-081, V59-B1-082, V59-B1-083, V59-B1-084, V59-B1-085, V59-B1-086, V59-B1-087, V59-B1-088, V59-B1-089, V59-B1-090, V59-B1-091, V59-B1-092, V59-B1-093, V59-B1-094, V59-B1-095, V59-B1-096, V59-B1-097, V59-B1-098, V59-B1-099, V59-B1-100, V59-B1-101, V59-B1-102, V59-B1-103, V59-B1-104, V59-B1-105, V59-B1-106, V59-B1-107, V59-B1-108, V59-B1-109, V59-B1-110, V59-B1-111, V59-B1-112, V59-B1-113, V59-B1-114, V59-B1-115, V59-B1-116, V59-B1-117, V59-B1-118, V59-B1-119, V59-B1-120, V59-B1-121, V59-B1-122, V59-B1-123, V59-B1-124, V59-B1-125, V59-B1-126, V59-B1-127, V59-B1-128, V59-B1-129, V59-B1-130, V59-B1-131, V59-B1-132, V59-B1-133, V59-B1-134, V59-B1-135, V59-B1-136, V59-B1-137, V59-B1-138, V59-B1-139, V59-B1-140
