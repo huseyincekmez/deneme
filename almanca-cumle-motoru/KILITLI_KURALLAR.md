@@ -73,3 +73,6 @@ Güncel kitabın tamamını ve ilgili kabul matrisini esas al. Tespit edilen eks
 
 ## 25. Üç öncelikli kabul — 2026-12-08
 Önceki doğrulamalar kullanılarak 10.6 sözlük ve 17.EK.01 dil/soru-cevap tamamlanır ve 17.EK.04 PDF–HTML eşdeğerliği doğrulanır. Kullanıcının çalışmasına, fiziksel cihazına, bağımsız editöre ve gerçek öğrenci pilotuna bağlı diğer beş satır sonraya bırakılır. Dosya ve örnek düzeltmeleri özgün madde kapanışı olarak sayılmaz.
+
+## 26. Sonlandırma talimatı — 10.12.2026
+17.EK.01 için kullanıcı mevcut kanıtlar üzerinden iç üretim kapanışı istemiştir. Somut hata giderilir; yeni varsayımsal kontrol döngüsü açılmaz. Bu karar bağımsız editör, fiziksel cihaz veya gerçek kullanıcı kanıtının yerine geçmez. Kanıtlı teknik kabul ile kullanıcı talimatıyla kapanış ayrı sayılır.
