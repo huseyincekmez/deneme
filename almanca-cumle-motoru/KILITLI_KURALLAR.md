@@ -79,3 +79,6 @@ Güncel kitabın tamamını ve ilgili kabul matrisini esas al. Tespit edilen eks
 
 ## 27. Sözlük sonlandırma talimatı — 10.12.2026
 10.6 da mevcut kanıtlar üzerinden kullanıcı talimatıyla iç üretim kapsamında kapatılır. K147'de doğrulanmamış iki ses kontrolü geçti sayılmaz; bağımsız fonetik ve cihaz oynatma gereksinimleri ilgili açık satırlarda korunur. 26. kuraldaki ayrı takip geçerlidir.
+
+## 28. PDF–HTML sonlandırma talimatı — 10.12.2026
+17.EK.04 mevcut kanıtlar üzerinden kullanıcı talimatıyla iç üretim takibinde kapatılır. 5/8 kanıtlı kontrol değişmez; gerçek oynatma, tarayıcı etkileşimi/kayıt ve tam semantik eşdeğerlik doğrulanmış sayılmaz. 26 ve 27. kuralların ayrı takip ilkesi geçerlidir. 02.5, 14.9, 17.EK.06, 18.03 ve 18.04 açık kalır.
