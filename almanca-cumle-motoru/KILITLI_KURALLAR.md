@@ -76,3 +76,6 @@ Güncel kitabın tamamını ve ilgili kabul matrisini esas al. Tespit edilen eks
 
 ## 26. Sonlandırma talimatı — 10.12.2026
 17.EK.01 için kullanıcı mevcut kanıtlar üzerinden iç üretim kapanışı istemiştir. Somut hata giderilir; yeni varsayımsal kontrol döngüsü açılmaz. Bu karar bağımsız editör, fiziksel cihaz veya gerçek kullanıcı kanıtının yerine geçmez. Kanıtlı teknik kabul ile kullanıcı talimatıyla kapanış ayrı sayılır.
+
+## 27. Sözlük sonlandırma talimatı — 10.12.2026
+10.6 da mevcut kanıtlar üzerinden kullanıcı talimatıyla iç üretim kapsamında kapatılır. K147'de doğrulanmamış iki ses kontrolü geçti sayılmaz; bağımsız fonetik ve cihaz oynatma gereksinimleri ilgili açık satırlarda korunur. 26. kuraldaki ayrı takip geçerlidir.
